@@ -536,7 +536,7 @@ export const ExamPlayer: React.FC = () => {
                   </div>
                 )}
 
-                <div className="text-xs text-slate-700 dark:text-slate-300 leading-relaxed border-t border-indigo-100/60 dark:border-indigo-900/40 pt-2 font-serif">
+                <div className="text-xs text-slate-700 dark:text-slate-300 leading-relaxed whitespace-pre-line border-t border-indigo-100/60 dark:border-indigo-900/40 pt-2 font-serif">
                   <MathRenderer content={currentStimulus.teks} />
                 </div>
               </div>

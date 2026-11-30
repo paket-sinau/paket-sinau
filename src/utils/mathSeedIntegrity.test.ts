@@ -7,7 +7,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
-import { INITIAL_PACKAGES, INITIAL_QUESTIONS, INITIAL_SESSIONS } from '../data/seedData';
+import { INITIAL_PACKAGES, INITIAL_QUESTIONS, INITIAL_SESSIONS, INITIAL_STIMULI } from '../data/seedData';
 import { evaluateExamSession } from './examScoring';
 import { mapQuestionToSheetSoal, mapSheetSoalToQuestion } from './sheetsSync';
 import { StudentAnswerItem } from '../types';
@@ -208,5 +208,71 @@ test('Seluruh soal pilgan SD di seedData (MTK, BIND, IPA) tepat memiliki 4 opsi 
     );
   }
 });
+
+test('pkg-5 Bahasa Indonesia UPT Timur 2026: 30 questions, 10 stimuli, 14 PNG assets, 100% score & sheetsSync round-trip', () => {
+  const pkg5 = INITIAL_PACKAGES.find((p) => p.id === 'pkg-5');
+  assert.ok(pkg5, 'pkg-5 harus ada');
+  assert.equal(pkg5.mapelId, 'bahasa_indonesia');
+  assert.equal(pkg5.status, 'terbit');
+  assert.equal(pkg5.soalIds.length, 30);
+
+  const bindP2Questions = INITIAL_QUESTIONS.filter(
+    (q) => q.mapelId === 'bahasa_indonesia' && q.id.startsWith('bind-p2-')
+  );
+  assert.equal(bindP2Questions.length, 30, 'Harus ada tepat 30 soal Bahasa Indonesia Paket 2');
+  for (let i = 1; i <= 30; i++) {
+    assert.ok(pkg5.soalIds.includes(`bind-p2-${i}`), `pkg-5 harus memuat bind-p2-${i}`);
+  }
+
+  const bindP2Stimuli = INITIAL_STIMULI.filter((s) => s.id.startsWith('stm-bind-p2-'));
+  assert.equal(bindP2Stimuli.length, 10, 'Harus ada 10 wacana stm-bind-p2-*');
+
+  const assetRefs: string[] = [];
+  for (const s of bindP2Stimuli) {
+    assert.ok(s.judul.trim().length > 0);
+    assert.ok(s.teks.trim().length > 0);
+    if (s.gambarUrl) assetRefs.push(s.gambarUrl);
+  }
+
+  const qMap = new Map(bindP2Questions.map((q) => [q.id, q]));
+  const pkgQuestions = pkg5.soalIds.map((id) => qMap.get(id)!);
+  assert.ok(pkgQuestions.every(Boolean));
+
+  for (const q of pkgQuestions) {
+    assert.ok(q.stimulusId && q.stimulusId.startsWith('stm-bind-p2-'), `${q.id} harus punya stimulusId stm-bind-p2-*`);
+    assert.ok(q.pembahasan.trim().length > 0, `${q.id} harus punya pembahasan`);
+    if (q.pilganOptions) {
+      q.pilganOptions.forEach((o) => {
+        if (o.gambarUrl) assetRefs.push(o.gambarUrl);
+      });
+    }
+    const row = mapQuestionToSheetSoal(q, INITIAL_PACKAGES, INITIAL_STIMULI);
+    const restored = mapSheetSoalToQuestion(row as unknown as Record<string, unknown>, 0);
+    assert.ok(restored, `Gagal round-trip ${q.id}`);
+    assert.equal(restored.question.stimulusId, q.stimulusId);
+    assert.ok(restored.extractedStimulus, `${q.id} harus menyertakan extractedStimulus`);
+    const origStim = bindP2Stimuli.find((s) => s.id === q.stimulusId);
+    assert.equal(restored.extractedStimulus?.gambarUrl, origStim?.gambarUrl);
+    if (q.id === 'bind-p2-13' || q.id === 'bind-p2-20') {
+      assert.ok(restored.question.pilganOptions?.every((o) => Boolean(o.gambarUrl)), `${q.id} 4 opsi bagan harus utuh`);
+    }
+  }
+
+  const uniqueAssets = Array.from(new Set(assetRefs));
+  assert.equal(uniqueAssets.length, 14, 'Harus ada tepat 14 aset gambar /assets/bind_tka_p2/');
+  for (const relUrl of uniqueAssets) {
+    assert.ok(relUrl.startsWith('/assets/bind_tka_p2/'), `Asset path tidak valid: ${relUrl}`);
+    const fullPath = path.resolve(process.cwd(), 'public', relUrl.slice(1));
+    assert.ok(fs.existsSync(fullPath), `File gambar hilang: ${fullPath}`);
+    assert.ok(fs.statSync(fullPath).size > 1000, `File gambar terlalu kecil: ${fullPath}`);
+  }
+
+  const summary = evaluateExamSession(pkgQuestions, buildPerfectAnswers(pkgQuestions), pkg5);
+  assert.equal(summary.jumlahBenar, 30);
+  assert.equal(summary.jumlahSalah, 0);
+  assert.equal(summary.jumlahKosong, 0);
+  assert.equal(summary.persentaseNilai, 100);
+});
+
 
 

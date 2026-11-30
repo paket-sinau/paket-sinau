@@ -16,6 +16,35 @@ interface MathRendererProps {
  * Parses text containing $...$ (inline math) and $$...$$ (block math) and renders them with KaTeX.
  * Plain text outside math delimiters is rendered as standard text.
  */
+function renderFormattedPlainText(text: string, keyPrefix: number): React.ReactNode {
+  const tokenRegex = /(\*\*[^*\n]+?\*\*|\*[^\s*\n][^*\n]*?[^\s*\n]\*|\*[^\s*\n]\*)/g;
+  const segments = text.split(tokenRegex);
+  if (segments.length === 1) {
+    return <span key={keyPrefix}>{text}</span>;
+  }
+  return (
+    <span key={keyPrefix}>
+      {segments.map((seg, i) => {
+        if (seg.startsWith('**') && seg.endsWith('**') && seg.length > 4) {
+          return (
+            <strong key={i} className="font-bold">
+              {seg.slice(2, -2)}
+            </strong>
+          );
+        }
+        if (seg.startsWith('*') && seg.endsWith('*') && seg.length > 2) {
+          return (
+            <em key={i} className="italic">
+              {seg.slice(1, -1)}
+            </em>
+          );
+        }
+        return <React.Fragment key={i}>{seg}</React.Fragment>;
+      })}
+    </span>
+  );
+}
+
 export const MathRenderer: React.FC<MathRendererProps> = ({
   content,
   className = '',
@@ -73,8 +102,8 @@ export const MathRenderer: React.FC<MathRendererProps> = ({
         }
       }
 
-      // Plain text with line breaks preserved
-      return <span key={index}>{part}</span>;
+      // Plain text with optional **bold** / *italic* formatting
+      return renderFormattedPlainText(part, index);
     });
   }, [content]);
 
@@ -82,7 +111,7 @@ export const MathRenderer: React.FC<MathRendererProps> = ({
     return <span className={`math-content ${className}`}>{renderedElements}</span>;
   }
 
-  return <div className={`math-content leading-relaxed ${className}`}>{renderedElements}</div>;
+  return <div className={`math-content whitespace-pre-line leading-relaxed ${className}`}>{renderedElements}</div>;
 };
 
 export default MathRenderer;

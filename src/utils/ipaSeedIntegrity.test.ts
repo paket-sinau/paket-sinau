@@ -13,7 +13,9 @@ import { mapQuestionToSheetSoal, mapSheetSoalToQuestion } from './sheetsSync';
 import { StudentAnswerItem } from '../types';
 
 test('TKA IPAS SD 2026 seed integrity: 30 questions with valid keys and existing images', () => {
-  const ipaQuestions = INITIAL_QUESTIONS.filter((q) => q.mapelId === 'ipa');
+  const ipaQuestions = INITIAL_QUESTIONS.filter(
+    (q) => q.mapelId === 'ipa' && !q.id.startsWith('ipa-p2-')
+  );
   assert.equal(ipaQuestions.length, 30, 'Harus ada tepat 30 soal IPA/IPAS TKA SD 2026');
 
   const ids = ipaQuestions.map((q) => q.id);
@@ -80,7 +82,7 @@ test('pkg-3 contains all 30 TKA IPAS questions and achieves 100% with keys', () 
   assert.equal(pkg3.soalIds.length, 30);
 
   const ipaMap = new Map(
-    INITIAL_QUESTIONS.filter((q) => q.mapelId === 'ipa').map((q) => [q.id, q])
+    INITIAL_QUESTIONS.filter((q) => q.mapelId === 'ipa' && !q.id.startsWith('ipa-p2-')).map((q) => [q.id, q])
   );
   const pkgQuestions = pkg3.soalIds.map((id) => ipaMap.get(id)!);
   assert.ok(pkgQuestions.every(Boolean));
@@ -137,7 +139,9 @@ test('IPA sample sessions reference valid ipa-1..ipa-30 IDs', () => {
 });
 
 test('Google Sheets sync round-trip preserves all 30 IPA questions, keys, and images', () => {
-  const ipaQuestions = INITIAL_QUESTIONS.filter((q) => q.mapelId === 'ipa');
+  const ipaQuestions = INITIAL_QUESTIONS.filter(
+    (q) => q.mapelId === 'ipa' && !q.id.startsWith('ipa-p2-')
+  );
   const rows = ipaQuestions.map((q) =>
     mapQuestionToSheetSoal(q, INITIAL_PACKAGES, INITIAL_STIMULI)
   );
@@ -161,4 +165,98 @@ test('Google Sheets sync round-trip preserves all 30 IPA questions, keys, and im
       );
     }
   });
+});
+
+test('pkg-6 IPA UPT Timur 2026: 30 questions, 28 PNG assets, 100% score & sheetsSync round-trip', () => {
+  const pkg6 = INITIAL_PACKAGES.find((p) => p.id === 'pkg-6');
+  assert.ok(pkg6, 'pkg-6 harus ada');
+  assert.equal(pkg6.mapelId, 'ipa');
+  assert.equal(pkg6.status, 'terbit');
+  assert.equal(pkg6.soalIds.length, 30);
+
+  const ipaP2Questions = INITIAL_QUESTIONS.filter(
+    (q) => q.mapelId === 'ipa' && q.id.startsWith('ipa-p2-')
+  );
+  assert.equal(ipaP2Questions.length, 30, 'Harus ada tepat 30 soal IPA Paket 2');
+  for (let i = 1; i <= 30; i++) {
+    assert.ok(pkg6.soalIds.includes(`ipa-p2-${i}`), `pkg-6 harus memuat ipa-p2-${i}`);
+  }
+
+  const assetRefs: string[] = [];
+  const qMap = new Map(ipaP2Questions.map((q) => [q.id, q]));
+  const pkgQuestions = pkg6.soalIds.map((id) => qMap.get(id)!);
+  assert.ok(pkgQuestions.every(Boolean));
+
+  const perfectAnswers: Record<string, StudentAnswerItem> = {};
+  for (const q of pkgQuestions) {
+    assert.ok(q.teksSoal.trim().length > 0, `${q.id} teksSoal tidak boleh kosong`);
+    assert.ok(q.pembahasan.trim().length > 0, `${q.id} pembahasan tidak boleh kosong`);
+    if (q.gambarUrl) assetRefs.push(q.gambarUrl);
+
+    if (q.modelSoal === 'pilgan') {
+      assert.equal(q.pilganOptions?.length, 4, `${q.id} harus memiliki tepat 4 opsi A-D`);
+      assert.deepEqual(
+        q.pilganOptions?.map((o) => o.label),
+        ['A', 'B', 'C', 'D']
+      );
+      assert.ok(['A', 'B', 'C', 'D'].includes(q.pilganKunci || ''));
+      q.pilganOptions?.forEach((o) => {
+        if (o.gambarUrl) assetRefs.push(o.gambarUrl);
+      });
+      perfectAnswers[q.id] = {
+        questionId: q.id,
+        modelSoal: 'pilgan',
+        state: 'sudah_dijawab',
+        pilganAnswer: q.pilganKunci,
+      };
+    } else if (q.modelSoal === 'mcma') {
+      assert.ok(q.mcmaOptions && q.mcmaOptions.length === 4);
+      assert.ok(q.mcmaKunci && q.mcmaKunci.length >= 2);
+      perfectAnswers[q.id] = {
+        questionId: q.id,
+        modelSoal: 'mcma',
+        state: 'sudah_dijawab',
+        mcmaAnswer: q.mcmaKunci,
+      };
+    } else if (q.modelSoal === 'kategori') {
+      assert.deepEqual(q.kategoriLabels, ['Benar', 'Salah']);
+      assert.equal(q.kategoriPernyataan?.length, 3);
+      const map: Record<string, string> = {};
+      q.kategoriPernyataan?.forEach((s) => {
+        map[s.id] = s.kunciJawaban;
+      });
+      perfectAnswers[q.id] = {
+        questionId: q.id,
+        modelSoal: 'kategori',
+        state: 'sudah_dijawab',
+        kategoriAnswer: map,
+      };
+    }
+
+    const row = mapQuestionToSheetSoal(q, INITIAL_PACKAGES, INITIAL_STIMULI);
+    const restored = mapSheetSoalToQuestion(row as unknown as Record<string, unknown>, 0);
+    assert.ok(restored, `Gagal round-trip ${q.id}`);
+    assert.equal(restored.question.gambarUrl, q.gambarUrl, `${q.id} gambarUrl harus utuh`);
+    if (q.id === 'ipa-p2-30') {
+      assert.ok(
+        restored.question.pilganOptions?.every((o) => Boolean(o.gambarUrl)),
+        'ipa-p2-30 keempat opsi gambar gerhana harus utuh setelah round-trip'
+      );
+    }
+  }
+
+  const uniqueAssets = Array.from(new Set(assetRefs));
+  assert.equal(uniqueAssets.length, 28, 'Harus mereferensikan tepat 28 gambar resmi PDF IPA Paket 2');
+  for (const relUrl of uniqueAssets) {
+    assert.ok(relUrl.startsWith('/assets/ipa_tka_p2/'), `Asset path tidak valid: ${relUrl}`);
+    const fullPath = path.resolve(process.cwd(), 'public', relUrl.slice(1));
+    assert.ok(fs.existsSync(fullPath), `File gambar hilang: ${fullPath}`);
+    assert.ok(fs.statSync(fullPath).size > 1000, `File gambar terlalu kecil: ${fullPath}`);
+  }
+
+  const summary = evaluateExamSession(pkgQuestions, perfectAnswers, pkg6);
+  assert.equal(summary.jumlahBenar, 30);
+  assert.equal(summary.jumlahSalah, 0);
+  assert.equal(summary.jumlahKosong, 0);
+  assert.equal(summary.persentaseNilai, 100);
 });

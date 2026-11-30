@@ -155,7 +155,7 @@ interface AppContextType {
 const AppContext = createContext<AppContextType | undefined>(undefined);
 
 const STORAGE_KEY_PREFIX = 'paketsinau_cbt_sd_v2_';
-const SEED_VERSION = 'tka_matematika_p4_2026_v1';
+const SEED_VERSION = 'tka_ipa_upt_timur_2026_v1';
 const FALLBACK_ADMINS: User[] = INITIAL_USERS.filter((u) => u.role === 'admin');
 
 function migrateSeedDataIfNeeded() {
@@ -172,11 +172,13 @@ function migrateSeedDataIfNeeded() {
         .map(sanitizeQuestionPilgan);
       const newMtk = INITIAL_QUESTIONS.filter((q) => q.id.startsWith('mtk-') && !q.id.startsWith('mtk-p4-'));
       const newMtkP4 = INITIAL_QUESTIONS.filter((q) => q.id.startsWith('mtk-p4-'));
-      const newBind = INITIAL_QUESTIONS.filter((q) => q.id.startsWith('bind-'));
-      const newIpa = INITIAL_QUESTIONS.filter((q) => q.id.startsWith('ipa-'));
+      const newBind = INITIAL_QUESTIONS.filter((q) => q.id.startsWith('bind-') && !q.id.startsWith('bind-p2-'));
+      const newBindP2 = INITIAL_QUESTIONS.filter((q) => q.id.startsWith('bind-p2-'));
+      const newIpa = INITIAL_QUESTIONS.filter((q) => q.id.startsWith('ipa-') && !q.id.startsWith('ipa-p2-'));
+      const newIpaP2 = INITIAL_QUESTIONS.filter((q) => q.id.startsWith('ipa-p2-'));
       localStorage.setItem(
         `${STORAGE_KEY_PREFIX}questions`,
-        JSON.stringify([...newMtk, ...newMtkP4, ...newBind, ...newIpa, ...nonSeedSubjects])
+        JSON.stringify([...newMtk, ...newMtkP4, ...newBind, ...newBindP2, ...newIpa, ...newIpaP2, ...nonSeedSubjects])
       );
     }
 
@@ -196,30 +198,16 @@ function migrateSeedDataIfNeeded() {
     const savedPackagesRaw = localStorage.getItem(`${STORAGE_KEY_PREFIX}packages`);
     if (savedPackagesRaw) {
       const savedPackages: ExamPackage[] = JSON.parse(savedPackagesRaw);
-      const defaultPkg1 = INITIAL_PACKAGES.find((p) => p.id === 'pkg-1');
-      const defaultPkg2 = INITIAL_PACKAGES.find((p) => p.id === 'pkg-2');
-      const defaultPkg3 = INITIAL_PACKAGES.find((p) => p.id === 'pkg-3');
-      const defaultPkg4 = INITIAL_PACKAGES.find((p) => p.id === 'pkg-4');
+      const seedPkgIds = ['pkg-1', 'pkg-2', 'pkg-3', 'pkg-4', 'pkg-5', 'pkg-6'];
       let nextPackages = savedPackages;
-      if (defaultPkg1) {
-        nextPackages = nextPackages.some((p) => p.id === 'pkg-1')
-          ? nextPackages.map((p) => (p.id === 'pkg-1' ? defaultPkg1 : p))
-          : [defaultPkg1, ...nextPackages];
-      }
-      if (defaultPkg2) {
-        nextPackages = nextPackages.some((p) => p.id === 'pkg-2')
-          ? nextPackages.map((p) => (p.id === 'pkg-2' ? defaultPkg2 : p))
-          : [...nextPackages, defaultPkg2];
-      }
-      if (defaultPkg3) {
-        nextPackages = nextPackages.some((p) => p.id === 'pkg-3')
-          ? nextPackages.map((p) => (p.id === 'pkg-3' ? defaultPkg3 : p))
-          : [...nextPackages, defaultPkg3];
-      }
-      if (defaultPkg4) {
-        nextPackages = nextPackages.some((p) => p.id === 'pkg-4')
-          ? nextPackages.map((p) => (p.id === 'pkg-4' ? defaultPkg4 : p))
-          : [...nextPackages, defaultPkg4];
+      for (const pkgId of seedPkgIds) {
+        const defaultPkg = INITIAL_PACKAGES.find((p) => p.id === pkgId);
+        if (!defaultPkg) continue;
+        if (nextPackages.some((p) => p.id === pkgId)) {
+          nextPackages = nextPackages.map((p) => (p.id === pkgId ? defaultPkg : p));
+        } else {
+          nextPackages = pkgId === 'pkg-1' ? [defaultPkg, ...nextPackages] : [...nextPackages, defaultPkg];
+        }
       }
       localStorage.setItem(`${STORAGE_KEY_PREFIX}packages`, JSON.stringify(nextPackages));
     }

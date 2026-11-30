@@ -13,8 +13,10 @@ import { mapQuestionToSheetSoal, mapSheetSoalToQuestion } from './sheetsSync';
 import { StudentAnswerItem } from '../types';
 
 test('TKA Bahasa Indonesia SD 2026 seed integrity: 29 questions with valid keys, stimuli, and existing images', () => {
-  const bindQuestions = INITIAL_QUESTIONS.filter((q) => q.mapelId === 'bahasa_indonesia');
-  assert.equal(bindQuestions.length, 29, 'Harus ada tepat 29 soal Bahasa Indonesia TKA SD 2026');
+  const bindQuestions = INITIAL_QUESTIONS.filter(
+    (q) => q.mapelId === 'bahasa_indonesia' && !q.id.startsWith('bind-p2-')
+  );
+  assert.equal(bindQuestions.length, 29, 'Harus ada tepat 29 soal Bahasa Indonesia TKA SD 2026 Paket 1');
 
   const ids = bindQuestions.map((q) => q.id);
   for (let i = 1; i <= 29; i++) {
@@ -24,7 +26,7 @@ test('TKA Bahasa Indonesia SD 2026 seed integrity: 29 questions with valid keys,
   const stimulusMap = new Map(INITIAL_STIMULI.map((s) => [s.id, s]));
   const assetRefs: string[] = [];
 
-  for (const s of INITIAL_STIMULI.filter((st) => st.id.startsWith('stm-bind-'))) {
+  for (const s of INITIAL_STIMULI.filter((st) => st.id.startsWith('stm-bind-') && !st.id.startsWith('stm-bind-p2-'))) {
     assert.ok(s.judul.trim().length > 0, `${s.id} judul tidak boleh kosong`);
     assert.ok(s.teks.trim().length > 0, `${s.id} teks tidak boleh kosong`);
     if (s.gambarUrl) assetRefs.push(s.gambarUrl);
@@ -150,7 +152,9 @@ test('Bahasa Indonesia sample sessions reference valid bind-1..bind-29 IDs', () 
 });
 
 test('Google Sheets sync round-trip preserves all 29 Bahasa Indonesia questions, keys, stimuli, and images', () => {
-  const bindQuestions = INITIAL_QUESTIONS.filter((q) => q.mapelId === 'bahasa_indonesia');
+  const bindQuestions = INITIAL_QUESTIONS.filter(
+    (q) => q.mapelId === 'bahasa_indonesia' && !q.id.startsWith('bind-p2-')
+  );
   const rows = bindQuestions.map((q) =>
     mapQuestionToSheetSoal(q, INITIAL_PACKAGES, INITIAL_STIMULI)
   );

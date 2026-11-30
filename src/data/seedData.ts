@@ -465,6 +465,169 @@ Uuuh! Aku kesal sekali. Lebih baik aku menggambar saja. Sebaiknya, aku melatih k
 Wah, ada lomba menggambar! Aku pun mengirimkan gambarku. Beberapa hari kemudian, tiba-tiba Mama memberitahuku. Katanya, aku menang lomba menggambar! Mama bangga sekali denganku. Mama sadar bahwa setiap anak memiliki kelebihan masing-masing. Aku senang akhirnya Mama menerima bakatku apa adanya.`,
     sumber: 'Budi Kemdikbud — Baca Buku: Mama, Aku Bukan Dia',
   },
+  // ================= STIMULI BAHASA INDONESIA TKA SD 2026 PAKET 2 (UPT TIMUR) =================
+  {
+    id: 'stm-bind-p2-1',
+    judul: 'Koleksi di Toko Melodi',
+    teks: `Toko Melodi adalah sebuah toko alat musik yang terletak di Jalan Harmoni. Bagian depan toko dirancang dari kaca bening. Di balik kaca itu, beberapa alat musik dipajang menghadap ke luar. Siapa pun yang lewat bisa langsung melihat koleksinya.
+
+Beberapa jenis gitar dipajang berjajar. Ada gitar akustik, gitar elektrik, dan gitar bass. Gitar-gitar tersebut memiliki ukuran badan dan leher yang berbeda. Permukaannya tampak halus dan mengkilap. Gitar akustik berwarna cokelat muda dengan corak cokelat tua. Badannya terbuat dari kayu. Enam senar baja tipis terpasang sejajar dengan penyetel senar. Gitar elektrik terlihat menonjol dengan warna merah menyala. Bentuknya lebih ramping. Sementara itu, gitar bass memiliki ukuran leher lebih panjang. Gitar ini dilengkapi empat senar tebal.
+
+Gitar dimainkan dengan cara dipetik. Saat salah satu senar dipetik, senar akan bergetar. Badan gitar juga ikut bergetar. Jika senar dikencangkan, nada menjadi lebih tinggi. Perubahan ketegangan senar terlihat nyata. Senar bergetar lebih cepat atau lebih lambat sesuai nada.
+
+Di dekat pintu masuk, dipajang sebuah biola kayu. Warna cokelat tua mendominasi permukaannya. Ukurannya lebih kecil daripada gitar. Empat senar tipis tersusun sejajar di atas badan. Di sampingnya terdapat keyboard elektrik berwarna hitam dengan tuts putih. Permukaannya datar dan dilengkapi beberapa tombol kecil untuk mengatur nada dan irama.`,
+    sumber: 'Soal Bahasa Indonesia UPT Timur (dengan penyesuaian)',
+    gambarUrl: '/assets/bind_tka_p2/stm_toko_melodi.png',
+    gambarAlt: 'Ilustrasi etalase kaca Toko Melodi berisi gitar akustik, gitar elektrik, gitar bass, keyboard, dan biola',
+  },
+  {
+    id: 'stm-bind-p2-2',
+    judul: 'Laporan Hasil Pengamatan: Proses Pembuatan Tempe Kedelai',
+    teks: `Nama kegiatan : Pengamatan Proses Pembuatan Tempe Kedelai
+Lokasi pengamatan : Rumah Produksi Tempe Mekarsari
+Tanggal pengamatan : 15 Januari 2026
+Nama pengamat : Ardiansyah
+
+Catatan Selama Pengamatan :
+Pengamatan ini bertujuan untuk mengetahui proses pembuatan tempe kedelai. Pada kegiatan ini, saya mengamati langsung setiap tahapannya. Pengamatan dilakukan dengan memperhatikan kedelai pada berbagai tahap fermentasi.
+
+Proses pembuatan tempe dimulai dari perendaman kedelai hingga mengembang. Kedelai kemudian direbus, dikupas kulitnya, dicuci, dan ditiriskan. Selanjutnya, kedelai diberi ragi tempe dan diaduk hingga merata. Kedelai dibungkus menggunakan plastik atau daun pisang sebelum disimpan untuk proses fermentasi. Pada tahap ini, saya *ambil bagian* dengan membantu membungkusnya.
+
+Pada hari pertama fermentasi, kedelai berwarna kekuningan dan masih tampak terpisah. Hari kedua, mulai terlihat benang-benang putih tipis di permukaan kedelai. Aroma fermentasi mulai tercium. Pada hari ketiga, benang putih semakin banyak dan menutupi hampir seluruh permukaan kedelai. Tekstur kedelai menjadi lebih padat dan aroma khas tempe tercium dengan jelas. Hari keempat fermentasi, kedelai berubah menjadi tempe. Warnanya tampak putih merata dengan bentuk menyatu sempurna. Tempe tersebut siap dikonsumsi.
+
+Berdasarkan hasil pengamatan, pembuatan tempe dilakukan melalui proses fermentasi. Kedelai mengalami perubahan warna, tekstur, aroma, dan bentuk akibat aktivitas ragi. Pengamatan ini memberikan pemahaman tentang tahapan pembuatan tempe serta pentingnya proses fermentasi.`,
+    sumber: 'Soal Bahasa Indonesia UPT Timur (dengan penyesuaian)',
+  },
+  {
+    id: 'stm-bind-p2-3',
+    judul: 'Teks Pidato: Membiasakan Keterampilan Menulis',
+    teks: `Anak-anak yang Ibu banggakan,
+
+Menulis merupakan salah satu keterampilan penting yang perlu dimiliki setiap siswa. Kegiatan ini sering dilakukan dalam pembelajaran di sekolah. Contoh kegiatan ini yaitu mengerjakan tugas, mencatat pelajaran, dan menyampaikan gagasan.
+
+Keterampilan menulis berperan penting dalam pembelajaran. Kegiatan menulis membantu kalian menyusun ide secara rapi dan teratur. Tulisan yang jelas memudahkan orang lain memahaminya. Menulis dapat melatih ketelitian dalam memilih kata dan menyusun kalimat. Selain itu, menulis juga dapat meningkatkan rasa percaya diri saat berpendapat.
+
+Kebiasaan menulis dapat tumbuh melalui latihan yang dilakukan secara rutin. Membaca berbagai bacaan dapat menambah wawasan dan memperkaya ide tulisan. Membaca membantu kita menemukan informasi dan inspirasi dari pengalaman atau pemikiran orang lain. Hal ini membuat ide-ide dalam menulis menjadi lebih beragam dan kreatif. Selain membaca, pengalaman sehari-hari juga dapat dijadikan bahan untuk menulis. Cerita tentang pengalaman di rumah atau di sekolah dapat menjadi bahan tulisan. Latihan yang dilakukan dengan sungguh-sungguh dapat mengembangkan ide dan gagasan menjadi *buah pena*.
+
+Anak-anak, mari kita mulai membiasakan diri untuk menulis dengan baik. Catat pengalaman, gagasan, atau hal-hal menarik yang kalian temui. Semakin sering berlatih, kemampuan menulis kalian akan semakin terasah. Jangan ragu untuk mencobanya. Setiap kata yang kalian tulis adalah langkah menuju keberhasilan.`,
+    sumber: 'Soal Bahasa Indonesia UPT Timur (dengan penyesuaian)',
+  },
+  {
+    id: 'stm-bind-p2-4',
+    judul: 'Surat Pribadi: Pengalaman Lomba Menulis Cerpen',
+    teks: `Yogyakarta, 19 Januari 2026
+
+Untuk sahabatku, Sindi
+Jalan Teratai No. 25, Lebak, Banten
+
+Halo, Sindi! Apa kabarmu di sana? Semoga selalu sehat dan bahagia. Aku di Jogja dalam keadaan baik. Sudah lama rasanya kita tidak saling berkabar. Melalui surat ini, aku ingin berbagi cerita. Semoga kamu senang membacanya.
+
+Minggu lalu, aku ikut lomba menulis cerpen. Lomba dilaksanakan di Perpustakaan Pelita. Cerita yang aku tulis berjudul Petualangan di Kota Hujan. Aku merancang alur cerita agar mudah dipahami dan menarik. Setiap kata dipilih dengan cermat supaya kalimat terasa hidup.
+
+Saat pengumuman pemenang, jantungku berdebar kencang. Rasanya sulit dipercaya. Namaku disebut sebagai juara dua. Aku menangis haru teringat semua perjuangan menulis cerita itu. Ucapan syukur kupanjatkan atas keberhasilan ini.
+
+Aku dipanggil maju untuk menerima piala. Aku menerima piala itu dengan bahagia. Kegembiraanku semakin bertambah saat diminta mengambil undian berhadiah. Aku ambil gulungan kertas undian dan membukanya. Di dalamnya tertulis hadiah berupa ransel. Aku sangat senang. Rasanya seperti **kejatuhan bulan**. Aku ingin segera membawa pulang hadiah itu.
+
+Pengalaman ini sangat berkesan bagiku. Aku menjadi semakin bersemangat untuk terus belajar menulis. Aku berharap suatu saat kita bisa menulis cerita bersama, sahabat penaku. Aku sangat menantikan balasan darimu. Terima kasih sudah membaca suratku.
+
+Salam hangat,
+Martha`,
+    sumber: 'Soal Bahasa Indonesia UPT Timur (dengan penyesuaian)',
+  },
+  {
+    id: 'stm-bind-p2-5',
+    judul: 'Waspada Tanah Longsor',
+    teks: `Tanah longsor adalah peristiwa geologi akibat pergerakan massa tanah atau batuan. Pergerakan terjadi karena tanah kehilangan kestabilan dan bergerak menurun. Tanah longsor sering terjadi di lereng bukit atau gunung. Fenomena ini termasuk bencana alam yang merusak lingkungan dan mengancam keselamatan manusia.
+
+Penyebab tanah longsor ada dua, yaitu faktor alam dan manusia. Faktor alam yang paling umum adalah hujan deras berkepanjangan. Air hujan membuat tanah menjadi jenuh sehingga kehilangan kestabilan. Lereng bukit yang curam mempercepat pergeseran massa tanah. Gempa bumi juga dapat memicu longsor. Getaran gempa mengguncang lempengan tanah sehingga terjadi pergerakan. Faktor manusia turut memperburuk risiko bencana ini. Penebangan pohon dan pembangunan di lereng melemahkan struktur tanah. Kurangnya tanaman akan mempercepat erosi dan pergerakan tanah.
+
+Tanah longsor dapat menimbulkan berbagai dampak bagi manusia dan lingkungan. Rumah, jalan, sawah, dan fasilitas lainnya bisa rusak atau tertimbun tanah. Sungai yang tersumbat longsor dapat menimbulkan banjir. Selain itu, tanah longsor merusak ekosistem, seperti hutan dan habitat hewan. Bencana ini juga dapat melukai atau membahayakan nyawa manusia.
+
+Beberapa langkah dapat dilakukan untuk mencegah tanah longsor. Upaya tersebut antara lain penanaman pohon, pembuatan terasering, dan perbaikan drainase. Masyarakat juga sebaiknya menjauhi daerah rawan saat hujan deras. Kesadaran menjaga lingkungan sangat penting untuk mencegah longsor.`,
+    sumber: 'Soal Bahasa Indonesia UPT Timur (dengan penyesuaian)',
+    gambarUrl: '/assets/bind_tka_p2/stm_tanah_longsor.png',
+    gambarAlt: 'Ilustrasi bencana tanah longsor di lereng bukit yang menimpa permukiman',
+  },
+  {
+    id: 'stm-bind-p2-6',
+    judul: 'Cara Membuat Bunga Sepatu dari Kertas Lipat',
+    teks: `Alat dan Bahan:
+1. Kertas lipat warna merah ukuran 12 cm x 12 cm
+2. Kertas lipat warna kuning ukuran 2 cm x 8 cm dan 3 cm x 8 cm
+3. Kertas lipat warna hijau (ukuran sesuai kebutuhan)
+4. Gunting
+5. Lem
+
+Langkah-langkah:
+1. Lipat kertas merah membentuk segitiga. Lakukan sebanyak tiga kali lipatan.
+2. Gunting ujung lipatan kertas membentuk lengkungan agar menyerupai mahkota bunga.
+3. Buka lipatan kertas hingga membentuk delapan bagian mahkota bunga. Potong tiga bagian dan rekatkan lima bagian sisanya menggunakan lem.
+4. Gulung kertas kuning ukuran 3 cm × 8 cm sebagai putik. Gunting kertas 2 cm × 8 cm membentuk rumbai dan lilitkan di sekeliling putik.
+5. Lubangi bagian tengah mahkota bunga. Masukkan putik dan rekatkan dengan lem agar tidak mudah lepas.
+6. Buat tangkai bunga dengan menggulung kertas hijau membentuk silinder. Lem tepi kertas agar gulungan merekat kuat.
+7. Buat daun dan kelopak dari kertas hijau sesuai bentuk yang diinginkan.
+8. Rangkai mahkota, kelopak, tangkai, dan daun. Rekatkan dengan lem hingga menyatu dengan baik.`,
+    sumber: 'https://www.youtube.com/watch?v=IoCIk3h8Rkw (dengan penyesuaian)',
+    gambarUrl: '/assets/bind_tka_p2/stm_bunga_sepatu.png',
+    gambarAlt: 'Panduan 8 langkah foto cara membuat bunga sepatu dari kertas lipat',
+  },
+  {
+    id: 'stm-bind-p2-7',
+    judul: 'Biomassa, Energi Terbarukan untuk Masa Depan',
+    teks: `Biomassa merupakan bahan organik yang dapat dimanfaatkan sebagai sumber energi terbarukan. Bahan organik tersebut berasal dari tumbuhan, hewan, dan limbah alam. Biomassa telah dimanfaatkan manusia sejak zaman dahulu. Pemanfaatannya terus berkembang seiring kemajuan teknologi modern.
+
+Terdapat tiga jenis biomassa yang sering dimanfaatkan, yaitu biodiesel, biogas, dan bioetanol. Biodiesel adalah bahan bakar yang sifatnya mirip dengan minyak diesel atau solar. Bahan bakar ini berasal dari bahan hayati, seperti lemak hewani dan minyak nabati. Bahan bakar biodiesel lebih ramah lingkungan dibandingkan bahan bakar biasa. Emisi gas buangannya lebih rendah dibandingkan diesel atau solar. Biogas merupakan biomassa yang dihasilkan dari gas metana. Gas tersebut terbentuk melalui proses fermentasi pupuk organik dan limbah oleh bakteri anaerob. Bioetanol merupakan biomassa yang terbuat dari karbohidrat atau gula. Bahan ini berasal dari tanaman seperti sagu, jagung, tebu, dan berbagai jenis ubi. Bioetanol digunakan sebagai bahan bakar cair.
+
+Biomassa memberikan banyak manfaat bagi manusia dan lingkungan. Biodiesel, biogas, dan bioetanol tidak hanya menyediakan energi, tetapi juga ramah lingkungan. Energi biomassa membantu mengurangi limbah organik dari rumah tangga dan industri. Biaya pemanfaatannya relatif terjangkau sehingga lebih hemat. Biomassa juga membuat manusia bisa mengurangi ketergantungan pada energi fosil.`,
+    sumber: 'Soal Bahasa Indonesia UPT Timur (dengan penyesuaian)',
+    gambarUrl: '/assets/bind_tka_p2/stm_biomassa.png',
+    gambarAlt: 'Ilustrasi pengolahan biomassa dan sumber energi terbarukan',
+  },
+  {
+    id: 'stm-bind-p2-8',
+    judul: 'Puisi: Ruh Budaya Yogyakarta',
+    teks: `Mentari menyingkap tabir pagi di tanah Mataram
+Derap manusia mengalir seirama denyut zaman
+Bangunan purba berdiri sebagai saksi bisu sejarah
+Di balik dinding keraton, nilai luhur tetap dipelihara
+Tradisi bersemayam dalam gerak dan bunyi yang sarat makna
+Tarian menjadi bahasa, irama menjelma nasihat
+Kesantunan tumbuh dari laku yang diwariskan perlahan
+Karena tak lapuk oleh hujan, tak lekang oleh panas
+Anak menari di pendopo, langkahnya bersatu dengan irama
+Warga menyemai budaya dalam setiap gema pertunjukan
+Budaya dijaga menembus batas ruang dan waktu
+Yogyakarta hidup sebagai jiwa yang terus bernapas`,
+    sumber: 'Soal Bahasa Indonesia UPT Timur (dengan penyesuaian)',
+  },
+  {
+    id: 'stm-bind-p2-9',
+    judul: 'Bukan Jamu Biasa',
+    teks: `Tinuk selalu bersemangat menabung setiap kali melihat teman-temannya bersepeda ke sekolah. Ia ingin memiliki sepeda sendiri. Namun, harapan Tinuk surut ketika melihat jamu buatan ibunya tidak habis terjual. Jika jamu tidak laku, kemungkinan uang sakunya akan berkurang sehingga tidak bisa menabung.
+
+Tinuk berinisiatif membantu ibu. Ia membawa jamu ke lapangan dan mencoba menjualnya kepada teman-temannya. Sayangnya, mereka tidak menyukai jamu yang pahit. Tinuk memutar otak dan mendapatkan ide untuk membuat jamu dengan rasa berbeda. Ia pulang ke rumah dan mulai mencoba berbagai bahan. Beberapa kali ia mencoba tetapi selalu gagal.
+
+Tinuk merasa bersalah karena menghabiskan bahan jamu. Ia rela menggunakan uang tabungannya untuk membeli bahan. Tinuk kemudian mencoba lagi meracik jamu yang sehat dan enak dengan dibantu ibu. Racikan kali ini berhasil. Tinuk merasa senang. Ia kemudian mengemas jamu itu ke dalam botol-botol plastik. Ia juga membuat label, memberi nama jamu, dan mempromosikannya dengan selebaran. Usaha Tinuk membuahkan hasil. Jamu botol buatan Ibu dan Tinuk mulai diminati banyak orang.
+
+Tabungan Tinuk pun terus bertambah hingga akhirnya cukup untuk membeli sepeda impiannya. Sepeda tersebut akan digunakan Tinuk untuk berangkat ke sekolah. Sore harinya, Tinuk akan memanfaatkan sepeda itu untuk berkeliling menjual jamu. Ibu merasa bangga melihat usaha dan ketekunan Tinuk.`,
+    sumber: 'https://www.letsreadasia.org/ (dengan penyesuaian)',
+    gambarUrl: '/assets/bind_tka_p2/stm_bukan_jamu_biasa.png',
+    gambarAlt: 'Ilustrasi Tinuk dan ibunya menjual jamu kemasan botol kepada warga',
+  },
+  {
+    id: 'stm-bind-p2-10',
+    judul: 'Tori Si Pahlawan',
+    teks: `Setiap tahun, kawanan tonggeret mengadakan perlombaan menari, menyanyi, dan balap terbang. Tori, seekor tonggeret betina, sangat menyukai balap terbang. Ia ingin ikut serta dalam perlombaan itu. Namun, keinginannya ditolak oleh kepala suku yang memandangnya *sebelah mata*. Perlombaan hanya boleh diikuti tonggeret jantan karena dianggap lebih cepat dan kuat.
+
+Tori mencoba membuktikan kemampuannya tetapi terjatuh dan ditertawakan. Orang tuanya pun tidak mendukung keinginannya. Tori merasa sedih dan tidak diperlakukan adil. Meski begitu, Tori tidak menyerah. Ia memutuskan berlatih terbang diam-diam. Latihan itu sangat melelahkan dan hampir membuatnya putus asa. Tori beristirahat di dahan daun. Ia melihat seekor ibu burung yang menyemangati anaknya agar tetap berani. Hal itu menyadarkan Tori bahwa keberanian adalah kunci untuk mencoba. Ia terus berlatih hingga bisa terbang cepat.
+
+Pada hari perlombaan, Tori diam-diam ikut balapan. Namun, saat hampir mencapai garis finis, seekor burung gagak datang menyerang kawanan tonggeret. Tanpa ragu, Tori mengalihkan perhatian burung gagak demi menyelamatkan teman-temannya. Ia terluka dan gagal mencapai garis finis.
+
+Keberanian dan pengorbanan Tori membuat semua tonggeret kagum. Kepala suku mendekatinya dan menyatakan Tori sebagai pahlawan. Semua tonggeret bertepuk tangan dan bersorak gembira. Tori berhasil membuktikan bahwa tonggeret betina juga kuat dan cepat. Setelah peristiwa itu, perlombaan terbang pun boleh diikuti oleh semua tonggeret.`,
+    sumber: 'https://www.letsreadasia.org/ (dengan penyesuaian)',
+    gambarUrl: '/assets/bind_tka_p2/stm_tori_si_pahlawan.png',
+    gambarAlt: 'Ilustrasi Tori si tonggeret pemberani bersama kawanan tonggeret di hutan',
+  },
 ];
 
 export const INITIAL_QUESTIONS: Question[] = [
@@ -2862,6 +3025,813 @@ Apa kemungkinan yang dirasakan oleh Dinda ketika Lianne selalu dibandingkan deng
     updatedAt: '2026-02-01T09:29:00Z',
   },
 
+  // ================= BAHASA INDONESIA TKA SD 2026 PAKET 2 (UPT TIMUR - 30 SOAL) =================
+  // BIND P2 1: PILGAN (Toko Melodi - Identifikasi Objek)
+  {
+    id: 'bind-p2-1',
+    mapelId: 'bahasa_indonesia',
+    stimulusId: 'stm-bind-p2-1',
+    topik: 'Pemahaman Tekstual & Deskripsi Objek',
+    tingkatKesulitan: 'mudah',
+    modelSoal: 'pilgan',
+    teksSoal: 'Objek apa yang digambarkan oleh empat senar tipis tersusun sejajar di atas badan pada teks tersebut?',
+    pilganKunci: 'D',
+    pilganOptions: [
+      { label: 'A', teks: 'Keyboard elektrik' },
+      { label: 'B', teks: 'Gitar akustik' },
+      { label: 'C', teks: 'Gitar klasik' },
+      { label: 'D', teks: 'Biola kayu' },
+    ],
+    pembahasan: `Pada paragraf keempat teks "Koleksi di Toko Melodi" dijelaskan: "Di dekat pintu masuk, dipajang sebuah biola kayu... Empat senar tipis tersusun sejajar di atas badan." Jadi objek yang dimaksud adalah biola kayu (D).`,
+    pembuatId: 'usr-guru-2',
+    pembuatNama: 'Dra. Siti Rahmawati',
+    createdAt: '2026-02-02T09:01:00Z',
+    updatedAt: '2026-02-02T09:01:00Z',
+  },
+  // BIND P2 2: MCMA (Toko Melodi - Perubahan pada Gitar)
+  {
+    id: 'bind-p2-2',
+    mapelId: 'bahasa_indonesia',
+    stimulusId: 'stm-bind-p2-1',
+    topik: 'Pemahaman Tekstual & Informasi Tersurat',
+    tingkatKesulitan: 'sedang',
+    modelSoal: 'mcma',
+    teksSoal: 'Apa saja perubahan yang terjadi pada gitar saat dimainkan berdasarkan teks tersebut? Pilihlah jawaban yang benar! Jawaban benar lebih dari satu.',
+    mcmaKunci: ['A', 'B'],
+    mcmaScoringMode: 'proportional',
+    mcmaOptions: [
+      { id: 'A', label: 'A', teks: 'Badan gitar akan ikut bergetar saat senar dipetik.' },
+      { id: 'B', label: 'B', teks: 'Nada menjadi lebih rendah saat senar dikendurkan.' },
+      { id: 'C', label: 'C', teks: 'Nada yang dihasilkan akan lambat saat senar dikencangkan.' },
+    ],
+    pembahasan: `Berdasarkan paragraf ketiga: saat senar dipetik, badan gitar juga ikut bergetar (A benar). Jika senar dikencangkan, nada menjadi lebih tinggi, sehingga sebaliknya jika senar dikendurkan, nada menjadi lebih rendah (B benar). Pernyataan C keliru karena ketegangan senar memengaruhi kecepatan getar dan tinggi-rendah nada (jika dikencangkan, getaran lebih cepat dan nada lebih tinggi).`,
+    pembuatId: 'usr-guru-2',
+    pembuatNama: 'Dra. Siti Rahmawati',
+    createdAt: '2026-02-02T09:02:00Z',
+    updatedAt: '2026-02-02T09:02:00Z',
+  },
+  // BIND P2 3: PILGAN (Toko Melodi - Evaluasi Pendapat Tokoh)
+  {
+    id: 'bind-p2-3',
+    mapelId: 'bahasa_indonesia',
+    stimulusId: 'stm-bind-p2-1',
+    topik: 'Evaluasi & Kesesuaian Pendapat dengan Teks',
+    tingkatKesulitan: 'sedang',
+    modelSoal: 'pilgan',
+    teksSoal: `Setelah membaca teks tersebut, Udin dan Dito saling berpendapat.
+Udin : “Wah, ternyata gitar itu banyak jenisnya ya, Dit! Semua memiliki ukuran dan jumlah senar yang sama, jadi sulit dibedakan.”
+Dito : “Ah, sepertinya tidak begitu, Din. Ukuran badannya memang sama tetapi jumlah senarnya berbeda. Gitar akustik memiliki enam senar sedangkan gitar bass hanya memiliki empat senar.”
+Udin : “Oh, begitu ya. Jadi, jumlah senar gitar bass sama dengan gitar elektrik.”
+
+Manakah pendapat yang benar berdasarkan teks tersebut?`,
+    pilganKunci: 'D',
+    pilganOptions: [
+      { label: 'A', teks: 'Pendapat Udin karena semua gitar memiliki jumlah senar yang sama.' },
+      { label: 'B', teks: 'Pendapat Dito karena semua jenis gitar memiliki ukuran badan yang sama.' },
+      { label: 'C', teks: 'Pendapat Udin karena gitar bass dan gitar elektrik memiliki jumlah senar yang sama.' },
+      { label: 'D', teks: 'Pendapat Dito karena gitar akustik dan gitar bass memiliki jumlah senar yang berbeda.' },
+    ],
+    pembahasan: `Pada paragraf kedua dijelaskan bahwa gitar akustik memiliki enam senar baja tipis, sedangkan gitar bass dilengkapi empat senar tebal. Oleh karena itu, pendapat Dito yang menyatakan bahwa gitar akustik (6 senar) dan gitar bass (4 senar) memiliki jumlah senar berbeda adalah tepat (D).`,
+    pembuatId: 'usr-guru-2',
+    pembuatNama: 'Dra. Siti Rahmawati',
+    createdAt: '2026-02-02T09:03:00Z',
+    updatedAt: '2026-02-02T09:03:00Z',
+  },
+  // BIND P2 4: MCMA (Laporan Pengamatan - Kosakata Khusus)
+  {
+    id: 'bind-p2-4',
+    mapelId: 'bahasa_indonesia',
+    stimulusId: 'stm-bind-p2-2',
+    topik: 'Kosakata Umum dan Kosakata Khusus',
+    tingkatKesulitan: 'sedang',
+    modelSoal: 'mcma',
+    teksSoal: 'Berdasarkan teks tersebut, manakah yang termasuk dalam kosakata khusus? Pilihlah jawaban yang benar! Jawaban benar lebih dari satu.',
+    mcmaKunci: ['A', 'B'],
+    mcmaScoringMode: 'proportional',
+    mcmaOptions: [
+      { id: 'A', label: 'A', teks: 'Tempe kedelai' },
+      { id: 'B', label: 'B', teks: 'Daun pisang' },
+      { id: 'C', label: 'C', teks: 'Plastik' },
+    ],
+    pembahasan: `Berdasarkan kunci jawaban resmi, istilah yang merujuk spesifik pada objek dan bahan khas dalam laporan pengamatan pembuatan tempe tersebut adalah "Tempe kedelai" (1) dan "Daun pisang" (2), sedangkan "Plastik" bersifat lebih umum.`,
+    pembuatId: 'usr-guru-2',
+    pembuatNama: 'Dra. Siti Rahmawati',
+    createdAt: '2026-02-02T09:04:00Z',
+    updatedAt: '2026-02-02T09:04:00Z',
+  },
+  // BIND P2 5: PILGAN (Laporan Pengamatan - Makna Ungkapan "ambil bagian")
+  {
+    id: 'bind-p2-5',
+    mapelId: 'bahasa_indonesia',
+    stimulusId: 'stm-bind-p2-2',
+    topik: 'Menjelaskan Makna Ungkapan',
+    tingkatKesulitan: 'mudah',
+    modelSoal: 'pilgan',
+    teksSoal: 'Apa makna ungkapan yang bercetak miring pada teks tersebut?',
+    pilganKunci: 'C',
+    pilganOptions: [
+      { label: 'A', teks: 'Mengetahui cara pembuatan tempe melalui kegiatan membungkus tempe.' },
+      { label: 'B', teks: 'Ikut mengambil bagian tempe yang telah dibungkus untuk dibawa pulang.' },
+      { label: 'C', teks: 'Ikut terlibat langsung dalam salah satu tahapan pembuatan tempe.' },
+      { label: 'D', teks: 'Mengamati proses pembuatan tempe dari awal hingga akhir.' },
+    ],
+    pembahasan: `Ungkapan bercetak miring "ambil bagian" pada kalimat "Pada tahap ini, saya ambil bagian dengan membantu membungkusnya" bermakna ikut serta atau terlibat langsung dalam salah satu tahapan kegiatan tersebut (C).`,
+    pembuatId: 'usr-guru-2',
+    pembuatNama: 'Dra. Siti Rahmawati',
+    createdAt: '2026-02-02T09:05:00Z',
+    updatedAt: '2026-02-02T09:05:00Z',
+  },
+  // BIND P2 6: KATEGORI (Laporan Pengamatan - Sistematika Laporan)
+  {
+    id: 'bind-p2-6',
+    mapelId: 'bahasa_indonesia',
+    stimulusId: 'stm-bind-p2-2',
+    topik: 'Evaluasi Struktur Laporan Hasil Pengamatan',
+    tingkatKesulitan: 'sulit',
+    modelSoal: 'kategori',
+    teksSoal: 'Pernyataan manakah yang sesuai mengenai laporan hasil pengamatan tersebut? Tentukan Sesuai atau Tidak Sesuai untuk setiap pernyataan berikut!',
+    kategoriLabels: ['Sesuai', 'Tidak Sesuai'],
+    kategoriScoringMode: 'per_row',
+    kategoriPernyataan: [
+      {
+        id: 'bp2-6-stmt-1',
+        teks: 'Laporan disusun urut mulai dari hasil pengamatan, tujuan, dan kesimpulan.',
+        kunciJawaban: 'Sesuai',
+      },
+      {
+        id: 'bp2-6-stmt-2',
+        teks: 'Hasil pengamatan ditulis secara runtut dan sesuai dengan tujuan pengamatan.',
+        kunciJawaban: 'Tidak Sesuai',
+      },
+      {
+        id: 'bp2-6-stmt-3',
+        teks: 'Kesimpulan ditulis tanpa berdasarkan hasil pengamatan yang dijelaskan sebelumnya.',
+        kunciJawaban: 'Tidak Sesuai',
+      },
+    ],
+    pembahasan: `Sesuai kunci jawaban resmi UPT Timur: pernyataan 1 bernilai Sesuai (S), pernyataan 2 bernilai Tidak Sesuai (TS), dan pernyataan 3 bernilai Tidak Sesuai (TS) karena kesimpulan dalam laporan ditulis berdasarkan hasil pengamatan sebelumnya.`,
+    pembuatId: 'usr-guru-2',
+    pembuatNama: 'Dra. Siti Rahmawati',
+    createdAt: '2026-02-02T09:06:00Z',
+    updatedAt: '2026-02-02T09:06:00Z',
+  },
+  // BIND P2 7: MCMA (Pidato - Kosakata Umum)
+  {
+    id: 'bind-p2-7',
+    mapelId: 'bahasa_indonesia',
+    stimulusId: 'stm-bind-p2-3',
+    topik: 'Kosakata Umum dan Kosakata Khusus',
+    tingkatKesulitan: 'sedang',
+    modelSoal: 'mcma',
+    teksSoal: 'Berdasarkan teks tersebut, manakah yang termasuk dalam kosakata umum? Pilihlah jawaban yang benar! Jawaban benar lebih dari satu.',
+    mcmaKunci: ['A', 'C'],
+    mcmaScoringMode: 'proportional',
+    mcmaOptions: [
+      { id: 'A', label: 'A', teks: 'Menulis' },
+      { id: 'B', label: 'B', teks: 'Mencatat' },
+      { id: 'C', label: 'C', teks: 'Membaca' },
+    ],
+    pembahasan: `Dalam teks pidato tentang keterampilan berbahasa, kata "Menulis" (1) dan "Membaca" (3) merupakan kosakata umum yang dipakai secara luas dalam berbagai konteks kegiatan literasi.`,
+    pembuatId: 'usr-guru-2',
+    pembuatNama: 'Dra. Siti Rahmawati',
+    createdAt: '2026-02-02T09:07:00Z',
+    updatedAt: '2026-02-02T09:07:00Z',
+  },
+  // BIND P2 8: PILGAN (Pidato - Makna Ungkapan "buah pena")
+  {
+    id: 'bind-p2-8',
+    mapelId: 'bahasa_indonesia',
+    stimulusId: 'stm-bind-p2-3',
+    topik: 'Menjelaskan Makna Ungkapan',
+    tingkatKesulitan: 'mudah',
+    modelSoal: 'pilgan',
+    teksSoal: 'Apa makna ungkapan yang bercetak miring pada teks tersebut?',
+    pilganKunci: 'B',
+    pilganOptions: [
+      { label: 'A', teks: 'Tulisan yang hanya menceritakan pengalaman penulis.' },
+      { label: 'B', teks: 'Karya tulis yang tercipta dari ide dan gagasan penulis.' },
+      { label: 'C', teks: 'Latihan yang dilakukan untuk mengembangkan ide.' },
+      { label: 'D', teks: 'Hasil pemikiran penulis yang beragam dan kreatif.' },
+    ],
+    pembahasan: `Ungkapan bercetak miring "buah pena" bermakna hasil karya tulis atau karangan yang diciptakan dari ide dan gagasan penulis (B).`,
+    pembuatId: 'usr-guru-2',
+    pembuatNama: 'Dra. Siti Rahmawati',
+    createdAt: '2026-02-02T09:08:00Z',
+    updatedAt: '2026-02-02T09:08:00Z',
+  },
+  // BIND P2 9: PILGAN (Pidato - Pernyataan Pendukung Kalimat)
+  {
+    id: 'bind-p2-9',
+    mapelId: 'bahasa_indonesia',
+    stimulusId: 'stm-bind-p2-3',
+    topik: 'Menemukan Kalimat & Gagasan Pendukung',
+    tingkatKesulitan: 'mudah',
+    modelSoal: 'pilgan',
+    teksSoal: 'Pernyataan manakah yang mendukung kalimat “Membaca berbagai bacaan dapat menambah wawasan dan memperkaya ide tulisan”?',
+    pilganKunci: 'A',
+    pilganOptions: [
+      { label: 'A', teks: 'Kegiatan membaca membantu kita menemukan inspirasi.' },
+      { label: 'B', teks: 'Pengalaman sehari-hari bisa menambah ide yang beragam.' },
+      { label: 'C', teks: 'Latihan dengan sungguh-sungguh dapat mengembangkan ide.' },
+      { label: 'D', teks: 'Cerita tentang pengalaman di rumah dapat menjadi bahan tulisan.' },
+    ],
+    pembahasan: `Pada paragraf ketiga tepat setelah kalimat tersebut tertulis: "Membaca membantu kita menemukan informasi dan inspirasi dari pengalaman atau pemikiran orang lain." Jadi pernyataan pendukung yang tepat adalah A.`,
+    pembuatId: 'usr-guru-2',
+    pembuatNama: 'Dra. Siti Rahmawati',
+    createdAt: '2026-02-02T09:09:00Z',
+    updatedAt: '2026-02-02T09:09:00Z',
+  },
+  // BIND P2 10: PILGAN (Surat Pribadi - Makna Ungkapan "kejatuhan bulan")
+  {
+    id: 'bind-p2-10',
+    mapelId: 'bahasa_indonesia',
+    stimulusId: 'stm-bind-p2-4',
+    topik: 'Menjelaskan Makna Ungkapan',
+    tingkatKesulitan: 'mudah',
+    modelSoal: 'pilgan',
+    teksSoal: 'Apa makna ungkapan yang bercetak tebal pada teks tersebut?',
+    pilganKunci: 'B',
+    pilganOptions: [
+      { label: 'A', teks: 'Martha menangis haru saat menerima piala lomba menulis cerpen.' },
+      { label: 'B', teks: 'Martha merasa beruntung karena mendapat hadiah berupa ransel.' },
+      { label: 'C', teks: 'Marta senang mendapat juara dua dalam lomba menulis cerpen.' },
+      { label: 'D', teks: 'Martha bersemangat ingin segera membawa pulang hadiahnya.' },
+    ],
+    pembahasan: `Ungkapan bercetak tebal "kejatuhan bulan" bermakna mendapat keberuntungan besar atau rezeki yang tidak disangka-sangka. Dalam konteks surat, Martha merasa sangat beruntung memperoleh hadiah undian berupa ransel (B).`,
+    pembuatId: 'usr-guru-2',
+    pembuatNama: 'Dra. Siti Rahmawati',
+    createdAt: '2026-02-02T09:10:00Z',
+    updatedAt: '2026-02-02T09:10:00Z',
+  },
+  // BIND P2 11: MCMA (Surat Pribadi - Peristiwa yang Dialami Penulis)
+  {
+    id: 'bind-p2-11',
+    mapelId: 'bahasa_indonesia',
+    stimulusId: 'stm-bind-p2-4',
+    topik: 'Pemahaman Tekstual Peristiwa dalam Teks',
+    tingkatKesulitan: 'mudah',
+    modelSoal: 'mcma',
+    teksSoal: 'Peristiwa apa yang dialami oleh penulis surat berdasarkan teks tersebut? Pilihlah jawaban yang benar! Jawaban benar lebih dari satu.',
+    mcmaKunci: ['A', 'C'],
+    mcmaScoringMode: 'proportional',
+    mcmaOptions: [
+      { id: 'A', label: 'A', teks: 'Martha mendapatkan hadiah undian berupa sebuah ransel.' },
+      { id: 'B', label: 'B', teks: 'Martha mengajak sahabatnya untuk mengikuti lomba menulis.' },
+      { id: 'C', label: 'C', teks: 'Martha mengikuti lomba menulis cerpen dan meraih juara dua.' },
+    ],
+    pembahasan: `Dalam suratnya, Martha menceritakan bahwa ia mengikuti lomba menulis cerpen dan meraih juara dua (C), serta memenangkan undian berhadiah sebuah ransel (A). Martha tidak mengajak Sindi ikut lomba menulis, melainkan berharap suatu saat bisa menulis cerita bersama.`,
+    pembuatId: 'usr-guru-2',
+    pembuatNama: 'Dra. Siti Rahmawati',
+    createdAt: '2026-02-02T09:11:00Z',
+    updatedAt: '2026-02-02T09:11:00Z',
+  },
+  // BIND P2 12: KATEGORI (Surat Pribadi - Nilai Keteladanan)
+  {
+    id: 'bind-p2-12',
+    mapelId: 'bahasa_indonesia',
+    stimulusId: 'stm-bind-p2-4',
+    topik: 'Menilai Keteladanan Tokoh',
+    tingkatKesulitan: 'sedang',
+    modelSoal: 'kategori',
+    teksSoal: 'Peristiwa manakah yang memiliki kesamaan nilai keteladanan dari pengirim surat? Tentukan Sesuai atau Tidak Sesuai untuk setiap pernyataan berikut!',
+    kategoriLabels: ['Sesuai', 'Tidak Sesuai'],
+    kategoriScoringMode: 'per_row',
+    kategoriPernyataan: [
+      {
+        id: 'bp2-12-stmt-1',
+        teks: 'Mikha mengajari adiknya menata perlengkapan belajar dengan sabar.',
+        kunciJawaban: 'Tidak Sesuai',
+      },
+      {
+        id: 'bp2-12-stmt-2',
+        teks: 'Leo bersyukur puisi karyanya berhasil dimuat di Majalah Cendekia.',
+        kunciJawaban: 'Sesuai',
+      },
+      {
+        id: 'bp2-12-stmt-3',
+        teks: 'Hendra mengerjakan laporan hasil wawancara dengan cermat.',
+        kunciJawaban: 'Sesuai',
+      },
+    ],
+    pembahasan: `Nilai keteladanan Martha dalam surat adalah rasa syukur atas keberhasilan ("Ucapan syukur kupanjatkan atas keberhasilan ini" -> cocok dengan sikap Leo) dan kecermatan dalam berkarya ("Setiap kata dipilih dengan cermat" -> cocok dengan sikap Hendra). Sementara mengajari adik dengan sabar tidak tampak pada peristiwa surat (Tidak Sesuai).`,
+    pembuatId: 'usr-guru-2',
+    pembuatNama: 'Dra. Siti Rahmawati',
+    createdAt: '2026-02-02T09:12:00Z',
+    updatedAt: '2026-02-02T09:12:00Z',
+  },
+  // BIND P2 13: PILGAN (Waspada Tanah Longsor - Bagan Alur Informasi)
+  {
+    id: 'bind-p2-13',
+    mapelId: 'bahasa_indonesia',
+    stimulusId: 'stm-bind-p2-5',
+    topik: 'Menyusun Ikhtisar & Bagan Isi Teks',
+    tingkatKesulitan: 'sedang',
+    modelSoal: 'pilgan',
+    teksSoal: 'Bagan mana yang sesuai untuk menggambarkan informasi pada teks tersebut?',
+    pilganKunci: 'C',
+    pilganOptions: [
+      {
+        label: 'A',
+        teks: 'Bagan A (Peristiwa tanah longsor → Tanda-tanda tanah longsor → Bahaya tanah longsor → Penanggulangan tanah longsor)',
+        gambarUrl: '/assets/bind_tka_p2/q13_bagan_a.png',
+      },
+      {
+        label: 'B',
+        teks: 'Bagan B (Peristiwa tanah longsor → Bahaya tanah longsor → Tanda-tanda tanah longsor → Penanggulangan tanah longsor)',
+        gambarUrl: '/assets/bind_tka_p2/q13_bagan_b.png',
+      },
+      {
+        label: 'C',
+        teks: 'Bagan C (Pengertian tanah longsor → Penyebab tanah longsor → Dampak tanah longsor → Pencegahan tanah longsor)',
+        gambarUrl: '/assets/bind_tka_p2/q13_bagan_c.png',
+      },
+      {
+        label: 'D',
+        teks: 'Bagan D (Pengertian tanah longsor → Dampak tanah longsor → Penyebab tanah longsor → Pencegahan tanah longsor)',
+        gambarUrl: '/assets/bind_tka_p2/q13_bagan_d.png',
+      },
+    ],
+    pembahasan: `Teks "Waspada Tanah Longsor" disusun secara berurutan per paragraf: paragraf 1 membahas pengertian tanah longsor, paragraf 2 membahas penyebab tanah longsor, paragraf 3 membahas dampak tanah longsor, dan paragraf 4 membahas pencegahan tanah longsor. Urutan tersebut tergambar tepat pada Bagan C.`,
+    pembuatId: 'usr-guru-2',
+    pembuatNama: 'Dra. Siti Rahmawati',
+    createdAt: '2026-02-02T09:13:00Z',
+    updatedAt: '2026-02-02T09:13:00Z',
+  },
+  // BIND P2 14: PILGAN (Waspada Tanah Longsor - Latar Peristiwa)
+  {
+    id: 'bind-p2-14',
+    mapelId: 'bahasa_indonesia',
+    stimulusId: 'stm-bind-p2-5',
+    topik: 'Menentukan Latar Peristiwa dalam Teks',
+    tingkatKesulitan: 'mudah',
+    modelSoal: 'pilgan',
+    teksSoal: 'Di manakah latar peristiwa yang dibahas dalam teks tersebut?',
+    pilganKunci: 'A',
+    pilganOptions: [
+      { label: 'A', teks: 'Lereng bukit' },
+      { label: 'B', teks: 'Rumah' },
+      { label: 'C', teks: 'Sungai' },
+      { label: 'D', teks: 'Sawah' },
+    ],
+    pembahasan: `Pada paragraf pertama dinyatakan secara jelas bahwa "Tanah longsor sering terjadi di lereng bukit atau gunung." Jadi latar peristiwa yang dibahas adalah lereng bukit (A).`,
+    pembuatId: 'usr-guru-2',
+    pembuatNama: 'Dra. Siti Rahmawati',
+    createdAt: '2026-02-02T09:14:00Z',
+    updatedAt: '2026-02-02T09:14:00Z',
+  },
+  // BIND P2 15: MCMA (Waspada Tanah Longsor - Kegiatan Pencegahan)
+  {
+    id: 'bind-p2-15',
+    mapelId: 'bahasa_indonesia',
+    stimulusId: 'stm-bind-p2-5',
+    topik: 'Relevansi Isi Teks dengan Kehidupan Sehari-hari',
+    tingkatKesulitan: 'mudah',
+    modelSoal: 'mcma',
+    teksSoal: 'Manakah kegiatan yang sesuai untuk mencegah peristiwa berdasarkan teks? Pilihlah jawaban yang benar! Jawaban benar lebih dari satu.',
+    mcmaKunci: ['B', 'C'],
+    mcmaScoringMode: 'proportional',
+    mcmaOptions: [
+      { id: 'A', label: 'A', teks: 'Warga desa membiarkan lereng gundul agar air hujan cepat meresap.' },
+      { id: 'B', label: 'B', teks: 'Indra menanam pohon di sekitar lereng untuk menjaga kestabilan tanah.' },
+      { id: 'C', label: 'C', teks: 'Pak Sarji membuat terasering agar sawahnya tetap aman di lereng bukit.' },
+    ],
+    pembahasan: `Pada paragraf keempat disebutkan bahwa upaya pencegahan tanah longsor antara lain penanaman pohon (B) dan pembuatan terasering (C). Membiarkan lereng gundul justru mempercepat erosi dan pergerakan tanah.`,
+    pembuatId: 'usr-guru-2',
+    pembuatNama: 'Dra. Siti Rahmawati',
+    createdAt: '2026-02-02T09:15:00Z',
+    updatedAt: '2026-02-02T09:15:00Z',
+  },
+  // BIND P2 16: MCMA (Teks Prosedur Bunga Sepatu - Informasi Tersurat)
+  {
+    id: 'bind-p2-16',
+    mapelId: 'bahasa_indonesia',
+    stimulusId: 'stm-bind-p2-6',
+    topik: 'Pemahaman Tekstual Teks Prosedur',
+    tingkatKesulitan: 'mudah',
+    modelSoal: 'mcma',
+    teksSoal: 'Apa saja informasi yang ditemukan berdasarkan teks tersebut? Pilihlah jawaban yang benar! Jawaban benar lebih dari satu.',
+    mcmaKunci: ['A', 'C'],
+    mcmaScoringMode: 'proportional',
+    mcmaOptions: [
+      { id: 'A', label: 'A', teks: 'Mahkota bunga dibuat dari lima bagian kertas lipat warna merah.' },
+      { id: 'B', label: 'B', teks: 'Putik dibuat dengan menggulung kertas kuning membentuk rumbai.' },
+      { id: 'C', label: 'C', teks: 'Tangkai, daun, dan kelopak bunga dibuat dari kertas lipat warna hijau.' },
+    ],
+    pembahasan: `Pada langkah ke-3, delapan bagian dipotong tiga dan lima bagian sisanya direkatkan menjadi mahkota bunga (A benar). Pada langkah ke-6 dan ke-7, tangkai, daun, dan kelopak dibuat dari kertas warna hijau (C benar). Putik dibuat dengan menggulung kertas kuning ukuran 3 cm × 8 cm, sedangkan rumbai dibuat dari kertas kuning 2 cm × 8 cm yang digunting lalu dililitkan di sekeliling putik (B kurang tepat).`,
+    pembuatId: 'usr-guru-2',
+    pembuatNama: 'Dra. Siti Rahmawati',
+    createdAt: '2026-02-02T09:16:00Z',
+    updatedAt: '2026-02-02T09:16:00Z',
+  },
+  // BIND P2 17: PILGAN (Teks Prosedur Bunga Sepatu - Perubahan Setelah Digunting)
+  {
+    id: 'bind-p2-17',
+    mapelId: 'bahasa_indonesia',
+    stimulusId: 'stm-bind-p2-6',
+    topik: 'Memahami Hubungan Langkah dalam Teks Prosedur',
+    tingkatKesulitan: 'mudah',
+    modelSoal: 'pilgan',
+    teksSoal: 'Perubahan apa yang terjadi pada kertas merah setelah ujung lipatan digunting?',
+    pilganKunci: 'D',
+    pilganOptions: [
+      { label: 'A', teks: 'Ujung kertas menyerupai daun.' },
+      { label: 'B', teks: 'Kertas membentuk putik bunga.' },
+      { label: 'C', teks: 'Kertas berubah menjadi bentuk lingkaran.' },
+      { label: 'D', teks: 'Ujung lipatan menyerupai mahkota bunga.' },
+    ],
+    pembahasan: `Pada langkah ke-2 tertulis jelas: "Gunting ujung lipatan kertas membentuk lengkungan agar menyerupai mahkota bunga." Jadi jawabannya D.`,
+    pembuatId: 'usr-guru-2',
+    pembuatNama: 'Dra. Siti Rahmawati',
+    createdAt: '2026-02-02T09:17:00Z',
+    updatedAt: '2026-02-02T09:17:00Z',
+  },
+  // BIND P2 18: KATEGORI (Teks Prosedur Bunga Sepatu - Kesesuaian Peristiwa)
+  {
+    id: 'bind-p2-18',
+    mapelId: 'bahasa_indonesia',
+    stimulusId: 'stm-bind-p2-6',
+    topik: 'Relevansi Teks Prosedur dengan Kehidupan Sehari-hari',
+    tingkatKesulitan: 'mudah',
+    modelSoal: 'kategori',
+    teksSoal: 'Manakah peristiwa dalam kehidupan sehari-hari yang sesuai dengan teks tersebut? Tentukan Sesuai atau Tidak Sesuai untuk setiap pernyataan berikut!',
+    kategoriLabels: ['Sesuai', 'Tidak Sesuai'],
+    kategoriScoringMode: 'per_row',
+    kategoriPernyataan: [
+      {
+        id: 'bp2-18-stmt-1',
+        teks: 'Andi menanam bunga sepatu di taman sekolah menggunakan tanah dan pupuk.',
+        kunciJawaban: 'Tidak Sesuai',
+      },
+      {
+        id: 'bp2-18-stmt-2',
+        teks: 'Nisa membuat bunga dari kertas dengan gunting dan lem sesuai langkah-langkah.',
+        kunciJawaban: 'Sesuai',
+      },
+      {
+        id: 'bp2-18-stmt-3',
+        teks: 'Budi mewarnai gambar bunga sepatu di buku gambar menggunakan pensil warna.',
+        kunciJawaban: 'Tidak Sesuai',
+      },
+    ],
+    pembahasan: `Teks membahas cara membuat kerajinan bunga sepatu dari kertas lipat menggunakan gunting dan lem, sehingga peristiwa yang sesuai adalah kegiatan Nisa (Sesuai), sedangkan menanam bunga dan mewarnai gambar tidak sesuai isi teks prosedur tersebut.`,
+    pembuatId: 'usr-guru-2',
+    pembuatNama: 'Dra. Siti Rahmawati',
+    createdAt: '2026-02-02T09:18:00Z',
+    updatedAt: '2026-02-02T09:18:00Z',
+  },
+  // BIND P2 19: MCMA (Biomassa - Kesesuaian Informasi)
+  {
+    id: 'bind-p2-19',
+    mapelId: 'bahasa_indonesia',
+    stimulusId: 'stm-bind-p2-7',
+    topik: 'Pemahaman Tekstual Teks Informatif',
+    tingkatKesulitan: 'sedang',
+    modelSoal: 'mcma',
+    teksSoal: 'Informasi manakah yang sesuai berdasarkan teks tersebut? Pilihlah jawaban yang benar! Jawaban benar lebih dari satu.',
+    mcmaKunci: ['A', 'C'],
+    mcmaScoringMode: 'proportional',
+    mcmaOptions: [
+      { id: 'A', label: 'A', teks: 'Biogas terbentuk dari fermentasi limbah organik oleh bakteri anaerob.' },
+      { id: 'B', label: 'B', teks: 'Bioetanol merupakan energi terbarukan yang berasal dari bahan kimia.' },
+      { id: 'C', label: 'C', teks: 'Biodiesel menghasilkan emisi gas buang lebih rendah dibandingkan solar.' },
+    ],
+    pembahasan: `Paragraf kedua menjelaskan bahwa biogas terbentuk dari fermentasi pupuk organik dan limbah oleh bakteri anaerob (A benar), serta emisi gas buangan biodiesel lebih rendah dibandingkan diesel atau solar (C benar). Bioetanol berasal dari karbohidrat/gula tanaman seperti sagu, jagung, tebu, dan ubi, bukan bahan kimia.`,
+    pembuatId: 'usr-guru-2',
+    pembuatNama: 'Dra. Siti Rahmawati',
+    createdAt: '2026-02-02T09:19:00Z',
+    updatedAt: '2026-02-02T09:19:00Z',
+  },
+  // BIND P2 20: PILGAN (Biomassa - Bagan Informasi Teks)
+  {
+    id: 'bind-p2-20',
+    mapelId: 'bahasa_indonesia',
+    stimulusId: 'stm-bind-p2-7',
+    topik: 'Menyusun Ikhtisar & Bagan Isi Teks',
+    tingkatKesulitan: 'sedang',
+    modelSoal: 'pilgan',
+    teksSoal: 'Bagan mana yang sesuai untuk menggambarkan informasi pada teks tersebut?',
+    pilganKunci: 'D',
+    pilganOptions: [
+      {
+        label: 'A',
+        teks: 'Bagan A (Pemanfaatan biomassa → Kelebihan biomassa → Jenis biomassa)',
+        gambarUrl: '/assets/bind_tka_p2/q20_bagan_a.png',
+      },
+      {
+        label: 'B',
+        teks: 'Bagan B (Pemanfaatan biomassa → Jenis biomassa → Kelebihan biomassa)',
+        gambarUrl: '/assets/bind_tka_p2/q20_bagan_b.png',
+      },
+      {
+        label: 'C',
+        teks: 'Bagan C (Pengertian biomassa → Manfaat biomassa → Jenis biomassa)',
+        gambarUrl: '/assets/bind_tka_p2/q20_bagan_c.png',
+      },
+      {
+        label: 'D',
+        teks: 'Bagan D (Pengertian biomassa → Jenis biomassa → Manfaat biomassa)',
+        gambarUrl: '/assets/bind_tka_p2/q20_bagan_d.png',
+      },
+    ],
+    pembahasan: `Paragraf 1 menjelaskan pengertian biomassa, paragraf 2 menjelaskan tiga jenis biomassa (biodiesel, biogas, bioetanol), dan paragraf 3 menjelaskan manfaat biomassa bagi manusia dan lingkungan. Urutan tersebut sesuai dengan Bagan D.`,
+    pembuatId: 'usr-guru-2',
+    pembuatNama: 'Dra. Siti Rahmawati',
+    createdAt: '2026-02-02T09:20:00Z',
+    updatedAt: '2026-02-02T09:20:00Z',
+  },
+  // BIND P2 21: PILGAN (Biomassa - Ide Pokok Paragraf 1)
+  {
+    id: 'bind-p2-21',
+    mapelId: 'bahasa_indonesia',
+    stimulusId: 'stm-bind-p2-7',
+    topik: 'Menentukan Ide Pokok Paragraf',
+    tingkatKesulitan: 'mudah',
+    modelSoal: 'pilgan',
+    teksSoal: 'Apa ide pokok paragraf pertama teks tersebut?',
+    pilganKunci: 'C',
+    pilganOptions: [
+      { label: 'A', teks: 'Pemanfaatan biomassa' },
+      { label: 'B', teks: 'Kemajuan teknologi' },
+      { label: 'C', teks: 'Pengertian biomassa' },
+      { label: 'D', teks: 'Bahan organik' },
+    ],
+    pembahasan: `Kalimat utama paragraf pertama adalah "Biomassa merupakan bahan organik yang dapat dimanfaatkan sebagai sumber energi terbarukan", yang menjelaskan pengertian biomassa (C).`,
+    pembuatId: 'usr-guru-2',
+    pembuatNama: 'Dra. Siti Rahmawati',
+    createdAt: '2026-02-02T09:21:00Z',
+    updatedAt: '2026-02-02T09:21:00Z',
+  },
+  // BIND P2 22: KATEGORI (Puisi Ruh Budaya Yogyakarta - Informasi Tersurat)
+  {
+    id: 'bind-p2-22',
+    mapelId: 'bahasa_indonesia',
+    stimulusId: 'stm-bind-p2-8',
+    topik: 'Pemahaman Puisi & Informasi Tersurat',
+    tingkatKesulitan: 'mudah',
+    modelSoal: 'kategori',
+    teksSoal: 'Apa saja informasi yang ditemukan berdasarkan teks tersebut? Tentukan Sesuai atau Tidak Sesuai untuk setiap pernyataan berikut!',
+    kategoriLabels: ['Sesuai', 'Tidak Sesuai'],
+    kategoriScoringMode: 'per_row',
+    kategoriPernyataan: [
+      {
+        id: 'bp2-22-stmt-1',
+        teks: 'Keraton digambarkan sebagai tempat yang memelihara nilai luhur budaya.',
+        kunciJawaban: 'Sesuai',
+      },
+      {
+        id: 'bp2-22-stmt-2',
+        teks: 'Budaya Yogyakarta tak mudah hilang karena perkembangan zaman.',
+        kunciJawaban: 'Sesuai',
+      },
+      {
+        id: 'bp2-22-stmt-3',
+        teks: 'Tarian digunakan sebagai sarana hiburan semata tanpa makna.',
+        kunciJawaban: 'Tidak Sesuai',
+      },
+    ],
+    pembahasan: `Baris "Di balik dinding keraton, nilai luhur tetap dipelihara" mendukung pernyataan 1 (Sesuai). Baris "tak lapuk oleh hujan, tak lekang oleh panas" dan "menembus batas ruang dan waktu" mendukung pernyataan 2 (Sesuai). Pernyataan 3 salah karena puisi menyebut tradisi dalam gerak dan tarian "sarat makna" dan "irama menjelma nasihat" (Tidak Sesuai).`,
+    pembuatId: 'usr-guru-2',
+    pembuatNama: 'Dra. Siti Rahmawati',
+    createdAt: '2026-02-02T09:22:00Z',
+    updatedAt: '2026-02-02T09:22:00Z',
+  },
+  // BIND P2 23: PILGAN (Puisi Ruh Budaya Yogyakarta - Nilai Puisi)
+  {
+    id: 'bind-p2-23',
+    mapelId: 'bahasa_indonesia',
+    stimulusId: 'stm-bind-p2-8',
+    topik: 'Menemukan Nilai & Amanat Puisi',
+    tingkatKesulitan: 'sedang',
+    modelSoal: 'pilgan',
+    teksSoal: 'Apa nilai yang terkandung dalam teks tersebut?',
+    pilganKunci: 'C',
+    pilganOptions: [
+      { label: 'A', teks: 'Kedisiplinan warga dalam menaati aturan keraton agar budaya tetap lestari.' },
+      { label: 'B', teks: 'Kebersamaan masyarakat dalam mengembangkan kebudayaan melalui bangunan.' },
+      { label: 'C', teks: 'Pelestarian budaya yang dijaga dan diwariskan agar tetap hidup sepanjang zaman.' },
+      { label: 'D', teks: 'Penghargaan terhadap warisan leluhur yang dimanfaatkan sebagai hiburan semata.' },
+    ],
+    pembahasan: `Puisi "Ruh Budaya Yogyakarta" menekankan bagaimana nilai luhur, tradisi, kesantunan, tarian, dan pertunjukan dijaga dan diwariskan lintas generasi sehingga tetap hidup sepanjang zaman (C).`,
+    pembuatId: 'usr-guru-2',
+    pembuatNama: 'Dra. Siti Rahmawati',
+    createdAt: '2026-02-02T09:23:00Z',
+    updatedAt: '2026-02-02T09:23:00Z',
+  },
+  // BIND P2 24: KATEGORI (Puisi Ruh Budaya Yogyakarta - Respons Emosional Pembaca)
+  {
+    id: 'bind-p2-24',
+    mapelId: 'bahasa_indonesia',
+    stimulusId: 'stm-bind-p2-8',
+    topik: 'Apresiasi & Respons Emosional terhadap Puisi',
+    tingkatKesulitan: 'mudah',
+    modelSoal: 'kategori',
+    teksSoal: 'Apa saja informasi yang ditemukan berdasarkan teks tersebut? Tentukan Sesuai atau Tidak Sesuai untuk setiap pernyataan berikut!',
+    kategoriLabels: ['Sesuai', 'Tidak Sesuai'],
+    kategoriScoringMode: 'per_row',
+    kategoriPernyataan: [
+      {
+        id: 'bp2-24-stmt-1',
+        teks: 'Saya merasa kecewa karena tradisi yang ada sudah jarang dilakukan.',
+        kunciJawaban: 'Tidak Sesuai',
+      },
+      {
+        id: 'bp2-24-stmt-2',
+        teks: 'Saya merasa bangga karena budaya Yogyakarta dijaga dan dilestarikan.',
+        kunciJawaban: 'Sesuai',
+      },
+      {
+        id: 'bp2-24-stmt-3',
+        teks: 'Saya merasa kagum karena tradisi diwariskan melalui tarian dan pertunjukan.',
+        kunciJawaban: 'Sesuai',
+      },
+    ],
+    pembahasan: `Puisi menggambarkan budaya Yogyakarta tetap terjaga dan hidup melalui anak-anak yang menari di pendopo serta warga yang menyemai budaya di setiap pertunjukan. Sikap apresiasi yang tepat adalah merasa bangga (Sesuai) dan kagum (Sesuai), bukan kecewa (Tidak Sesuai).`,
+    pembuatId: 'usr-guru-2',
+    pembuatNama: 'Dra. Siti Rahmawati',
+    createdAt: '2026-02-02T09:24:00Z',
+    updatedAt: '2026-02-02T09:24:00Z',
+  },
+  // BIND P2 25: KATEGORI (Bukan Jamu Biasa - Informasi Tersurat)
+  {
+    id: 'bind-p2-25',
+    mapelId: 'bahasa_indonesia',
+    stimulusId: 'stm-bind-p2-9',
+    topik: 'Pemahaman Tekstual Cerita Anak',
+    tingkatKesulitan: 'mudah',
+    modelSoal: 'kategori',
+    teksSoal: 'Apa saja informasi yang ditemukan berdasarkan teks tersebut? Tentukan Sesuai atau Tidak Sesuai untuk setiap pernyataan berikut!',
+    kategoriLabels: ['Sesuai', 'Tidak Sesuai'],
+    kategoriScoringMode: 'per_row',
+    kategoriPernyataan: [
+      {
+        id: 'bp2-25-stmt-1',
+        teks: 'Teman-teman Tinuk menolak jamu karena kemasannya kurang menarik.',
+        kunciJawaban: 'Tidak Sesuai',
+      },
+      {
+        id: 'bp2-25-stmt-2',
+        teks: 'Tinuk mempromosikan jamu dengan cara menyebarkan selebaran.',
+        kunciJawaban: 'Sesuai',
+      },
+      {
+        id: 'bp2-25-stmt-3',
+        teks: 'Tinuk menggunakan uang tabungannya untuk membeli bahan jamu.',
+        kunciJawaban: 'Sesuai',
+      },
+    ],
+    pembahasan: `Teman-teman Tinuk tidak menyukai jamu karena rasanya pahit, bukan karena kemasannya (Tidak Sesuai). Tinuk mempromosikannya dengan selebaran (Sesuai) dan rela memakai uang tabungannya untuk membeli bahan jamu (Sesuai).`,
+    pembuatId: 'usr-guru-2',
+    pembuatNama: 'Dra. Siti Rahmawati',
+    createdAt: '2026-02-02T09:25:00Z',
+    updatedAt: '2026-02-02T09:25:00Z',
+  },
+  // BIND P2 26: PILGAN (Bukan Jamu Biasa - Ringkasan Teks)
+  {
+    id: 'bind-p2-26',
+    mapelId: 'bahasa_indonesia',
+    stimulusId: 'stm-bind-p2-9',
+    topik: 'Menyimpulkan & Meringkas Isi Cerita',
+    tingkatKesulitan: 'sedang',
+    modelSoal: 'pilgan',
+    teksSoal: 'Manakah ringkasan yang sesuai berdasarkan teks tersebut?',
+    pilganKunci: 'A',
+    pilganOptions: [
+      {
+        label: 'A',
+        teks: 'Tinuk ingin memiliki sepeda sehingga ia menyisihkan uang sakunya untuk ditabung. Namun, uang sakunya terancam berkurang karena jamu buatan ibunya tidak diminati. Tinuk membantu membuat jamu baru yang lebih enak dan sehat. Usahanya berhasil. Tabungan Tinuk bertambah hingga ia akhirnya bisa membeli sepeda.',
+      },
+      {
+        label: 'B',
+        teks: 'Tinuk ingin memiliki sepeda sehingga ia rajin menabung. Ia membantu ibunya dengan menjual jamu kepada teman-temannya. Namun, jamu itu tidak disukai karena rasanya pahit. Ia kemudian berusaha membuat jamu dengan rasa berbeda. Banyak percobaan yang ia lakukan sehingga berhasil membuat jamu yang enak.',
+      },
+      {
+        label: 'C',
+        teks: 'Tinuk merasa kasihan kepada ibunya karena jamu tidak habis terjual. Ia menggunakan semua uang tabungannya untuk membeli bahan jamu. Ia dan ibunya berusaha membuat jamu yang lebih enak dan sehat. Jamu dikemas dengan botol plastik dan diberi label supaya lebih menarik.',
+      },
+      {
+        label: 'D',
+        teks: 'Tinuk dan ibunya membuat berbagai macam jamu dengan rasa berbeda. Mereka mengemas jamu dalam botol plastik dan menempelkan label. Tinuk menjual jamu itu dengan berkeliling kampung menggunakan sepeda. Usaha mereka berhasil sehingga banyak orang membeli jamu itu.',
+      },
+    ],
+    pembahasan: `Ringkasan yang paling utuh mencakup seluruh alur cerita dari awal hingga akhir (keinginan membeli sepeda, kendala jamu tidak laku, berinovasi membuat jamu enak dan sehat, keberhasilan usaha, hingga terbelinya sepeda) terdapat pada pilihan A.`,
+    pembuatId: 'usr-guru-2',
+    pembuatNama: 'Dra. Siti Rahmawati',
+    createdAt: '2026-02-02T09:26:00Z',
+    updatedAt: '2026-02-02T09:26:00Z',
+  },
+  // BIND P2 27: PILGAN (Bukan Jamu Biasa - Respons Emosional)
+  {
+    id: 'bind-p2-27',
+    mapelId: 'bahasa_indonesia',
+    stimulusId: 'stm-bind-p2-9',
+    topik: 'Refleksi Sikap & Pemecahan Masalah',
+    tingkatKesulitan: 'mudah',
+    modelSoal: 'pilgan',
+    teksSoal: 'Bagaimana perasaanmu bila mengalami masalah seperti pada teks?',
+    pilganKunci: 'C',
+    pilganOptions: [
+      { label: 'A', teks: 'Aku akan terus bersedih karena masalahnya sulit untuk diselesaikan.' },
+      { label: 'B', teks: 'Aku akan marah karena keinginanku membeli sesuatu tidak terwujud.' },
+      { label: 'C', teks: 'Aku akan tetap sabar dan mencari solusi untuk menyelesaikan masalah.' },
+      { label: 'D', teks: 'Aku akan semangat menunggu orang lain membantuku menemukan ide.' },
+    ],
+    pembahasan: `Sikap teladan dari tokoh Tinuk ketika menghadapi masalah dan kegagalan berkali-kali adalah tetap sabar, tekun, dan kreatif mencari solusi (C).`,
+    pembuatId: 'usr-guru-2',
+    pembuatNama: 'Dra. Siti Rahmawati',
+    createdAt: '2026-02-02T09:27:00Z',
+    updatedAt: '2026-02-02T09:27:00Z',
+  },
+  // BIND P2 28: KATEGORI (Tori Si Pahlawan - Informasi Tersurat)
+  {
+    id: 'bind-p2-28',
+    mapelId: 'bahasa_indonesia',
+    stimulusId: 'stm-bind-p2-10',
+    topik: 'Pemahaman Tekstual Cerita Fabel',
+    tingkatKesulitan: 'sedang',
+    modelSoal: 'kategori',
+    teksSoal: 'Apa saja informasi yang ditemukan berdasarkan teks tersebut? Tentukan Sesuai atau Tidak Sesuai untuk setiap pernyataan berikut!',
+    kategoriLabels: ['Sesuai', 'Tidak Sesuai'],
+    kategoriScoringMode: 'per_row',
+    kategoriPernyataan: [
+      {
+        id: 'bp2-28-stmt-1',
+        teks: 'Tori terluka saat menyelamatkan teman-temannya dari serangan burung gagak.',
+        kunciJawaban: 'Sesuai',
+      },
+      {
+        id: 'bp2-28-stmt-2',
+        teks: 'Tori ditolak oleh kepala suku karena perlombaan hanya untuk tonggeret jantan.',
+        kunciJawaban: 'Sesuai',
+      },
+      {
+        id: 'bp2-28-stmt-3',
+        teks: 'Tori menjadi pahlawan karena berhasil membuktikan dirinya cepat dan kuat.',
+        kunciJawaban: 'Tidak Sesuai',
+      },
+    ],
+    pembahasan: `Pernyataan 1 dan 2 sesuai dengan isi teks (Tori ditolak karena lomba hanya untuk tonggeret jantan, dan terluka saat mengalihkan perhatian burung gagak demi teman-temannya). Pernyataan 3 Tidak Sesuai karena Tori dinyatakan sebagai pahlawan oleh kepala suku atas keberanian dan pengorbanannya menyelamatkan teman-temannya, bukan semata karena menang lomba cepat dan kuat.`,
+    pembuatId: 'usr-guru-2',
+    pembuatNama: 'Dra. Siti Rahmawati',
+    createdAt: '2026-02-02T09:28:00Z',
+    updatedAt: '2026-02-02T09:28:00Z',
+  },
+  // BIND P2 29: KATEGORI (Tori Si Pahlawan - Amanat Cerita)
+  {
+    id: 'bind-p2-29',
+    mapelId: 'bahasa_indonesia',
+    stimulusId: 'stm-bind-p2-10',
+    topik: 'Menentukan Amanat Cerita',
+    tingkatKesulitan: 'sedang',
+    modelSoal: 'kategori',
+    teksSoal: 'Apa amanat yang kamu dapatkan berdasarkan teks tersebut? Tentukan Sesuai atau Tidak Sesuai untuk setiap pernyataan berikut!',
+    kategoriLabels: ['Sesuai', 'Tidak Sesuai'],
+    kategoriScoringMode: 'per_row',
+    kategoriPernyataan: [
+      {
+        id: 'bp2-29-stmt-1',
+        teks: 'Kita seharusnya membantu teman yang kesusahan agar mendapat penghargaan.',
+        kunciJawaban: 'Tidak Sesuai',
+      },
+      {
+        id: 'bp2-29-stmt-2',
+        teks: 'Kita sebaiknya pantang menyerah saat menghadapi kesulitan dan terus mencoba.',
+        kunciJawaban: 'Sesuai',
+      },
+      {
+        id: 'bp2-29-stmt-3',
+        teks: 'Kita sebaiknya membuktikan diri lebih cepat dari orang lain supaya dihargai.',
+        kunciJawaban: 'Tidak Sesuai',
+      },
+    ],
+    pembahasan: `Amanat utama cerita Tori adalah sikap pantang menyerah saat menghadapi kesulitan dan terus mencoba dengan berani (Sesuai pada pernyataan 2). Menolong teman dilakukan dengan tulus tanpa pamrih penghargaan (pernyataan 1 Tidak Sesuai), dan bukan untuk pamer lebih cepat dari orang lain (pernyataan 3 Tidak Sesuai).`,
+    pembuatId: 'usr-guru-2',
+    pembuatNama: 'Dra. Siti Rahmawati',
+    createdAt: '2026-02-02T09:29:00Z',
+    updatedAt: '2026-02-02T09:29:00Z',
+  },
+  // BIND P2 30: PILGAN (Tori Si Pahlawan - Makna Ungkapan "sebelah mata")
+  {
+    id: 'bind-p2-30',
+    mapelId: 'bahasa_indonesia',
+    stimulusId: 'stm-bind-p2-10',
+    topik: 'Menjelaskan Makna Ungkapan',
+    tingkatKesulitan: 'mudah',
+    modelSoal: 'pilgan',
+    teksSoal: 'Apa makna ungkapan yang bercetak miring pada teks tersebut?',
+    pilganKunci: 'A',
+    pilganOptions: [
+      { label: 'A', teks: 'Meremehkan kemampuan orang lain.' },
+      { label: 'B', teks: 'Memandang orang lain dengan salah satu mata.' },
+      { label: 'C', teks: 'Memperhatikan dengan hati-hati sebelum menilai.' },
+      { label: 'D', teks: 'Menilai kemampuan orang lain berdasarkan pengalaman.' },
+    ],
+    pembahasan: `Ungkapan bercetak miring "sebelah mata" dalam "memandangnya sebelah mata" bermakna menganggap remeh atau meremehkan kemampuan orang lain (A).`,
+    pembuatId: 'usr-guru-2',
+    pembuatNama: 'Dra. Siti Rahmawati',
+    createdAt: '2026-02-02T09:30:00Z',
+    updatedAt: '2026-02-02T09:30:00Z',
+  },
+
   // ================= IPA / LITERASI SAINS TKA SD 2026 PAKET 4 (30 SOAL) =================
   // IPA 1: PILGAN (Struktur & Fungsi Mata)
   {
@@ -3714,6 +4684,783 @@ Pernyataan yang benar sesuai gambar tersebut adalah ....`,
     createdAt: '2026-02-01T10:30:00Z',
     updatedAt: '2026-02-01T10:30:00Z',
   },
+  // ================= IPA / LITERASI SAINS TKA SD 2026 PAKET 2 (UPT TIMUR - 30 SOAL) =================
+  {
+    id: 'ipa-p2-1',
+    mapelId: 'ipa',
+    topik: 'Pancaindra Manusia',
+    tingkatKesulitan: 'mudah',
+    modelSoal: 'pilgan',
+    teksSoal: `Doni dapat mengetahui arah datangnya suara klakson tanpa melihat kendaraan yang melintas.
+Indera yang berfungsi pada peristiwa tersebut adalah … .`,
+    pilganKunci: 'A',
+    pilganOptions: [
+      { label: 'A', teks: 'pendengaran' },
+      { label: 'B', teks: 'penglihatan' },
+      { label: 'C', teks: 'penciuman' },
+      { label: 'D', teks: 'peraba' },
+    ],
+    pembahasan: `Suara klakson merambat sebagai gelombang bunyi yang diterima oleh telinga (indera pendengaran), sehingga Doni dapat mengenali bunyi dan arah datangnya tanpa harus melihat.`,
+    pembuatId: 'usr-guru-1',
+    pembuatNama: 'Budi Santoso, S.Pd.',
+    createdAt: '2026-02-02T10:01:00Z',
+    updatedAt: '2026-02-02T10:01:00Z',
+  },
+  {
+    id: 'ipa-p2-2',
+    mapelId: 'ipa',
+    topik: 'Bagian Telinga & Fungsinya',
+    tingkatKesulitan: 'sedang',
+    modelSoal: 'pilgan',
+    teksSoal: `Perhatikan gambar dan fungsi bagian telinga berikut!
+
+Jika Fero dan Sukma mengerjakan tugas kelompok, yaitu membuat pasangan antara bagian telinga dan fungsinya. Pasangan jawaban yang seharusnya dibuat oleh Fero dan Sukma dari soal tersebut adalah….`,
+    gambarUrl: '/assets/ipa_tka_p2/q02_telinga_fungsi.png',
+    gambarAlt: 'Diagram bagian telinga P, R, S, T dan kotak fungsi bagian telinga (1) hingga (4)',
+    pilganKunci: 'B',
+    pilganOptions: [
+      { label: 'A', teks: 'P(1), R(3), S(2), dan T(4)' },
+      { label: 'B', teks: 'P(1), R(4), S(3), dan T(2)' },
+      { label: 'C', teks: 'P(2), R(1), S(3), dan T(4)' },
+      { label: 'D', teks: 'P(4), R(3), S(2), dan T(1)' },
+    ],
+    pembahasan: `P adalah lubang/saluran telinga yang memiliki rambut halus dan minyak telinga untuk menangkap debu dan hewan kecil (1). R adalah gendang telinga yang menerima getaran bunyi dari luar (4). S meneruskan getaran ke koklea/saraf menuju otak (3). T adalah tiga saluran setengah lingkaran untuk mengatur keseimbangan tubuh (2). Pasangan yang tepat adalah P(1), R(4), S(3), dan T(2).`,
+    pembuatId: 'usr-guru-1',
+    pembuatNama: 'Budi Santoso, S.Pd.',
+    createdAt: '2026-02-02T10:02:00Z',
+    updatedAt: '2026-02-02T10:02:00Z',
+  },
+  {
+    id: 'ipa-p2-3',
+    mapelId: 'ipa',
+    topik: 'Bagian Mata & Fungsinya',
+    tingkatKesulitan: 'sedang',
+    modelSoal: 'pilgan',
+    teksSoal: `Mata memiliki bagian-bagian yang menjalankan fungsinya masing-masing.
+Fungsi bagian mata yang ditunjukkan nomor 5 pada gambar tersebut adalah ….`,
+    gambarUrl: '/assets/ipa_tka_p2/q03_mata.png',
+    gambarAlt: 'Diagram penampang mata dengan nomor 1 hingga 5',
+    pilganKunci: 'D',
+    pilganOptions: [
+      { label: 'A', teks: 'meneruskan sinyal bayangan dari retina ke otak' },
+      { label: 'B', teks: 'menerima cahaya dan memfokuskan-nya ke mata' },
+      { label: 'C', teks: 'mengatur banyak sedikitnya cahaya yang masuk ke mata' },
+      { label: 'D', teks: 'memfokuskan cahaya dan meneruskan agar jatuh tepat di retina' },
+    ],
+    pembahasan: `Bagian mata nomor 5 menunjuk tepat pada lensa mata (lensa cembung di belakang iris/pupil). Fungsi lensa mata adalah memfokuskan dan meneruskan cahaya agar bayangan jatuh tepat di retina.`,
+    pembuatId: 'usr-guru-1',
+    pembuatNama: 'Budi Santoso, S.Pd.',
+    createdAt: '2026-02-02T10:03:00Z',
+    updatedAt: '2026-02-02T10:03:00Z',
+  },
+  {
+    id: 'ipa-p2-4',
+    mapelId: 'ipa',
+    topik: 'Gangguan Indera Penglihatan',
+    tingkatKesulitan: 'mudah',
+    modelSoal: 'pilgan',
+    teksSoal: `Perhatikan pernyataan berikut!
+(1) Mata tidak dapat membedakan warna dengan baik
+(2) Sulit melihat benda dekat maupun jauh
+(3) Sering dialami oleh orang lanjut usia (di atas ±40 tahun)
+(4) Disebabkan berkurangnya daya akomodasi lensa mata
+(5) Umumnya dialami oleh anak-anak dan remaja
+
+Ciri-ciri yang dialami oleh orang yang mengalami presbiopi ditunjukkan oleh nomor ... .`,
+    pilganKunci: 'C',
+    pilganOptions: [
+      { label: 'A', teks: '(1), (2), dan (3)' },
+      { label: 'B', teks: '(1), (3), dan (4)' },
+      { label: 'C', teks: '(2), (3), dan (4)' },
+      { label: 'D', teks: '(1), (2), dan (4)' },
+    ],
+    pembahasan: `Presbiopi (mata tua) umumnya dialami orang lanjut usia di atas ±40 tahun (3) akibat berkurangnya daya akomodasi/elastisitas lensa mata (4), sehingga penderitanya sulit melihat benda dekat maupun jauh dengan jelas (2). Pernyataan (1) adalah ciri buta warna.`,
+    pembuatId: 'usr-guru-1',
+    pembuatNama: 'Budi Santoso, S.Pd.',
+    createdAt: '2026-02-02T10:04:00Z',
+    updatedAt: '2026-02-02T10:04:00Z',
+  },
+  {
+    id: 'ipa-p2-5',
+    mapelId: 'ipa',
+    topik: 'Metamorfosis Hewan',
+    tingkatKesulitan: 'sulit',
+    modelSoal: 'pilgan',
+    teksSoal: `Perhatikan gambar berikut!
+
+Pernyataan tentang metamorfosis hewan yang sesuai/tidak sesuai seperti yang tampak pada gambar tersebut diperhatikan pada tabel berikut:
+• Hewan A memiliki kesamaan metamorfosis hewan C, E, H
+• Hewan B memiliki kesamaan metamorfosis hewan C, E, G
+• Hewan C memiliki kesamaan metamorfosis hewan A, F, H
+• Hewan D memiliki kesamaan metamorfosis hewan A, F, H
+
+Berdasarkan tabel tersebut pernyataan yang sesuai adalah hewan ... .`,
+    gambarUrl: '/assets/ipa_tka_p2/q05_hewan_ah.png',
+    gambarAlt: 'Delapan gambar serangga berlabel A hingga H untuk perbandingan metamorfosis',
+    pilganKunci: 'C',
+    pilganOptions: [
+      { label: 'A', teks: 'A dan B' },
+      { label: 'B', teks: 'A dan D' },
+      { label: 'C', teks: 'B dan D' },
+      { label: 'D', teks: 'C dan D' },
+    ],
+    pembahasan: `Serangga bermetamorfosis sempurna meliputi A (kumbang tomcat), D (kumbang koksi), F (ngengat), dan H (semut). Serangga bermetamorfosis tidak sempurna meliputi B (kepik), C (laron/rayap bersayap), E (tonggeret), dan G (rayap). Dengan demikian, pernyataan yang sesuai adalah baris hewan B (sama dengan C, E, G) dan baris hewan D (sama dengan A, F, H).`,
+    pembuatId: 'usr-guru-1',
+    pembuatNama: 'Budi Santoso, S.Pd.',
+    createdAt: '2026-02-02T10:05:00Z',
+    updatedAt: '2026-02-02T10:05:00Z',
+  },
+  {
+    id: 'ipa-p2-6',
+    mapelId: 'ipa',
+    topik: 'Metamorfosis Hewan',
+    tingkatKesulitan: 'mudah',
+    modelSoal: 'pilgan',
+    teksSoal: `Perhatikan gambar berikut!
+
+Hewan yang mengalami metamorfosis seperti yang tampak pada gambar tersebut ditunjukkan oleh nomor ... .`,
+    gambarUrl: '/assets/ipa_tka_p2/q06_hewan_metamorfosis.png',
+    gambarAlt: 'Enam gambar hewan bernomor (1) kecoak, (2) kupu-kupu, (3) ayam, (4) belalang, (5) ikan, (6) cicak',
+    pilganKunci: 'B',
+    pilganOptions: [
+      { label: 'A', teks: '(1), (2), dan (3)' },
+      { label: 'B', teks: '(1), (2), dan (4)' },
+      { label: 'C', teks: '(2), (4), dan (5)' },
+      { label: 'D', teks: '(3), (5), dan (6)' },
+    ],
+    pembahasan: `Kecoak (1) dan belalang (4) mengalami metamorfosis tidak sempurna, sedangkan kupu-kupu (2) mengalami metamorfosis sempurna. Ayam (3), ikan (5), dan cicak (6) tidak mengalami metamorfosis.`,
+    pembuatId: 'usr-guru-1',
+    pembuatNama: 'Budi Santoso, S.Pd.',
+    createdAt: '2026-02-02T10:06:00Z',
+    updatedAt: '2026-02-02T10:06:00Z',
+  },
+  {
+    id: 'ipa-p2-7',
+    mapelId: 'ipa',
+    topik: 'Sumber Daya Alam & Energi Alternatif',
+    tingkatKesulitan: 'mudah',
+    modelSoal: 'pilgan',
+    teksSoal: `Perhatikan permasalahan berikut!
+Persediaan minyak bumi semakin menipis, sementara penggunaan kendaraan bermotor terus meningkat.
+Upaya yang paling tepat untuk mengatasi masalah tersebut adalah … .`,
+    pilganKunci: 'C',
+    pilganOptions: [
+      { label: 'A', teks: 'menimbun bahan bakar untuk kebutuhan pribadi' },
+      { label: 'B', teks: 'menaikkan harga bahan bakar agar tidak cepat habis' },
+      { label: 'C', teks: 'mengembangkan energi alternatif dan menghemat bahan bakar' },
+      { label: 'D', teks: 'meningkatkan eksploitasi minyak bumi sebanyak-banyaknya' },
+    ],
+    pembahasan: `Minyak bumi termasuk sumber daya alam yang tidak dapat diperbarui. Solusi berkelanjutan yang paling tepat adalah menghemat penggunaan bahan bakar fosil serta mengembangkan sumber energi alternatif terbarukan.`,
+    pembuatId: 'usr-guru-1',
+    pembuatNama: 'Budi Santoso, S.Pd.',
+    createdAt: '2026-02-02T10:07:00Z',
+    updatedAt: '2026-02-02T10:07:00Z',
+  },
+  {
+    id: 'ipa-p2-8',
+    mapelId: 'ipa',
+    topik: 'Pemanfaatan Sumber Daya Alam',
+    tingkatKesulitan: 'sedang',
+    modelSoal: 'pilgan',
+    teksSoal: `Sumber daya alam sebagai bahan baku pembuatan kain katun memiliki karakteristik cenderung adem, nyaman dikenakan, dan daya serap tinggi. Seratnya halus dan lembut tidak membuat alergi dan kulit iritasi.
+Berdasarkan karakteristik tersebut, bahan baku untuk membuat jenis kain katun ditunjukkan oleh gambar nomor … .`,
+    gambarUrl: '/assets/ipa_tka_p2/q08_serat_alam.png',
+    gambarAlt: 'Empat gambar sumber daya alam penghasil serat: (1) kapuk, (2) ulat sutera, (3) kapas, (4) domba',
+    pilganKunci: 'C',
+    pilganOptions: [
+      { label: 'A', teks: '(1)' },
+      { label: 'B', teks: '(2)' },
+      { label: 'C', teks: '(3)' },
+      { label: 'D', teks: '(4)' },
+    ],
+    pembahasan: `Kain katun dibuat dari serat tumbuhan kapas yang ditunjukkan oleh gambar nomor (3). Kain katun dikenal adem, lembut, ramah di kulit, dan memiliki daya serap keringat yang tinggi. Gambar (2) ulat sutera menghasilkan kain sutera, sedangkan (4) domba menghasilkan kain wol.`,
+    pembuatId: 'usr-guru-1',
+    pembuatNama: 'Budi Santoso, S.Pd.',
+    createdAt: '2026-02-02T10:08:00Z',
+    updatedAt: '2026-02-02T10:08:00Z',
+  },
+  {
+    id: 'ipa-p2-9',
+    mapelId: 'ipa',
+    topik: 'Pelestarian Lingkungan',
+    tingkatKesulitan: 'mudah',
+    modelSoal: 'pilgan',
+    teksSoal: `Perhatikan gambar berikut!
+
+Kerusakan lingkungan seperti pada gambar di atas maka upaya-upaya yang dilakukan antara lain ... .
+Pilihlah jawaban yang paling benar!`,
+    gambarUrl: '/assets/ipa_tka_p2/q09_hutan_gundul.png',
+    gambarAlt: 'Lahan hutan yang gundul dan bekas tebangan pohon',
+    pilganKunci: 'B',
+    pilganOptions: [
+      { label: 'A', teks: 'pembakaran hutan untuk lahan pertanian' },
+      { label: 'B', teks: 'penanaman kembali di hutan yang gundul (reboisasi)' },
+      { label: 'C', teks: 'melakukan penebangan pohon secara liar untuk kepentingan ekonomi' },
+      { label: 'D', teks: 'melakukan deforestasi secara terang-terangan dan mempermudah ijin penebangan pohon di hutan' },
+    ],
+    pembahasan: `Gambar menunjukkan kondisi hutan gundul akibat penebangan atau pembakaran. Upaya pemulihan yang paling tepat adalah reboisasi (penanaman kembali pohon pada lahan hutan yang gundul) untuk mencegah erosi, banjir, dan tanah longsor.`,
+    pembuatId: 'usr-guru-1',
+    pembuatNama: 'Budi Santoso, S.Pd.',
+    createdAt: '2026-02-02T10:09:00Z',
+    updatedAt: '2026-02-02T10:09:00Z',
+  },
+  {
+    id: 'ipa-p2-10',
+    mapelId: 'ipa',
+    topik: 'Sistem Pernapasan Manusia',
+    tingkatKesulitan: 'sedang',
+    modelSoal: 'pilgan',
+    teksSoal: `Perhatikan ilustrasi berikut!
+Manusia bernapas untuk memenuhi kebutuhan oksigen. Proses bernapas akan berjalan dengan baik apabila organ-organ pernapasan berfungsi sebagaimana mestinya. Organ pernapasan manusia terdiri dari beberapa bagian seperti gambar berikut.
+
+Bagian yang berfungsi sebagai tempat pertukaran oksigen dengan karbondioksida dan menyaring benda asing yang lolos dari hidung secara berurutan ditunjukkan nomor ….`,
+    gambarUrl: '/assets/ipa_tka_p2/q10_pernapasan.png',
+    gambarAlt: 'Diagram organ pernapasan manusia dengan label I rongga hidung, II laring/faring, III trakea, IV alveolus',
+    pilganKunci: 'D',
+    pilganOptions: [
+      { label: 'A', teks: 'I dan III' },
+      { label: 'B', teks: 'II dan IV' },
+      { label: 'C', teks: 'IV dan II' },
+      { label: 'D', teks: 'IV dan III' },
+    ],
+    pembahasan: `Nomor IV adalah alveolus pada paru-paru yang berfungsi sebagai tempat pertukaran oksigen ($O_2$) dan karbondioksida ($CO_2$). Nomor III adalah trakea (tenggorokan) yang memiliki selaput lendir dan rambut getar (silia) untuk menyaring serta mendorong keluar debu/benda asing yang lolos dari hidung.`,
+    pembuatId: 'usr-guru-1',
+    pembuatNama: 'Budi Santoso, S.Pd.',
+    createdAt: '2026-02-02T10:10:00Z',
+    updatedAt: '2026-02-02T10:10:00Z',
+  },
+  {
+    id: 'ipa-p2-11',
+    mapelId: 'ipa',
+    topik: 'Sistem Pencernaan Manusia',
+    tingkatKesulitan: 'sedang',
+    modelSoal: 'pilgan',
+    teksSoal: `Perhatikan gambar berikut!
+
+Seorang mengalami kondisi sebagai berikut:
+1) sering nyeri ulu hati dan mual,
+2) cepat merasa kenyang meskipun makan sedikit,
+3) berat badan menurun.
+Hasil pemeriksaan dokter menunjukkan proses penguraian makanan oleh enzim pepsin tidak berlangsung optimal.
+Berdasarkan informasi tersebut, organ pencernaan yang paling mungkin mengalami gangguan dan dampaknya terhadap proses pencernaan ditunjukkan oleh nomor ….`,
+    gambarUrl: '/assets/ipa_tka_p2/q11_pencernaan.png',
+    gambarAlt: 'Diagram organ pencernaan manusia bernomor 1 mulut hingga 7 anus',
+    pilganKunci: 'A',
+    pilganOptions: [
+      { label: 'A', teks: 'gangguan terjadi pada organ nomor 4, sehingga pencernaan protein tidak berlangsung optimal.' },
+      { label: 'B', teks: 'gangguan terjadi pada organ nomor 5, sehingga penyerapan sari-sari makanan terganggu' },
+      { label: 'C', teks: 'gangguan terjadi pada organ nomor 3, sehingga produksi empedu terhambat' },
+      { label: 'D', teks: 'gangguan terjadi pada organ nomor 6, sehingga penyerapan air terganggu.' },
+    ],
+    pembahasan: `Organ nomor 4 adalah lambung. Di lambung dihasilkan getah lambung berisi asam klorida (HCl) dan enzim pepsin yang berfungsi memecah protein menjadi pepton. Gangguan pada lambung menyebabkan nyeri ulu hati, mual, dan pencernaan protein tidak optimal.`,
+    pembuatId: 'usr-guru-1',
+    pembuatNama: 'Budi Santoso, S.Pd.',
+    createdAt: '2026-02-02T10:11:00Z',
+    updatedAt: '2026-02-02T10:11:00Z',
+  },
+  {
+    id: 'ipa-p2-12',
+    mapelId: 'ipa',
+    topik: 'Sistem Peredaran Darah Manusia',
+    tingkatKesulitan: 'sedang',
+    modelSoal: 'pilgan',
+    teksSoal: `Perhatikan gambar berikut!
+
+Bagian pada organ peredaran darah manusia yang menerima darah kaya $CO_2$ dari seluruh tubuh dan memompa darah yang mengandung $O_2$ ke seluruh tubuh, secara berurutan ditunjukkan oleh organ nomor ....`,
+    gambarUrl: '/assets/ipa_tka_p2/q12_peredaran_darah.png',
+    gambarAlt: 'Skema peredaran darah dan ruang jantung bernomor 1 serambi kanan, 2 bilik kanan, 3 serambi kiri, 4 bilik kiri',
+    pilganKunci: 'B',
+    pilganOptions: [
+      { label: 'A', teks: '(1) dan (2)' },
+      { label: 'B', teks: '(1) dan (4)' },
+      { label: 'C', teks: '(2) dan (3)' },
+      { label: 'D', teks: '(4) dan (1)' },
+    ],
+    pembahasan: `Nomor (1) adalah serambi kanan jantung yang menerima darah kotor kaya $CO_2$ dari seluruh tubuh. Nomor (4) adalah bilik kiri jantung yang memiliki otot tebal untuk memompa darah bersih kaya $O_2$ ke seluruh tubuh melalui aorta.`,
+    pembuatId: 'usr-guru-1',
+    pembuatNama: 'Budi Santoso, S.Pd.',
+    createdAt: '2026-02-02T10:12:00Z',
+    updatedAt: '2026-02-02T10:12:00Z',
+  },
+  {
+    id: 'ipa-p2-13',
+    mapelId: 'ipa',
+    topik: 'Menjaga Kesehatan Pencernaan',
+    tingkatKesulitan: 'mudah',
+    modelSoal: 'pilgan',
+    teksSoal: `Upaya mencegah terjadinya gejala-gejala yang terasa dalam pencernaan tubuh, misalnya feses lembek dan cair, nyeri dan kram perut, mual dan muntah, demam dan dehidrasi, maka perlu dilakukan sesuai daftar berikut:
+• A. menghindari makanan yang mengandung banyak glukosa
+• B. membiasakan cuci tangan sebelum dan sesudah makan
+• C. mengurangi makan makanan yang terlalu asam atau pedas
+• D. memilih makanan yang sesuai selera agar terasa lebih kenyang
+
+Berdasarkan pernyataan tersebut, upaya yang tepat ditunjukkan oleh pernyataan ... .`,
+    pilganKunci: 'C',
+    pilganOptions: [
+      { label: 'A', teks: 'A dan C' },
+      { label: 'B', teks: 'B dan D' },
+      { label: 'C', teks: 'B dan C' },
+      { label: 'D', teks: 'A dan D' },
+    ],
+    pembahasan: `Gejala feses lembek/cair, kram perut, dan mual muntah berkaitan dengan diare dan iritasi pencernaan. Upaya pencegahannya adalah membiasakan cuci tangan pakai sabun sebelum dan sesudah makan (B) agar terhindar dari kuman serta mengurangi makanan terlalu asam atau pedas (C) agar lambung dan usus tidak teriritasi.`,
+    pembuatId: 'usr-guru-1',
+    pembuatNama: 'Budi Santoso, S.Pd.',
+    createdAt: '2026-02-02T10:13:00Z',
+    updatedAt: '2026-02-02T10:13:00Z',
+  },
+  {
+    id: 'ipa-p2-14',
+    mapelId: 'ipa',
+    topik: 'Jenis dan Ciri Otot',
+    tingkatKesulitan: 'sedang',
+    modelSoal: 'pilgan',
+    teksSoal: `Perhatikan penjelasan guru berikut ini!
+
+Berdasarkan penjelasan tersebut, bagian tubuh yang memiliki jenis otot sesuai dengan ciri-ciri yang disampaikan adalah … .`,
+    gambarUrl: '/assets/ipa_tka_p2/q14_ciri_otot.png',
+    gambarAlt: 'Ilustrasi guru memegang papan ciri-ciri otot: bekerja tanpa disadari (involunter), gerakan lambat dan teratur, sel berbentuk gelendong, menggerakkan organ dalam',
+    pilganKunci: 'B',
+    pilganOptions: [
+      { label: 'A', teks: 'lengan tangan' },
+      { label: 'B', teks: 'dinding usus' },
+      { label: 'C', teks: 'betis kaki' },
+      { label: 'D', teks: 'jantung' },
+    ],
+    pembahasan: `Ciri-ciri bekerja secara involunter (tanpa disadari), gerakannya lambat dan teratur, sel berbentuk gelendong, serta menggerakkan organ dalam merupakan ciri khas otot polos. Otot polos terdapat pada dinding organ dalam seperti dinding usus dan lambung (sedangkan jantung tersusun atas otot jantung yang serabutnya bercabang, serta lengan dan betis tersusun atas otot lurik).`,
+    pembuatId: 'usr-guru-1',
+    pembuatNama: 'Budi Santoso, S.Pd.',
+    createdAt: '2026-02-02T10:14:00Z',
+    updatedAt: '2026-02-02T10:14:00Z',
+  },
+  {
+    id: 'ipa-p2-15',
+    mapelId: 'ipa',
+    topik: 'Sistem Gerak & Jenis Sendi',
+    tingkatKesulitan: 'sedang',
+    modelSoal: 'pilgan',
+    teksSoal: `Hasil rontgen seperti tampak pada gambar berikut:
+
+Ketiga hasil foto rontgen tersebut menunjukkan tulang dan sendi pada manusia. Jenis sendi pada masing-masing gambar secara berurutan adalah … .`,
+    gambarUrl: '/assets/ipa_tka_p2/q15_rontgen_sendi.png',
+    gambarAlt: 'Tiga hasil rontgen sendi bernomor (1) ruas jari tangan, (2) bahu, dan (3) tulang leher/kepala',
+    pilganKunci: 'C',
+    pilganOptions: [
+      { label: 'A', teks: 'Sendi engsel, sendi putar, dan sendi peluru' },
+      { label: 'B', teks: 'Sendi pelana, sendi peluru, dan sendi putar' },
+      { label: 'C', teks: 'Sendi engsel, sendi peluru, dan sendi putar' },
+      { label: 'D', teks: 'Sendi pelana, sendi putar, dan sendi peluru' },
+    ],
+    pembahasan: `Gambar (1) melingkari persendian antar-ruas jari tangan yang bergerak satu arah seperti engsel pintu (sendi engsel). Gambar (2) melingkari sendi bahu yang dapat bergerak ke segala arah (sendi peluru). Gambar (3) melingkari sendi antara tulang atlas dan tengkorak di leher yang memungkinkan gerak memutar (sendi putar).`,
+    pembuatId: 'usr-guru-1',
+    pembuatNama: 'Budi Santoso, S.Pd.',
+    createdAt: '2026-02-02T10:15:00Z',
+    updatedAt: '2026-02-02T10:15:00Z',
+  },
+  {
+    id: 'ipa-p2-16',
+    mapelId: 'ipa',
+    topik: 'Rantai Makanan Ekosistem Sungai',
+    tingkatKesulitan: 'sedang',
+    modelSoal: 'pilgan',
+    teksSoal: `Ekosistem sungai adalah komunitas organisme yang hidup di dalam dan sekitar aliran air tawar. Setiap organisme di dalamnya beradaptasi untuk bertahan hidup dan memainkan peran mereka dalam rantai makanan. Organisme yang hidup di sungai antara lain: alga, ikan gabus, ular, udang, dan anggang-anggang.
+Rantai makanan yang dapat terbentuk dalam ekosistem tersebut adalah ... .`,
+    pilganKunci: 'B',
+    pilganOptions: [
+      { label: 'A', teks: 'alga → anggang-anggang → udang → ikan gabus → ular' },
+      { label: 'B', teks: 'alga → udang → anggang-anggang → ikan gabus → ular' },
+      { label: 'C', teks: 'alga → udang → ikan gabus → anggang-anggang → ular' },
+      { label: 'D', teks: 'alga → anggang-anggang → ikan gabus → udang → ular' },
+    ],
+    pembahasan: `Alga bertindak sebagai produsen. Udang air tawar memakan alga sebagai konsumen tingkat I, kemudian anggang-anggang (serangga pemangsa kecil di permukaan air) dapat memangsa udang kecil/larva sebagai konsumen tingkat II, lalu dimakan ikan gabus (konsumen III), dan ikan gabus dimakan ular air (konsumen IV).`,
+    pembuatId: 'usr-guru-1',
+    pembuatNama: 'Budi Santoso, S.Pd.',
+    createdAt: '2026-02-02T10:16:00Z',
+    updatedAt: '2026-02-02T10:16:00Z',
+  },
+  {
+    id: 'ipa-p2-17',
+    mapelId: 'ipa',
+    topik: 'Simbiosis Makhluk Hidup',
+    tingkatKesulitan: 'sedang',
+    modelSoal: 'kategori',
+    teksSoal: `Guru menampilkan ilustrasi beberapa interaksi makhluk hidup, yaitu:
+I. Tanaman paku tanduk rusa yang menempel pada pohon matoa
+II. Kutu caplak yang hidup di sela-sela rambut anjing
+III. Benalu yang dibawa oleh burung pipit
+
+Tentukan Benar atau Salah penjelasan interaksi dua makhluk hidup tersebut!`,
+    kategoriLabels: ['Benar', 'Salah'],
+    kategoriScoringMode: 'per_row',
+    kategoriPernyataan: [
+      {
+        id: 'ipa-p2-17-stmt-1',
+        teks: 'Interaksi tanaman paku tanduk rusa dan pohon mangga merupakan simbiosis mutualisme karena keduanya saling diuntungkan',
+        kunciJawaban: 'Salah',
+      },
+      {
+        id: 'ipa-p2-17-stmt-2',
+        teks: 'Interaksi kutu caplak yang hidup di sela-sela rambut anjing merupakan simbiosis parasitisme karena kutu caplak mendapat makanan dengan menghisap darah anjing',
+        kunciJawaban: 'Benar',
+      },
+      {
+        id: 'ipa-p2-17-stmt-3',
+        teks: 'Interaksi benalu yang dibawa oleh burung pipit merupakan simbiosis komensalisme karena burung pipit mendapat makanan, sedangkan benalu tidak diuntungkan maupun dirugikan',
+        kunciJawaban: 'Salah',
+      },
+    ],
+    pembahasan: `Pernyataan 1 Salah: tanaman paku tanduk rusa dan pohon inangnya membentuk simbiosis komensalisme (paku mendapat tempat tumbuh & sinar matahari, pohon tidak dirugikan maupun diuntungkan). Pernyataan 2 Benar: kutu caplak menghisap darah anjing sehingga merupakan simbiosis parasitisme. Pernyataan 3 Salah: interaksi burung pipit dengan benalu adalah simbiosis mutualisme karena burung mendapat makanan dan benalu terbantu penyebaran bijinya.`,
+    pembuatId: 'usr-guru-1',
+    pembuatNama: 'Budi Santoso, S.Pd.',
+    createdAt: '2026-02-02T10:17:00Z',
+    updatedAt: '2026-02-02T10:17:00Z',
+  },
+  {
+    id: 'ipa-p2-18',
+    mapelId: 'ipa',
+    topik: 'Adaptasi Tumbuhan',
+    tingkatKesulitan: 'sedang',
+    modelSoal: 'pilgan',
+    teksSoal: `Melani dan teman-temannya mendapat tugas untuk mendata tumbuhan di sekitar lingkungan sekolah dan cara adaptasinya. Hasil pekerjaan kelompok Melani dituliskan dalam tabel berikut.
+
+Kelompok tumbuhan yang memiliki kesamaan cara beradaptasi terhadap lingkungannya antara lain ….`,
+    gambarUrl: '/assets/ipa_tka_p2/q18_adaptasi_tumbuhan.png',
+    gambarAlt: 'Lima foto tumbuhan: (I) kapuk randu, (II) mangga, (III) rambutan, (IV) jati, (V) kedondong',
+    pilganKunci: 'D',
+    pilganOptions: [
+      { label: 'A', teks: '(I), (II), (III)' },
+      { label: 'B', teks: '(II), (III), (IV)' },
+      { label: 'C', teks: '(II), (III), (V)' },
+      { label: 'D', teks: '(I), (IV), (V)' },
+    ],
+    pembahasan: `Pohon kapuk randu (I), pohon jati (IV), dan pohon kedondong (V) memiliki kesamaan adaptasi yaitu menggugurkan daunnya (meranggas) pada musim kemarau untuk mengurangi penguapan air.`,
+    pembuatId: 'usr-guru-1',
+    pembuatNama: 'Budi Santoso, S.Pd.',
+    createdAt: '2026-02-02T10:18:00Z',
+    updatedAt: '2026-02-02T10:18:00Z',
+  },
+  {
+    id: 'ipa-p2-19',
+    mapelId: 'ipa',
+    topik: 'Adaptasi Hewan Melindungi Diri',
+    tingkatKesulitan: 'sedang',
+    modelSoal: 'pilgan',
+    teksSoal: `Perhatikan gambar hewan berikut!
+
+Hewan tersebut memiliki cara untuk melindungi diri dari predator, secara berturut-turut dengan cara ....`,
+    gambarUrl: '/assets/ipa_tka_p2/q19_adaptasi_hewan.png',
+    gambarAlt: 'Tiga foto hewan: belalang sembah hijau, celurut, dan tupai',
+    pilganKunci: 'B',
+    pilganOptions: [
+      { label: 'A', teks: 'kamuflase, pura-pura mati, mengeluarkan bau menyengat' },
+      { label: 'B', teks: 'kamuflase, mengeluarkan bau tidak sedap, pura-pura mati' },
+      { label: 'C', teks: 'pura-pura mati, memutuskan ekor, melompat dengan kuat' },
+      { label: 'D', teks: 'pura-pura mati, mengeluarkan bau menyengat, kaki kuat untuk melompat jauh' },
+    ],
+    pembahasan: `Hewan pertama adalah belalang sembah yang berwarna hijau menyerupai daun untuk menyamarkan diri (kamuflase). Hewan kedua adalah celurut yang mengeluarkan bau tidak sedap dari kelenjarnya untuk mengusir pemangsa. Hewan ketiga adalah tupai/hewan pengerat yang pada situasi terancam tertentu dapat berpura-pura mati (tanatosis).`,
+    pembuatId: 'usr-guru-1',
+    pembuatNama: 'Budi Santoso, S.Pd.',
+    createdAt: '2026-02-02T10:19:00Z',
+    updatedAt: '2026-02-02T10:19:00Z',
+  },
+  {
+    id: 'ipa-p2-20',
+    mapelId: 'ipa',
+    topik: 'Perubahan Wujud Benda',
+    tingkatKesulitan: 'sedang',
+    modelSoal: 'pilgan',
+    teksSoal: `Mira mengunjungi kakeknya yang tinggal di Desa Hargorejo, Kokap, Kulon Progo. Aktivitas kakek Mira sehari-hari adalah membuat gula jawa dari nira kelapa. Saat Mira mengunjungi dapur kakek, dia melihat tembok dapur menghitam seperti dalam gambar.
+
+Peristiwa di bawah ini yang memiliki kesamaan perubahan wujud dengan dinding dapur yang menghitam adalah ….`,
+    gambarUrl: '/assets/ipa_tka_p2/q20_dapur_menghitam.png',
+    gambarAlt: 'Tungku kayu bakar pembuat gula jawa dengan dinding dapur menghitam karena jelaga asap',
+    pilganKunci: 'D',
+    pilganOptions: [
+      { label: 'A', teks: 'Uap air hasil perebusan yang mengenai tutup panci lalu berubah menjadi titik-titik air' },
+      { label: 'B', teks: 'Kapur barus di lemari yang lama-kelamaan mengecil dan habis' },
+      { label: 'C', teks: 'Lilin yang dipanaskan lalu meleleh dan mengeras kembali saat dingin' },
+      { label: 'D', teks: 'Terbentuknya bunga es pada dinding freezer' },
+    ],
+    pembahasan: `Asap pembakaran kayu yang mengenai dinding dapur berubah langsung dari wujud gas menjadi partikel padat jelaga berwarna hitam (mengkristal/deposisi). Peristiwa yang sama adalah terbentuknya bunga es pada dinding freezer dari uap air yang langsung berubah menjadi kristal es padat.`,
+    pembuatId: 'usr-guru-1',
+    pembuatNama: 'Budi Santoso, S.Pd.',
+    createdAt: '2026-02-02T10:20:00Z',
+    updatedAt: '2026-02-02T10:20:00Z',
+  },
+  {
+    id: 'ipa-p2-21',
+    mapelId: 'ipa',
+    topik: 'Perubahan Wujud Zat',
+    tingkatKesulitan: 'mudah',
+    modelSoal: 'pilgan',
+    teksSoal: `Perhatikan gambar berikut!
+
+Bu Isma adalah seorang pengrajin batik yang terkenal di desanya. Beliau sangat rapi dan telaten dalam bekerja sehingga batik hasil ciptaannya selalu menawan. Sebelum mulai membatik, beliau selalu memanaskan malam untuk digunakan membuat motif pada kain. Perubahan wujud zat yang ditunjukkan oleh huruf P, Q, dan R pada kegiatan Bu Isma adalah ....`,
+    gambarUrl: '/assets/ipa_tka_p2/q21_membatik.png',
+    gambarAlt: 'Pengrajin membatik dengan label P pada uap panas, Q pada malam dalam wajan, dan R pada goresan malam di kain',
+    pilganKunci: 'C',
+    pilganOptions: [
+      { label: 'A', teks: 'P – menguap, Q – mencair, R - menyublim' },
+      { label: 'B', teks: 'P – mengembun, Q – mencair, R – membeku' },
+      { label: 'C', teks: 'P – menguap, Q – mencair, R – membeku' },
+      { label: 'D', teks: 'P – menyublim, Q - mengembun, R – mengkristal' },
+    ],
+    pembahasan: `Huruf P menunjukkan uap dari cairan malam panas yang naik ke udara (menguap). Huruf Q menunjukkan malam padat yang dipanaskan dalam wajan hingga menjadi cair (mencair). Huruf R menunjukkan cairan malam yang ditorehkan ke kain lalu dingin dan mengeras membentuk motif (membeku).`,
+    pembuatId: 'usr-guru-1',
+    pembuatNama: 'Budi Santoso, S.Pd.',
+    createdAt: '2026-02-02T10:21:00Z',
+    updatedAt: '2026-02-02T10:21:00Z',
+  },
+  {
+    id: 'ipa-p2-22',
+    mapelId: 'ipa',
+    topik: 'Energi Alternatif (Biogas)',
+    tingkatKesulitan: 'mudah',
+    modelSoal: 'pilgan',
+    teksSoal: `Pak Yanto seorang peternak sapi. Ia mengolah limbah sapi menjadi sesuatu yang berdaya guna dan menghemat energi. Kegiatan Pak Yanto dilakukan dengan teknologi yang sederhana seperti tampak pada gambar berikut.
+
+Penggunaan energi alternatif yang dihasilkan oleh kegiatan Pak Yanto tersebut adalah….`,
+    gambarUrl: '/assets/ipa_tka_p2/q22_biogas.png',
+    gambarAlt: 'Skema pengolahan kotoran sapi menjadi biogas yang dialirkan ke kompor gas rumah tangga',
+    pilganKunci: 'C',
+    pilganOptions: [
+      { label: 'A', teks: 'memutar generator untuk menyalakan listrik' },
+      { label: 'B', teks: 'menyalakan lampu untuk penerangan rumah' },
+      { label: 'C', teks: 'bahan bakar kompor untuk memasak makanan' },
+      { label: 'D', teks: 'memanaskan kotoran sapi untuk membuat pupuk' },
+    ],
+    pembahasan: `Pada diagram terlihat limbah kotoran sapi diolah dalam tangki digester bawah tanah untuk menghasilkan biogas (gas metana), lalu dialirkan ke dalam rumah dan digunakan sebagai bahan bakar kompor gas untuk memasak.`,
+    pembuatId: 'usr-guru-1',
+    pembuatNama: 'Budi Santoso, S.Pd.',
+    createdAt: '2026-02-02T10:22:00Z',
+    updatedAt: '2026-02-02T10:22:00Z',
+  },
+  {
+    id: 'ipa-p2-23',
+    mapelId: 'ipa',
+    topik: 'Perubahan Bentuk Energi',
+    tingkatKesulitan: 'sedang',
+    modelSoal: 'pilgan',
+    teksSoal: `Pagi ini, Bu Zehan sudah aktif mempersiapkan sarapan di dapur. Bu Zehan menggunakan beberapa alat di dapur yang dapat membantu pekerjaannya. Untuk menggunakan peralatan tersebut membutuhkan sumber energi. Energi yang dihasilkan pun berbeda-beda. Peralatan yang terkumpul seperti berikut:
+
+Perubahan bentuk energi alat dapur Bu Zehan yang ditunjukkan huruf X, Y, dan Z adalah….`,
+    gambarUrl: '/assets/ipa_tka_p2/q23_energi_dapur.png',
+    gambarAlt: 'Ilustrasi dapur Bu Zehan dengan X pemanggang roti, Y timbangan digital baterai, dan Z blender listrik',
+    pilganKunci: 'B',
+    pilganOptions: [
+      { label: 'A', teks: 'listrik – panas, listrik – cahaya, listrik – bunyi' },
+      { label: 'B', teks: 'listrik – kalor, kimia – cahaya, listrik – kinetik' },
+      { label: 'C', teks: 'kimia – panas, kimia – cahaya, listrik – gerak' },
+      { label: 'D', teks: 'listrik – panas, kimia – panas, listrik – Gerak' },
+    ],
+    pembahasan: `Alat X adalah pemanggang roti listrik yang mengubah energi listrik menjadi kalor (panas). Alat Y adalah timbangan digital bertenaga baterai yang mengubah energi kimia baterai menjadi cahaya tampilan angka pada layar LCD. Alat Z adalah blender listrik yang mengubah energi listrik menjadi energi kinetik (gerak memutar pisau).`,
+    pembuatId: 'usr-guru-1',
+    pembuatNama: 'Budi Santoso, S.Pd.',
+    createdAt: '2026-02-02T10:23:00Z',
+    updatedAt: '2026-02-02T10:23:00Z',
+  },
+  {
+    id: 'ipa-p2-24',
+    mapelId: 'ipa',
+    topik: 'Gaya & Pengaruhnya',
+    tingkatKesulitan: 'mudah',
+    modelSoal: 'pilgan',
+    teksSoal: `Perhatikan gambar di bawah ini!
+
+Jenis gaya yang paling berperan pada bagian yang bertanda huruf X agar sepeda tidak tergelincir adalah ….`,
+    gambarUrl: '/assets/ipa_tka_p2/q24_gaya_sepeda.png',
+    gambarAlt: 'Anak mengendarai sepeda menuruni jalan berliku dengan tanda X pada ban sepeda yang menyentuh aspal',
+    pilganKunci: 'B',
+    pilganOptions: [
+      { label: 'A', teks: 'gaya gravitasi' },
+      { label: 'B', teks: 'gaya gesek' },
+      { label: 'C', teks: 'gaya otot' },
+      { label: 'D', teks: 'gaya pegas' },
+    ],
+    pembahasan: `Alur karet ban sepeda (bagian X) bersentuhan langsung dengan permukaan jalan aspal sehingga menghasilkan gaya gesek yang menahan ban agar tidak tergelincir saat mengerem atau berbelok.`,
+    pembuatId: 'usr-guru-1',
+    pembuatNama: 'Budi Santoso, S.Pd.',
+    createdAt: '2026-02-02T10:24:00Z',
+    updatedAt: '2026-02-02T10:24:00Z',
+  },
+  {
+    id: 'ipa-p2-25',
+    mapelId: 'ipa',
+    topik: 'Pengaruh Gaya terhadap Gerak Benda',
+    tingkatKesulitan: 'sedang',
+    modelSoal: 'mcma',
+    teksSoal: `Dua orang anak, Andi dan Bima, sedang bermain karambol. Dalam permainan karambol, pemain menembakkan koin pemukul (striker) dengan cara menarik jari ke belakang lalu melepaskannya sehingga striker meluncur dan mengenai koin-koin di papan. Tujuan permainan adalah memasukkan koin ke dalam lubang. Saat Andi bermain, ia menarik jarinya lebih kuat sehingga striker meluncur lebih cepat dan koin yang ditabrak terpental lebih jauh.
+
+Berdasarkan peristiwa pada permainan karambol tersebut, pernyataan yang benar tentang pengaruh gaya adalah … (Pilih dua jawaban yang benar)`,
+    gambarUrl: '/assets/ipa_tka_p2/q25_karambol.png',
+    gambarAlt: 'Ilustrasi dua anak bermain karambol di atas papan permainan',
+    mcmaKunci: ['A', 'C'],
+    mcmaScoringMode: 'proportional',
+    mcmaOptions: [
+      {
+        id: 'ipa-p2-25-a',
+        label: 'A',
+        teks: 'gerakan jari saat menyentil striker menunjukkan adanya gaya otot yang membuat benda diam menjadi bergerak.',
+      },
+      {
+        id: 'ipa-p2-25-b',
+        label: 'B',
+        teks: 'gaya gravitasi mengubah kecepatan striker, kemudian gaya pegas mengubah bentuk strike',
+      },
+      {
+        id: 'ipa-p2-25-c',
+        label: 'C',
+        teks: 'striker yang disentil dapat menabrak bidak lain sehingga mengubah arah dan kecepatan gerak bidak.',
+      },
+      {
+        id: 'ipa-p2-25-d',
+        label: 'D',
+        teks: 'striker dapat meluncur karena adanya gaya pegas dari papan karambol, kemudian gaya otot membuat benda bergerak menjadi diam',
+      },
+    ],
+    pembahasan: `Menyentil striker dengan jari memanfaatkan gaya otot untuk menggerakkan benda yang semula diam (A). Ketika striker menabrak bidak karambol, gaya dorong tumbukan mengubah arah dan kecepatan gerak bidak tersebut (C).`,
+    pembuatId: 'usr-guru-1',
+    pembuatNama: 'Budi Santoso, S.Pd.',
+    createdAt: '2026-02-02T10:25:00Z',
+    updatedAt: '2026-02-02T10:25:00Z',
+  },
+  {
+    id: 'ipa-p2-26',
+    mapelId: 'ipa',
+    topik: 'Sifat Bunyi & Resonansi',
+    tingkatKesulitan: 'sedang',
+    modelSoal: 'pilgan',
+    teksSoal: `Ketika sedang menonton pertunjukan musik, Trian dan Bimo mengamati seorang gitaris yang sedang memainkan sebuah lagu yang merdu di telinga.
+Petikan gitar menghasilkan nada yang bervariasi sesuai kunci yang dimainkan oleh jari-jari sang gitaris. Apabila senar diatur dengan kekencangan yang sama maka suara yang dihasilkan ....`,
+    gambarUrl: '/assets/ipa_tka_p2/q26_gitar.png',
+    gambarAlt: 'Gitaris memetik senar gitar akustik di dekat lubang suara',
+    pilganKunci: 'D',
+    pilganOptions: [
+      { label: 'A', teks: 'semakin besar ukuran senar, semakin tinggi' },
+      { label: 'B', teks: 'semakin kecil ukuran senar, semakin rendah' },
+      { label: 'C', teks: 'semakin menjauhi lubang gitar, semakin nyaring' },
+      { label: 'D', teks: 'semakin mendekati lubang gitar, semakin nyaring' },
+    ],
+    pembahasan: `Dengan kekencangan senar yang sama, senar yang dipetik semakin mendekati lubang resonansi gitar akan menghasilkan resonansi udara yang lebih kuat dalam kotak gitar sehingga suara terdengar lebih nyaring. Sebaliknya, senar tebal berfrekuensi lebih rendah (nada rendah) dan senar kecil berfrekuensi lebih tinggi.`,
+    pembuatId: 'usr-guru-1',
+    pembuatNama: 'Budi Santoso, S.Pd.',
+    createdAt: '2026-02-02T10:26:00Z',
+    updatedAt: '2026-02-02T10:26:00Z',
+  },
+  {
+    id: 'ipa-p2-27',
+    mapelId: 'ipa',
+    topik: 'Sifat-Sifat Cahaya',
+    tingkatKesulitan: 'mudah',
+    modelSoal: 'pilgan',
+    teksSoal: `Perhatikan gambar berikut!
+
+Pak Hendri sedang membaca tulisan pada buku. Tulisan yang ia baca tidak terlalu jelas sebab tulisannya kecil. Kemudian ia mengambil kaca pembesar atau lup. Lup tersebut didekatkan pada tulisan sehingga Pak Hendri dapat melihat tulisan pada buku tersebut lebih jelas. Sifat cahaya yang dimanfaatkan pada kegiatan tersebut adalah ….`,
+    gambarUrl: '/assets/ipa_tka_p2/q27_lup.png',
+    gambarAlt: 'Kaca pembesar (lup) diletakkan di atas halaman buku sehingga huruf tampak lebih besar',
+    pilganKunci: 'A',
+    pilganOptions: [
+      { label: 'A', teks: 'Cahaya menembus benda bening dan dibiaskan sehingga tulisan tampak besar' },
+      { label: 'B', teks: 'Cahaya dibiaskan dan menembus benda bening sehingga tulisan tampak besar' },
+      { label: 'C', teks: 'Cahaya dipantulkan dan merambat lurus sehingga tulisan tampak lebih besar' },
+      { label: 'D', teks: 'Cahaya merambat lurus diuraikan sehingga tulisan tampak lebih besar' },
+    ],
+    pembahasan: `Kaca pembesar (lup) terbuat dari lensa cembung bening. Cahaya dari tulisan buku menembus lensa kaca (benda bening) lalu dibiaskan sehingga bayangan huruf tampak lebih besar dan mudah dibaca.`,
+    pembuatId: 'usr-guru-1',
+    pembuatNama: 'Budi Santoso, S.Pd.',
+    createdAt: '2026-02-02T10:27:00Z',
+    updatedAt: '2026-02-02T10:27:00Z',
+  },
+  {
+    id: 'ipa-p2-28',
+    mapelId: 'ipa',
+    topik: 'Sistem Tata Surya',
+    tingkatKesulitan: 'sedang',
+    modelSoal: 'pilgan',
+    teksSoal: `Sistem tata surya tersusun dari matahari dan planet-planet. Matahari sebagai pusat tata surya. Planet-planet mengelilingi matahari sesuai lintasannya masing-masing seperti gambar berikut.
+
+Mira ingin menjawab kuis planet dari guru IPA. Dalam kuis tersebut, Mira harus menyebutkan dua planet yang masing-masing memiliki ciri-ciri bersuhu ekstrem dan memiliki satelit bernama Phobos dan Deimos. Planet yang harus disebutkan Mira secara berurutan sesuai ciri-ciri ditunjukkan oleh nomor ….`,
+    gambarUrl: '/assets/ipa_tka_p2/q28_tata_surya.png',
+    gambarAlt: 'Diagram tata surya dengan planet berlabel P Merkurius, Q Venus, R Bumi, S Mars, T Jupiter, dan U Saturnus',
+    pilganKunci: 'B',
+    pilganOptions: [
+      { label: 'A', teks: 'P dan Q' },
+      { label: 'B', teks: 'P dan S' },
+      { label: 'C', teks: 'S dan T' },
+      { label: 'D', teks: 'R dan U' },
+    ],
+    pembahasan: `Planet bersuhu ekstrem (sangat panas pada siang hari dan sangat dingin membeku pada malam hari karena terdekat dengan Matahari serta hampir tidak memiliki atmosfer) adalah Merkurius (P). Planet yang memiliki dua satelit alami bernama Phobos dan Deimos adalah Mars (S).`,
+    pembuatId: 'usr-guru-1',
+    pembuatNama: 'Budi Santoso, S.Pd.',
+    createdAt: '2026-02-02T10:28:00Z',
+    updatedAt: '2026-02-02T10:28:00Z',
+  },
+  {
+    id: 'ipa-p2-29',
+    mapelId: 'ipa',
+    topik: 'Revolusi Bumi & Dampaknya',
+    tingkatKesulitan: 'sulit',
+    modelSoal: 'mcma',
+    teksSoal: `Perhatikan gambar berikut!
+
+Bumi memiliki gerakan yang salah satunya seperti ditunjukkan gambar. Bumi memerlukan waktu selama 365 hari atau 1 tahun untuk satu kali melakukan gerakan seperti gambar. Pada waktu bumi melakukan gerakan tersebut, sumbu bumi miring dengan arah yang sama yaitu 23,5 derajat dari garis tegak lurus pada ekliptika. Gerakan Bumi tersebut akan memicu terjadinya peristiwa yang berhubungan dengan kehidupan dan lingkungan manusia.
+
+Manakah pernyataan di bawah ini yang merupakan dampak pergerakan Bumi seperti pada gambar? (Pilih dua jawaban yang benar)`,
+    gambarUrl: '/assets/ipa_tka_p2/q29_revolusi_bumi.png',
+    gambarAlt: 'Diagram revolusi Bumi mengelilingi Matahari dengan kemiringan sumbu 23,5 derajat',
+    mcmaKunci: ['A', 'D'],
+    mcmaScoringMode: 'proportional',
+    mcmaOptions: [
+      {
+        id: 'ipa-p2-29-a',
+        label: 'A',
+        teks: 'Andra yang ikut orangtuanya tinggal di Denmark mengalami waktu siang yang lebih lama daripada saat tinggal di Indonesia.',
+      },
+      {
+        id: 'ipa-p2-29-b',
+        label: 'B',
+        teks: 'Victor mengamati Matahari tampak terbit dari timur dan tenggelam di sebelah barat.',
+      },
+      {
+        id: 'ipa-p2-29-c',
+        label: 'C',
+        teks: 'Tayangan siaran langsung TV Kanada menunjukkan waktu malam hari padahal Meimei menontonnya saat siang hari di Jakarta.',
+      },
+      {
+        id: 'ipa-p2-29-d',
+        label: 'D',
+        teks: 'Beberapa petani tradisional melihat perubahan rasi bintang sebagai penentu awal musim tanam.',
+      },
+    ],
+    pembahasan: `Gerakan Bumi mengelilingi Matahari selama 365 hari disebut revolusi Bumi. Dampak revolusi Bumi beserta kemiringan sumbu 23,5° meliputi perbedaan lama waktu siang dan malam di berbagai belahan bumi (A) serta terlihatnya perubahan rasi bintang dari bulan ke bulan sebagai penentu musim (D). Sementara terbit/tenggelamnya Matahari (B) dan perbedaan zona waktu (C) adalah akibat rotasi Bumi.`,
+    pembuatId: 'usr-guru-1',
+    pembuatNama: 'Budi Santoso, S.Pd.',
+    createdAt: '2026-02-02T10:29:00Z',
+    updatedAt: '2026-02-02T10:29:00Z',
+  },
+  {
+    id: 'ipa-p2-30',
+    mapelId: 'ipa',
+    topik: 'Peristiwa Gerhana Bulan',
+    tingkatKesulitan: 'sedang',
+    modelSoal: 'pilgan',
+    teksSoal: `Perhatikan gambar berikut!
+
+Diagram yang tepat untuk menunjukkan posisi Matahari, Bulan, dan Bumi saat terjadi gerhana tersebut adalah ….`,
+    gambarUrl: '/assets/ipa_tka_p2/q30_gerhana.png',
+    gambarAlt: 'Infografis peristiwa Gerhana Bulan Parsial 7-8 Agustus 2017',
+    pilganKunci: 'D',
+    pilganOptions: [
+      { label: 'A', teks: '', gambarUrl: '/assets/ipa_tka_p2/q30_opt_a.png' },
+      { label: 'B', teks: '', gambarUrl: '/assets/ipa_tka_p2/q30_opt_b.png' },
+      { label: 'C', teks: '', gambarUrl: '/assets/ipa_tka_p2/q30_opt_c.png' },
+      { label: 'D', teks: '', gambarUrl: '/assets/ipa_tka_p2/q30_opt_d.png' },
+    ],
+    pembahasan: `Gambar infografis menunjukkan Gerhana Bulan Parsial (sebagian). Pada gerhana bulan, posisi sejajar adalah Matahari – Bumi – Bulan, dengan sebagian wajah Bulan masuk ke dalam bayangan umbra Bumi dan sebagian lagi berada di penumbra seperti ditunjukkan oleh diagram D (diagram C menunjukkan gerhana bulan total, sedangkan A dan B menunjukkan gerhana matahari).`,
+    pembuatId: 'usr-guru-1',
+    pembuatNama: 'Budi Santoso, S.Pd.',
+    createdAt: '2026-02-02T10:30:00Z',
+    updatedAt: '2026-02-02T10:30:00Z',
+  },
 ];
 
 export const INITIAL_PACKAGES: ExamPackage[] = [
@@ -3820,6 +5567,58 @@ export const INITIAL_PACKAGES: ExamPackage[] = [
     pembuatId: 'usr-guru-1',
     pembuatNama: 'Budi Santoso, S.Pd.',
     createdAt: '2026-02-02T08:00:00Z',
+  },
+  {
+    id: 'pkg-5',
+    judul: 'Tryout TKA Bahasa Indonesia SD/MI Paket 2 (UPT Timur 2026 - 30 Soal)',
+    mapelId: 'bahasa_indonesia',
+    deskripsi: 'Paket latihan lengkap 30 soal TKA Bahasa Indonesia SD/MI (UPT Timur Tahun 2026) berbasis 10 wacana teks & puisi bergambar beserta diagram bagan informasi dan pembahasan.',
+    durasiMenit: 60,
+    bobotBenar: 4,
+    bobotSalah: 0,
+    bobotKosong: 0,
+    acakSoal: false,
+    acakOpsi: false,
+    waktuBuka: '2026-01-01T00:00:00Z',
+    waktuTutup: '2026-12-31T23:59:59Z',
+    kelasAkses: ['semua'],
+    soalIds: [
+      'bind-p2-1', 'bind-p2-2', 'bind-p2-3', 'bind-p2-4', 'bind-p2-5', 'bind-p2-6', 'bind-p2-7', 'bind-p2-8', 'bind-p2-9', 'bind-p2-10',
+      'bind-p2-11', 'bind-p2-12', 'bind-p2-13', 'bind-p2-14', 'bind-p2-15', 'bind-p2-16', 'bind-p2-17', 'bind-p2-18', 'bind-p2-19', 'bind-p2-20',
+      'bind-p2-21', 'bind-p2-22', 'bind-p2-23', 'bind-p2-24', 'bind-p2-25', 'bind-p2-26', 'bind-p2-27', 'bind-p2-28', 'bind-p2-29', 'bind-p2-30',
+    ],
+    status: 'terbit',
+    izinkanLihatPembahasan: true,
+    deteksiPindahTab: true,
+    pembuatId: 'usr-guru-2',
+    pembuatNama: 'Siti Rahmawati, S.Pd.',
+    createdAt: '2026-02-02T09:00:00Z',
+  },
+  {
+    id: 'pkg-6',
+    judul: 'Tryout TKA IPA SD/MI Paket 2 (UPT Timur 2026 - 30 Soal)',
+    mapelId: 'ipa',
+    deskripsi: 'Paket latihan lengkap 30 soal TKAD Ilmu Pengetahuan Alam (IPA) SD/MI UPT Timur Yogyakarta Tahun 2025/2026 lengkap dengan gambar anatomi, ekosistem, perubahan wujud, energi, gaya, tata surya, diagram gerhana, dan pembahasan.',
+    durasiMenit: 60,
+    bobotBenar: 4,
+    bobotSalah: 0,
+    bobotKosong: 0,
+    acakSoal: false,
+    acakOpsi: false,
+    waktuBuka: '2026-01-01T00:00:00Z',
+    waktuTutup: '2026-12-31T23:59:59Z',
+    kelasAkses: ['semua'],
+    soalIds: [
+      'ipa-p2-1', 'ipa-p2-2', 'ipa-p2-3', 'ipa-p2-4', 'ipa-p2-5', 'ipa-p2-6', 'ipa-p2-7', 'ipa-p2-8', 'ipa-p2-9', 'ipa-p2-10',
+      'ipa-p2-11', 'ipa-p2-12', 'ipa-p2-13', 'ipa-p2-14', 'ipa-p2-15', 'ipa-p2-16', 'ipa-p2-17', 'ipa-p2-18', 'ipa-p2-19', 'ipa-p2-20',
+      'ipa-p2-21', 'ipa-p2-22', 'ipa-p2-23', 'ipa-p2-24', 'ipa-p2-25', 'ipa-p2-26', 'ipa-p2-27', 'ipa-p2-28', 'ipa-p2-29', 'ipa-p2-30',
+    ],
+    status: 'terbit',
+    izinkanLihatPembahasan: true,
+    deteksiPindahTab: true,
+    pembuatId: 'usr-guru-1',
+    pembuatNama: 'Budi Santoso, S.Pd.',
+    createdAt: '2026-02-02T10:00:00Z',
   },
 ];
 
