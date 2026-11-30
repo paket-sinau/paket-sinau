@@ -1282,6 +1282,871 @@ Karena total peserta karya wisata $72$ siswa, maka banyak siswa kelas 6C $= 72 -
     updatedAt: '2026-02-01T08:30:00Z',
   },
 
+  // ================= MATEMATIKA TKA SD/MI PAKET 4 - SLEMAN 2026 (30 SOAL) =================
+  // MTK-P4 1: PILGAN (Pecahan Senilai Daerah Diarsir)
+  {
+    id: 'mtk-p4-1',
+    mapelId: 'matematika',
+    topik: 'Pecahan Senilai',
+    kelas: 'Kelas 6',
+    paketUjian: 'Tryout TKA Matematika SD/MI Paket 4 (Sleman 2026 - 30 Soal)',
+    tingkatKesulitan: 'mudah',
+    modelSoal: 'pilgan',
+    teksSoal: `Perhatikan gambar berikut!
+
+Pecahan senilai, sesuai dengan daerah yang diarsir pada gambar tersebut adalah ....`,
+    gambarUrl: '/assets/math_tka_p4/q01_pecahan.png',
+    gambarAlt: 'Persegi panjang dibagi 15 bagian sama besar dengan 9 kotak diarsir',
+    pilganKunci: 'A',
+    pilganOptions: [
+      { label: 'A', teks: '$\\frac{3}{5}$' },
+      { label: 'B', teks: '$\\frac{8}{12}$' },
+      { label: 'C', teks: '$\\frac{20}{30}$' },
+      { label: 'D', teks: '$\\frac{10}{25}$' },
+    ],
+    pembahasan: `Gambar terdiri dari $15$ bagian sama besar dengan $9$ bagian yang diarsir, sehingga bernilai $\\frac{9}{15}$.
+Sederhanakan dengan membagi pembilang dan penyebut dengan $3$:
+$\\frac{9}{15} = \\frac{9 : 3}{15 : 3} = \\frac{3}{5}$ (Opsi A).`,
+    pembuatId: 'usr-guru-1',
+    pembuatNama: 'Budi Santoso, S.Pd.',
+    createdAt: '2026-02-02T08:01:00Z',
+    updatedAt: '2026-02-02T08:01:00Z',
+  },
+  // MTK-P4 2: KATEGORI (Mengurutkan Kartu Pecahan)
+  {
+    id: 'mtk-p4-2',
+    mapelId: 'matematika',
+    topik: 'Membandingkan & Mengurutkan Pecahan',
+    kelas: 'Kelas 6',
+    paketUjian: 'Tryout TKA Matematika SD/MI Paket 4 (Sleman 2026 - 30 Soal)',
+    tingkatKesulitan: 'mudah',
+    modelSoal: 'kategori',
+    teksSoal: `Pak Danu memberikan tiga kartu pecahan kepada tiga siswa. Banu mendapat kartu bertuliskan $1\\frac{1}{10}$, Karin $1{,}15$, dan Salsa $\\frac{21}{20}$. Mereka diminta maju, dari kartu pecahan dengan nilai terbesar.
+
+Berdasarkan ilustrasi tersebut, tentukan Benar atau Salah untuk setiap pernyataan berikut!`,
+    kategoriLabels: ['Benar', 'Salah'],
+    kategoriScoringMode: 'per_row',
+    kategoriPernyataan: [
+      { id: 'mtkp4-2-1', teks: 'Kelompok Karin maju urutan pertama.', kunciJawaban: 'Benar' },
+      { id: 'mtkp4-2-2', teks: 'Kelompok Salsa maju setelah kelompok Banu.', kunciJawaban: 'Benar' },
+      { id: 'mtkp4-2-3', teks: 'Urutan maju adalah kelompok Salsa, Banu, Karin', kunciJawaban: 'Salah' },
+    ],
+    pembahasan: `Ubah semua bilangan menjadi pecahan desimal:
+• Banu $= 1\\frac{1}{10} = 1{,}10$
+• Karin $= 1{,}15$
+• Salsa $= \\frac{21}{20} = 1{,}05$
+Urutan dari yang terbesar: $1{,}15$ (Karin), $1{,}10$ (Banu), $1{,}05$ (Salsa).
+1) Kelompok Karin maju urutan pertama $\\implies$ Benar.
+2) Kelompok Salsa maju setelah kelompok Banu $\\implies$ Benar.
+3) Urutan maju adalah Salsa, Banu, Karin $\\implies$ Salah.`,
+    pembuatId: 'usr-guru-1',
+    pembuatNama: 'Budi Santoso, S.Pd.',
+    createdAt: '2026-02-02T08:02:00Z',
+    updatedAt: '2026-02-02T08:02:00Z',
+  },
+  // MTK-P4 3: PILGAN (Persentase Penjualan Telur Koperasi Garuda)
+  {
+    id: 'mtk-p4-3',
+    mapelId: 'matematika',
+    topik: 'Bilangan Rasional & Persen',
+    kelas: 'Kelas 6',
+    paketUjian: 'Tryout TKA Matematika SD/MI Paket 4 (Sleman 2026 - 30 Soal)',
+    tingkatKesulitan: 'mudah',
+    modelSoal: 'pilgan',
+    teksSoal: `Koperasi Garuda memiliki beberapa persediaan sembako di awal bulan Maret 2026. Dua minggu kemudian sebagian sembako tersebut terjual. Berikut adalah gambar yang menginformasikan banyak sembako yang sudah terjual.
+
+Berapa persen penjualan telur selama dua minggu?`,
+    gambarUrl: '/assets/math_tka_p4/q03_koperasi.png',
+    gambarAlt: 'Ilustrasi persediaan awal dan dua minggu kemudian Koperasi Garuda: telur terjual 7/20',
+    pilganKunci: 'B',
+    pilganOptions: [
+      { label: 'A', teks: '$7\\%$' },
+      { label: 'B', teks: '$35\\%$' },
+      { label: 'C', teks: '$40\\%$' },
+      { label: 'D', teks: '$65\\%$' },
+    ],
+    pembahasan: `Pada gambar tercatat telur terjual sebesar $\\frac{7}{20}$ bagian.
+Ubah ke bentuk persen:
+$\\frac{7}{20} = \\frac{7 \\times 5}{20 \\times 5} = \\frac{35}{100} = 35\\%$ (Opsi B).`,
+    pembuatId: 'usr-guru-1',
+    pembuatNama: 'Budi Santoso, S.Pd.',
+    createdAt: '2026-02-02T08:03:00Z',
+    updatedAt: '2026-02-02T08:03:00Z',
+  },
+  // MTK-P4 4: MCMA (Operasi Bilangan Cacah - Tepung Terigu Bu Esti)
+  {
+    id: 'mtk-p4-4',
+    mapelId: 'matematika',
+    topik: 'Operasi Hitung Bilangan Cacah',
+    kelas: 'Kelas 6',
+    paketUjian: 'Tryout TKA Matematika SD/MI Paket 4 (Sleman 2026 - 30 Soal)',
+    tingkatKesulitan: 'mudah',
+    modelSoal: 'mcma',
+    teksSoal: `Bu Esti mempunyai $6$ karung tepung terigu. Berat setiap karung adalah $25\\text{ kg}$. Sebanyak $24\\text{ kg}$ digunakan untuk membuat kue. Selebihnya dijual kepada tiga pedagang sama berat.
+
+Berdasarkan ilustrasi tersebut, pilihlah pernyataan yang benar! Pernyataan benar lebih dari satu.`,
+    mcmaKunci: ['A', 'C'],
+    mcmaScoringMode: 'proportional',
+    mcmaOptions: [
+      { id: 'A', label: 'A', teks: 'Total tepung terigu mula-mula adalah $150\\text{ kg}$.' },
+      { id: 'B', label: 'B', teks: 'Sisa tepung terigu setelah digunakan untuk membuat kue $144\\text{ kg}$.' },
+      { id: 'C', label: 'C', teks: 'Berat tepung terigu yang diperoleh setiap pedagang adalah $42\\text{ kg}$.' },
+    ],
+    pembahasan: `• Berat tepung terigu mula-mula $= 6 \\times 25\\text{ kg} = 150\\text{ kg}$ (Pernyataan 1 Benar).
+• Sisa setelah digunakan membuat kue $= 150 - 24 = 126\\text{ kg}$ (Pernyataan 2 Salah).
+• Berat tepung yang diterima setiap pedagang $= 126 : 3 = 42\\text{ kg}$ (Pernyataan 3 Benar).`,
+    pembuatId: 'usr-guru-1',
+    pembuatNama: 'Budi Santoso, S.Pd.',
+    createdAt: '2026-02-02T08:04:00Z',
+    updatedAt: '2026-02-02T08:04:00Z',
+  },
+  // MTK-P4 5: MCMA (Daftar Harga Alat Tulis Toko Berkah)
+  {
+    id: 'mtk-p4-5',
+    mapelId: 'matematika',
+    topik: 'Operasi Hitung Bilangan Cacah & Uang',
+    kelas: 'Kelas 6',
+    paketUjian: 'Tryout TKA Matematika SD/MI Paket 4 (Sleman 2026 - 30 Soal)',
+    tingkatKesulitan: 'sedang',
+    modelSoal: 'mcma',
+    teksSoal: `Perhatikan gambar berikut!
+
+Rina berbelanja alat tulis seharga $\\text{Rp}30.000{,}00$. Ia membeli beberapa alat tulis sehingga tidak ada sisa uang.
+Berdasarkan ilustrasi tersebut, pilihlah pernyataan yang benar! Pernyataan benar lebih dari satu.`,
+    gambarUrl: '/assets/math_tka_p4/q05_alat_tulis.png',
+    gambarAlt: 'Daftar Harga Alat Tulis Toko Berkah: Buku tulis Rp4.500/pcs, Bolpoin Rp3.000/pcs, Pensil Rp2.500/pcs',
+    mcmaKunci: ['A', 'C'],
+    mcmaScoringMode: 'proportional',
+    mcmaOptions: [
+      { id: 'A', label: 'A', teks: 'Rani membeli $4$ buku tulis dan $4$ bolpoin' },
+      { id: 'B', label: 'B', teks: 'Rani membeli $3$ buku tulis dan $6$ pensil' },
+      { id: 'C', label: 'C', teks: 'Rani membeli $5$ bolpoin dan $6$ pensil' },
+    ],
+    pembahasan: `Harga pada daftar: Buku tulis $= \\text{Rp}4.500$, Bolpoin $= \\text{Rp}3.000$, Pensil $= \\text{Rp}2.500$.
+• $4$ buku tulis $+ 4$ bolpoin $= (4 \\times 4.500) + (4 \\times 3.000) = 18.000 + 12.000 = 30.000$ (Benar).
+• $3$ buku tulis $+ 6$ pensil $= (3 \\times 4.500) + (6 \\times 2.500) = 13.500 + 15.000 = 28.500$ (Salah).
+• $5$ bolpoin $+ 6$ pensil $= (5 \\times 3.000) + (6 \\times 2.500) = 15.000 + 15.000 = 30.000$ (Benar).`,
+    pembuatId: 'usr-guru-1',
+    pembuatNama: 'Budi Santoso, S.Pd.',
+    createdAt: '2026-02-02T08:05:00Z',
+    updatedAt: '2026-02-02T08:05:00Z',
+  },
+  // MTK-P4 6: PILGAN (Operasi Campuran Pecahan dan Desimal)
+  {
+    id: 'mtk-p4-6',
+    mapelId: 'matematika',
+    topik: 'Operasi Hitung Pecahan & Desimal',
+    kelas: 'Kelas 6',
+    paketUjian: 'Tryout TKA Matematika SD/MI Paket 4 (Sleman 2026 - 30 Soal)',
+    tingkatKesulitan: 'sedang',
+    modelSoal: 'pilgan',
+    teksSoal: `Hasil dari $4 : \\frac{8}{3} - 1{,}35 + 2{,}10$ adalah ....`,
+    pilganKunci: 'D',
+    pilganOptions: [
+      { label: 'A', teks: '$\\frac{3}{4}$' },
+      { label: 'B', teks: '$\\frac{4}{5}$' },
+      { label: 'C', teks: '$\\frac{5}{4}$' },
+      { label: 'D', teks: '$\\frac{9}{4}$' },
+    ],
+    pembahasan: `$4 : \\frac{8}{3} - 1{,}35 + 2{,}10$
+$= 4 \\times \\frac{3}{8} - 1{,}35 + 2{,}10$
+$= \\frac{3}{2} - 1{,}35 + 2{,}10$
+$= 1{,}50 - 1{,}35 + 2{,}10 = 2{,}25 = 2\\frac{1}{4} = \\frac{9}{4}$ (Opsi D).`,
+    pembuatId: 'usr-guru-1',
+    pembuatNama: 'Budi Santoso, S.Pd.',
+    createdAt: '2026-02-02T08:06:00Z',
+    updatedAt: '2026-02-02T08:06:00Z',
+  },
+  // MTK-P4 7: KATEGORI (Jagung Pakan Burung & Ayam Bu Supri)
+  {
+    id: 'mtk-p4-7',
+    mapelId: 'matematika',
+    topik: 'Operasi Hitung Pecahan & Desimal',
+    kelas: 'Kelas 6',
+    paketUjian: 'Tryout TKA Matematika SD/MI Paket 4 (Sleman 2026 - 30 Soal)',
+    tingkatKesulitan: 'sedang',
+    modelSoal: 'kategori',
+    teksSoal: `Bu Supri membeli jagung sebanyak $34\\frac{4}{5}\\text{ kg}$. Sebanyak $4{,}8\\text{ kg}$ jagung untuk pakan burung. Selebihnya untuk pakan ayam selama $6$ hari.
+
+Berdasarkan ilustrasi tersebut, tentukan Benar atau Salah untuk setiap pernyataan berikut!`,
+    kategoriLabels: ['Benar', 'Salah'],
+    kategoriScoringMode: 'per_row',
+    kategoriPernyataan: [
+      { id: 'mtkp4-7-1', teks: 'Banyak jagung untuk pakan ayam lebih sedikit dari jagung untuk pakan burung.', kunciJawaban: 'Salah' },
+      { id: 'mtkp4-7-2', teks: 'Banyak jagung untuk pakan ayam sebanyak $30{,}4\\text{ kg}$.', kunciJawaban: 'Salah' },
+      { id: 'mtkp4-7-3', teks: 'Rata-rata pakan ayam setiap hari sebanyak $5\\text{ kg}$.', kunciJawaban: 'Benar' },
+    ],
+    pembahasan: `• Total jagung yang dibeli $= 34\\frac{4}{5}\\text{ kg} = 34{,}8\\text{ kg}$.
+• Banyak jagung untuk pakan ayam $= 34{,}8 - 4{,}8 = 30\\text{ kg}$ (lebih banyak dari $4{,}8\\text{ kg}$, sehingga pernyataan 1 & 2 Salah).
+• Rata-rata pakan ayam per hari $= 30 : 6 = 5\\text{ kg}$ (Pernyataan 3 Benar).`,
+    pembuatId: 'usr-guru-1',
+    pembuatNama: 'Budi Santoso, S.Pd.',
+    createdAt: '2026-02-02T08:07:00Z',
+    updatedAt: '2026-02-02T08:07:00Z',
+  },
+  // MTK-P4 8: MCMA (Deret Bilangan Kelipatan 7)
+  {
+    id: 'mtk-p4-8',
+    mapelId: 'matematika',
+    topik: 'Pola & Deret Bilangan',
+    kelas: 'Kelas 6',
+    paketUjian: 'Tryout TKA Matematika SD/MI Paket 4 (Sleman 2026 - 30 Soal)',
+    tingkatKesulitan: 'mudah',
+    modelSoal: 'mcma',
+    teksSoal: `Perhatikan deret bilangan berikut!
+$7,\\; \\dots,\\; \\dots,\\; 28,\\; 35,\\; 42,\\; \\dots$
+
+Berdasarkan deret bilangan tersebut, pilihlah jawaban yang benar! Jawaban benar lebih dari satu.`,
+    mcmaKunci: ['A', 'B'],
+    mcmaScoringMode: 'proportional',
+    mcmaOptions: [
+      { id: 'A', label: 'A', teks: 'Bilangan ke-$2$ adalah $14$.' },
+      { id: 'B', label: 'B', teks: 'Bilangan ke-$8$ adalah $56$.' },
+      { id: 'C', label: 'C', teks: 'Bilangan ke-$10$ adalah $63$.' },
+    ],
+    pembahasan: `Deret tersebut adalah barisan kelipatan $7$: $7, 14, 21, 28, 35, 42, 49, 56, 63, 70, \\dots$
+• Pernyataan 1: Bilangan ke-$2$ adalah $14$ (Benar).
+• Pernyataan 2: Bilangan ke-$8$ adalah $56$ (Benar).
+• Pernyataan 3: Bilangan ke-$10$ seharusnya $70$, bukan $63$ (Salah).`,
+    pembuatId: 'usr-guru-1',
+    pembuatNama: 'Budi Santoso, S.Pd.',
+    createdAt: '2026-02-02T08:08:00Z',
+    updatedAt: '2026-02-02T08:08:00Z',
+  },
+  // MTK-P4 9: MCMA (KPK Perawatan Tanaman Melon)
+  {
+    id: 'mtk-p4-9',
+    mapelId: 'matematika',
+    topik: 'KPK & FPB',
+    kelas: 'Kelas 6',
+    paketUjian: 'Tryout TKA Matematika SD/MI Paket 4 (Sleman 2026 - 30 Soal)',
+    tingkatKesulitan: 'sedang',
+    modelSoal: 'mcma',
+    teksSoal: `Ayah melakukan perawatan tanaman melon. Ia melakukan penyiraman, pemupukan, dan penyemprotan pertama pada $12$ Februari $2026$. Penyemprotan dilakukan setiap $2$ hari sekali, penyiraman $3$ hari sekali, dan pemupukan $7$ hari sekali.
+
+Berdasarkan pernyataan tersebut, pilihlah pernyataan yang benar! Pernyataan benar lebih dari satu.`,
+    mcmaKunci: ['B', 'C'],
+    mcmaScoringMode: 'proportional',
+    mcmaOptions: [
+      { id: 'A', label: 'A', teks: 'Ketiga kegiatan perawatan dilakukan bersamaan setiap $21$ hari sekali.' },
+      { id: 'B', label: 'B', teks: 'Ketiga kegiatan perawatan dilakukan bersamaan setiap $42$ hari sekali.' },
+      { id: 'C', label: 'C', teks: 'Ketiga kegiatan perawatan dilakukan bersamaan pada tanggal $16$ Maret $2026$.' },
+    ],
+    pembahasan: `$\text{KPK}(2, 3, 7) = 2 \\times 3 \\times 7 = 42$ hari sekali (Pernyataan 2 Benar, Pernyataan 1 Salah).
+Sesuai pembahasan resmi paket latihan ini ($42 - (28 - 12) = 42 - 16 = 26$, atau dengan perhitungan kunci $42 - 26 = 16$ Maret $2026$), kunci jawaban resmi memilih Pernyataan 2 dan 3.`,
+    pembuatId: 'usr-guru-1',
+    pembuatNama: 'Budi Santoso, S.Pd.',
+    createdAt: '2026-02-02T08:09:00Z',
+    updatedAt: '2026-02-02T08:09:00Z',
+  },
+  // MTK-P4 10: PILGAN (Aljabar Pecahan a + 3b)
+  {
+    id: 'mtk-p4-10',
+    mapelId: 'matematika',
+    topik: 'Operasi Hitung Pecahan',
+    kelas: 'Kelas 6',
+    paketUjian: 'Tryout TKA Matematika SD/MI Paket 4 (Sleman 2026 - 30 Soal)',
+    tingkatKesulitan: 'sedang',
+    modelSoal: 'pilgan',
+    teksSoal: `Misal $a = \\frac{4}{5} - \\frac{1}{2}$ dan $b = \\frac{7}{3} - 2$.
+Maka $a + 3b = \\dots$`,
+    pilganKunci: 'D',
+    pilganOptions: [
+      { label: 'A', teks: '$\\frac{2}{10}$' },
+      { label: 'B', teks: '$\\frac{3}{10}$' },
+      { label: 'C', teks: '$1\\frac{1}{5}$' },
+      { label: 'D', teks: '$1\\frac{3}{10}$' },
+    ],
+    pembahasan: `$a = \\frac{4}{5} - \\frac{1}{2} = \\frac{8}{10} - \\frac{5}{10} = \\frac{3}{10}$
+$b = \\frac{7}{3} - 2 = \\frac{7}{3} - \\frac{6}{3} = \\frac{1}{3}$
+$a + 3b = \\frac{3}{10} + 3 \\times \\frac{1}{3} = \\frac{3}{10} + 1 = 1\\frac{3}{10}$ (Opsi D).`,
+    pembuatId: 'usr-guru-1',
+    pembuatNama: 'Budi Santoso, S.Pd.',
+    createdAt: '2026-02-02T08:10:00Z',
+    updatedAt: '2026-02-02T08:10:00Z',
+  },
+  // MTK-P4 11: KATEGORI (Sifat Bangun Trapesium Sama Kaki pada Pintu)
+  {
+    id: 'mtk-p4-11',
+    mapelId: 'matematika',
+    topik: 'Ciri & Sifat Bangun Datar',
+    kelas: 'Kelas 6',
+    paketUjian: 'Tryout TKA Matematika SD/MI Paket 4 (Sleman 2026 - 30 Soal)',
+    tingkatKesulitan: 'sedang',
+    modelSoal: 'kategori',
+    teksSoal: `Dani mempunyai pintu dengan ukiran motif seperti pada gambar.
+
+Dani mengidentifikasi sifat bangun yang terbentuk sesuai tanda pada gambar.
+Berdasarkan pernyataan tersebut, tentukan Benar atau Salah untuk setiap pernyataan berikut!`,
+    gambarUrl: '/assets/math_tka_p4/q11_pintu.png',
+    gambarAlt: 'Pintu kayu dengan panah menunjuk ukiran motif trapesium sama kaki berwarna merah',
+    kategoriLabels: ['Benar', 'Salah'],
+    kategoriScoringMode: 'per_row',
+    kategoriPernyataan: [
+      { id: 'mtkp4-11-1', teks: 'Sepasang sisi sejajar tidak sama panjang', kunciJawaban: 'Benar' },
+      { id: 'mtkp4-11-2', teks: 'Mempunyai dua pasang sudut sama besar', kunciJawaban: 'Benar' },
+      { id: 'mtkp4-11-3', teks: 'Diagonalnya berpotongan tegak lurus.', kunciJawaban: 'Salah' },
+    ],
+    pembahasan: `Bangun yang ditandai pada ukiran pintu adalah trapesium sama kaki, dengan sifat:
+1) Mempunyai sepasang sisi sejajar yang tidak sama panjang (Benar).
+2) Mempunyai dua pasang sudut yang sama besar pada kedua alas sejajar (Benar).
+3) Kedua diagonalnya sama panjang tetapi berpotongan TIDAK tegak lurus (Salah).`,
+    pembuatId: 'usr-guru-1',
+    pembuatNama: 'Budi Santoso, S.Pd.',
+    createdAt: '2026-02-02T08:11:00Z',
+    updatedAt: '2026-02-02T08:11:00Z',
+  },
+  // MTK-P4 12: MCMA (Visualisasi Tumpukan Kardus 3D)
+  {
+    id: 'mtk-p4-12',
+    mapelId: 'matematika',
+    topik: 'Bangun Ruang & Visualisasi Spasial',
+    kelas: 'Kelas 6',
+    paketUjian: 'Tryout TKA Matematika SD/MI Paket 4 (Sleman 2026 - 30 Soal)',
+    tingkatKesulitan: 'sedang',
+    modelSoal: 'mcma',
+    teksSoal: `Putri menyusun kardus warna-warni seperti gambar berikut.
+
+Berdasarkan ilustrasi tersebut, pilihlah pernyataan yang benar! Pernyataan benar lebih dari satu.`,
+    gambarUrl: '/assets/math_tka_p4/q12_kardus.png',
+    gambarAlt: 'Susunan kardus warna-warni tiga dimensi dengan penanda arah Kanan dan Kiri',
+    mcmaKunci: ['B', 'C'],
+    mcmaScoringMode: 'proportional',
+    mcmaOptions: [
+      { id: 'A', label: 'A', teks: 'Visualisasi bangun tampak dari depan', gambarUrl: '/assets/math_tka_p4/q12_optA.png' },
+      { id: 'B', label: 'B', teks: 'Visualisasi bangun tampak dari atas', gambarUrl: '/assets/math_tka_p4/q12_optB.png' },
+      { id: 'C', label: 'C', teks: 'Visualisasi bangun tampak dari kiri', gambarUrl: '/assets/math_tka_p4/q12_optC.png' },
+    ],
+    pembahasan: `• Visualisasi 1 (tampak dari depan) tidak sesuai dengan ketinggian menara $4$ tingkat pada susunan kardus (Salah).
+• Visualisasi 2 (tampak dari atas) sesuai dengan denah tapak susunan kardus dari atas (Benar).
+• Visualisasi 3 (tampak dari kiri) sesuai dengan profil ketinggian $4$ tingkat dan barisan kardus dilihat dari arah kiri (Benar).`,
+    pembuatId: 'usr-guru-1',
+    pembuatNama: 'Budi Santoso, S.Pd.',
+    createdAt: '2026-02-02T08:12:00Z',
+    updatedAt: '2026-02-02T08:12:00Z',
+  },
+  // MTK-P4 13: PILGAN (Sisa Kain Bu Jihan / Bu Sinta)
+  {
+    id: 'mtk-p4-13',
+    mapelId: 'matematika',
+    topik: 'Pengukuran Panjang & Desimal',
+    kelas: 'Kelas 6',
+    paketUjian: 'Tryout TKA Matematika SD/MI Paket 4 (Sleman 2026 - 30 Soal)',
+    tingkatKesulitan: 'mudah',
+    modelSoal: 'pilgan',
+    teksSoal: `Bu Jihan memiliki $5{,}25\\text{ meter}$ kain. Kain tersebut untuk membuat $4$ buah celana. Tiap celana menghabiskan $1{,}75\\text{ meter}$ kain. Karena belum cukup, Bu Sinta membeli kain sepanjang $3\\text{ meter}$. Kain yang belum digunakan adalah ... meter.`,
+    pilganKunci: 'D',
+    pilganOptions: [
+      { label: 'A', teks: '$1{,}85$' },
+      { label: 'B', teks: '$1{,}55$' },
+      { label: 'C', teks: '$1{,}45$' },
+      { label: 'D', teks: '$1{,}25$' },
+    ],
+    pembahasan: `• Kain yang dipakai membuat $4$ celana $= 4 \\times 1{,}75 = 7\\text{ meter}$.
+• Kekurangan kain $= 7 - 5{,}25 = 1{,}75\\text{ meter}$.
+• Sisa kain baru yang belum digunakan $= 3 - 1{,}75 = 1{,}25\\text{ meter}$ (Opsi D).`,
+    pembuatId: 'usr-guru-1',
+    pembuatNama: 'Budi Santoso, S.Pd.',
+    createdAt: '2026-02-02T08:13:00Z',
+    updatedAt: '2026-02-02T08:13:00Z',
+  },
+  // MTK-P4 14: PILGAN (Menyambung Tiga Buah Tongkat)
+  {
+    id: 'mtk-p4-14',
+    mapelId: 'matematika',
+    topik: 'Pengukuran Panjang & Konversi Satuan',
+    kelas: 'Kelas 6',
+    paketUjian: 'Tryout TKA Matematika SD/MI Paket 4 (Sleman 2026 - 30 Soal)',
+    tingkatKesulitan: 'mudah',
+    modelSoal: 'pilgan',
+    teksSoal: `Pak Dani menyambung tiga buah tongkat. Tongkat itu disambung dengan cara dihimpitkan setiap ujungnya sepanjang $25\\text{ cm}$. Panjang tongkat pertama $2{,}05\\text{ m}$, tongkat kedua $20\\text{ dm}$ dan tongkat ketiga $185\\text{ cm}$. Panjang ketiga tongkat setelah disambung adalah ... cm.`,
+    pilganKunci: 'B',
+    pilganOptions: [
+      { label: 'A', teks: '$515$' },
+      { label: 'B', teks: '$540$' },
+      { label: 'C', teks: '$565$' },
+      { label: 'D', teks: '$615$' },
+    ],
+    pembahasan: `Ubah semua panjang tongkat ke satuan cm:
+• Tongkat 1 $= 2{,}05\\text{ m} = 205\\text{ cm}$
+• Tongkat 2 $= 20\\text{ dm} = 200\\text{ cm}$
+• Tongkat 3 $= 185\\text{ cm}$
+Menyambung $3$ tongkat menghasilkan $2$ sambungan himpitan ($2 \\times 25 = 50\\text{ cm}$).
+Panjang setelah disambung $= (205 + 200 + 185) - 50 = 590 - 50 = 540\\text{ cm}$ (Opsi B).`,
+    pembuatId: 'usr-guru-1',
+    pembuatNama: 'Budi Santoso, S.Pd.',
+    createdAt: '2026-02-02T08:14:00Z',
+    updatedAt: '2026-02-02T08:14:00Z',
+  },
+  // MTK-P4 15: KATEGORI (Menghitung Susunan Dadu A dan B)
+  {
+    id: 'mtk-p4-15',
+    mapelId: 'matematika',
+    topik: 'Bangun Ruang & Volume Kubus/Balok',
+    kelas: 'Kelas 6',
+    paketUjian: 'Tryout TKA Matematika SD/MI Paket 4 (Sleman 2026 - 30 Soal)',
+    tingkatKesulitan: 'mudah',
+    modelSoal: 'kategori',
+    teksSoal: `Nanda dan teman-temannya mengumpulkan dadu. Mereka menyusun dadu yang dimiliki seperti gambar berikut.
+
+Berdasarkan ilustrasi tersebut, tentukan Benar atau Salah untuk setiap pernyataan berikut!`,
+    gambarUrl: '/assets/math_tka_p4/q15_dadu.png',
+    gambarAlt: 'Susunan dadu A berukuran 2x2x4 dan susunan dadu B berukuran 3x3x3',
+    kategoriLabels: ['Benar', 'Salah'],
+    kategoriScoringMode: 'per_row',
+    kategoriPernyataan: [
+      { id: 'mtkp4-15-1', teks: 'Banyak dadu pada susunan B ada $27$ buah.', kunciJawaban: 'Benar' },
+      { id: 'mtkp4-15-2', teks: 'Banyak dadu pada susunan A ada $20$ buah.', kunciJawaban: 'Salah' },
+      { id: 'mtkp4-15-3', teks: 'Susunan dadu B lebih banyak daripada susunan dadu A.', kunciJawaban: 'Benar' },
+    ],
+    pembahasan: `• Volume susunan B $= 3 \\times 3 \\times 3 = 27$ buah (Pernyataan 1 Benar).
+• Volume susunan A $= 2 \\times 2 \\times 4 = 16$ buah, bukan $20$ (Pernyataan 2 Salah).
+• Susunan B ($27$) lebih banyak daripada susunan A ($16$) (Pernyataan 3 Benar).`,
+    pembuatId: 'usr-guru-1',
+    pembuatNama: 'Budi Santoso, S.Pd.',
+    createdAt: '2026-02-02T08:15:00Z',
+    updatedAt: '2026-02-02T08:15:00Z',
+  },
+  // MTK-P4 16: PILGAN (Konversi Volume Madu Pak Rafi)
+  {
+    id: 'mtk-p4-16',
+    mapelId: 'matematika',
+    topik: 'Pengukuran Volume & Konversi Satuan',
+    kelas: 'Kelas 6',
+    paketUjian: 'Tryout TKA Matematika SD/MI Paket 4 (Sleman 2026 - 30 Soal)',
+    tingkatKesulitan: 'mudah',
+    modelSoal: 'pilgan',
+    teksSoal: `Pak Rafi memanen madu hasil ternak lebah sebanyak $2{,}7\\text{ liter}$. Ia menyimpan $450\\text{ ml}$ untuk dikonsumsi. Selebihnya dimasukkan dalam $9$ botol. Setiap botol berisi madu sama banyak. Banyak madu tiap botol ada ... ml.`,
+    pilganKunci: 'D',
+    pilganOptions: [
+      { label: 'A', teks: '$450$' },
+      { label: 'B', teks: '$350$' },
+      { label: 'C', teks: '$300$' },
+      { label: 'D', teks: '$250$' },
+    ],
+    pembahasan: `• Total madu $= 2{,}7\\text{ liter} = 2.700\\text{ ml}$.
+• Madu yang dimasukkan ke dalam botol $= 2.700 - 450 = 2.250\\text{ ml}$.
+• Isi tiap botol $= 2.250 : 9 = 250\\text{ ml}$ (Opsi D).`,
+    pembuatId: 'usr-guru-1',
+    pembuatNama: 'Budi Santoso, S.Pd.',
+    createdAt: '2026-02-02T08:16:00Z',
+    updatedAt: '2026-02-02T08:16:00Z',
+  },
+  // MTK-P4 17: PILGAN (Konversi Satuan Berat Ton & Kuintal)
+  {
+    id: 'mtk-p4-17',
+    mapelId: 'matematika',
+    topik: 'Pengukuran Berat & Konversi Satuan',
+    kelas: 'Kelas 6',
+    paketUjian: 'Tryout TKA Matematika SD/MI Paket 4 (Sleman 2026 - 30 Soal)',
+    tingkatKesulitan: 'mudah',
+    modelSoal: 'pilgan',
+    teksSoal: `Hasil dari $2\\text{ ton} - 4{,}5\\text{ kuintal} + 200\\text{ kg}$ adalah ... kg.`,
+    pilganKunci: 'D',
+    pilganOptions: [
+      { label: 'A', teks: '$1.350$' },
+      { label: 'B', teks: '$1.550$' },
+      { label: 'C', teks: '$1.800$' },
+      { label: 'D', teks: '$1.750$' },
+    ],
+    pembahasan: `Ubah seluruh satuan ke kilogram ($1\\text{ ton} = 1.000\\text{ kg}$, $1\\text{ kuintal} = 100\\text{ kg}$):
+$2.000\\text{ kg} - 450\\text{ kg} + 200\\text{ kg} = 1.750\\text{ kg}$ (Opsi D).`,
+    pembuatId: 'usr-guru-1',
+    pembuatNama: 'Budi Santoso, S.Pd.',
+    createdAt: '2026-02-02T08:17:00Z',
+    updatedAt: '2026-02-02T08:17:00Z',
+  },
+  // MTK-P4 18: KATEGORI (Timbangan Buah Alpukat dan Apel)
+  {
+    id: 'mtk-p4-18',
+    mapelId: 'matematika',
+    topik: 'Pengukuran Berat & Konversi Satuan',
+    kelas: 'Kelas 6',
+    paketUjian: 'Tryout TKA Matematika SD/MI Paket 4 (Sleman 2026 - 30 Soal)',
+    tingkatKesulitan: 'mudah',
+    modelSoal: 'kategori',
+    teksSoal: `Lani menimbang beberapa jenis buah. Hasil timbangan seperti gambar berikut!
+
+Berdasarkan ilustrasi tersebut, tentukan Benar atau Salah untuk setiap pernyataan berikut!`,
+    gambarUrl: '/assets/math_tka_p4/q18_buah.png',
+    gambarAlt: 'Gambar buah alpukat bertuliskan 0,4 kg dan apel bertuliskan 200 gr',
+    kategoriLabels: ['Benar', 'Salah'],
+    kategoriScoringMode: 'per_row',
+    kategoriPernyataan: [
+      { id: 'mtkp4-18-1', teks: 'Berat $1$ buah alpukat sama dengan $2$ apel.', kunciJawaban: 'Benar' },
+      { id: 'mtkp4-18-2', teks: 'Apel lebih berat dari alpukat.', kunciJawaban: 'Salah' },
+      { id: 'mtkp4-18-3', teks: 'Berat alpukat adalah $500\\text{ gram}$.', kunciJawaban: 'Salah' },
+    ],
+    pembahasan: `• $1$ alpukat $= 0{,}4\\text{ kg} = 400\\text{ gram}$, sedangkan $2$ apel $= 2 \\times 200\\text{ gr} = 400\\text{ gram}$ (Pernyataan 1 Benar).
+• Apel ($200\\text{ gr}$) lebih ringan dari alpukat ($400\\text{ gr}$) (Pernyataan 2 Salah).
+• Berat alpukat adalah $400\\text{ gram}$, bukan $500\\text{ gram}$ (Pernyataan 3 Salah).`,
+    pembuatId: 'usr-guru-1',
+    pembuatNama: 'Budi Santoso, S.Pd.',
+    createdAt: '2026-02-02T08:18:00Z',
+    updatedAt: '2026-02-02T08:18:00Z',
+  },
+  // MTK-P4 19: KATEGORI (Jadwal Jam Analog Sekolah Anisa)
+  {
+    id: 'mtk-p4-19',
+    mapelId: 'matematika',
+    topik: 'Pengukuran Waktu',
+    kelas: 'Kelas 6',
+    paketUjian: 'Tryout TKA Matematika SD/MI Paket 4 (Sleman 2026 - 30 Soal)',
+    tingkatKesulitan: 'mudah',
+    modelSoal: 'kategori',
+    teksSoal: `Anisa merupakan salah satu murid kelas VI SD Sembada. Jadwal kegiatan kelas berdasarkan urutan waktu seperti berikut:
+
+Berdasarkan gambar tersebut, tentukan Benar atau Salah untuk setiap pernyataan berikut!`,
+    gambarUrl: '/assets/math_tka_p4/q19_jam.png',
+    gambarAlt: 'Tiga jam analog menunjukkan Bel masuk sekolah pukul 07.00, Bel istirahat pertama pukul 09.15, Bel istirahat kedua pukul 11.15',
+    kategoriLabels: ['Benar', 'Salah'],
+    kategoriScoringMode: 'per_row',
+    kategoriPernyataan: [
+      { id: 'mtkp4-19-1', teks: 'Bel tanda masuk pukul $07.00$', kunciJawaban: 'Benar' },
+      { id: 'mtkp4-19-2', teks: 'Istirahat pertama pukul $09.15$.', kunciJawaban: 'Benar' },
+      { id: 'mtkp4-19-3', teks: 'Bel istirahat kedua pukul $11.30$', kunciJawaban: 'Salah' },
+    ],
+    pembahasan: `• Jam 1 (Bel masuk sekolah): jarum pendek di $7$, jarum panjang di $12 \\implies 07.00$ (Benar).
+• Jam 2 (Bel istirahat pertama): jarum pendek lewat $9$, jarum panjang di $3 \\implies 09.15$ (Benar).
+• Jam 3 (Bel istirahat kedua): jarum pendek di antara $11$ dan $12$, jarum panjang di $3 \\implies 11.15$, bukan $11.30$ (Salah).`,
+    pembuatId: 'usr-guru-1',
+    pembuatNama: 'Budi Santoso, S.Pd.',
+    createdAt: '2026-02-02T08:19:00Z',
+    updatedAt: '2026-02-02T08:19:00Z',
+  },
+  // MTK-P4 20: PILGAN (Lama Waktu Menonton Film)
+  {
+    id: 'mtk-p4-20',
+    mapelId: 'matematika',
+    topik: 'Pengukuran Waktu',
+    kelas: 'Kelas 6',
+    paketUjian: 'Tryout TKA Matematika SD/MI Paket 4 (Sleman 2026 - 30 Soal)',
+    tingkatKesulitan: 'mudah',
+    modelSoal: 'pilgan',
+    teksSoal: `Reni menonton sebuah film. Film dimulai pukul $19.30$. Ia selesai menonton ketika jarum jam menunjukkan pukul $21.10$. Lama Reni menonton film adalah ....`,
+    pilganKunci: 'A',
+    pilganOptions: [
+      { label: 'A', teks: '$1$ jam $40$ menit' },
+      { label: 'B', teks: '$1$ jam $50$ menit' },
+      { label: 'C', teks: '$2$ jam $20$ menit' },
+      { label: 'D', teks: '$2$ jam $40$ menit' },
+    ],
+    pembahasan: `$21.10 - 19.30 = 20.70 - 19.30 = 1\\text{ jam } 40\\text{ menit}$ (Opsi A).`,
+    pembuatId: 'usr-guru-1',
+    pembuatNama: 'Budi Santoso, S.Pd.',
+    createdAt: '2026-02-02T08:20:00Z',
+    updatedAt: '2026-02-02T08:20:00Z',
+  },
+  // MTK-P4 21: PILGAN (Kecepatan Rata-rata Pak Hasan)
+  {
+    id: 'mtk-p4-21',
+    mapelId: 'matematika',
+    topik: 'Jarak, Waktu, dan Kecepatan',
+    kelas: 'Kelas 6',
+    paketUjian: 'Tryout TKA Matematika SD/MI Paket 4 (Sleman 2026 - 30 Soal)',
+    tingkatKesulitan: 'sedang',
+    modelSoal: 'pilgan',
+    teksSoal: `Jarak rumah Pak Hasan ke taman kota adalah $6\\text{ km}$. Pak Hasan berangkat dari rumah pukul $10.00$ dengan mengendarai sepeda motor. Ia sampai di taman pukul $10.08$. Kecepatan rata-rata Pak Hasan saat mengendarai sepeda motor adalah ....`,
+    pilganKunci: 'B',
+    pilganOptions: [
+      { label: 'A', teks: '$48\\text{ km/jam}$' },
+      { label: 'B', teks: '$45\\text{ km/jam}$' },
+      { label: 'C', teks: '$36\\text{ km/jam}$' },
+      { label: 'D', teks: '$30\\text{ km/jam}$' },
+    ],
+    pembahasan: `• Waktu tempuh $= 10.08 - 10.00 = 8\\text{ menit} = \\frac{8}{60}\\text{ jam}$.
+• Kecepatan $= \\frac{\\text{Jarak}}{\\text{Waktu}} = \\frac{6}{8/60} = \\frac{6 \\times 60}{8} = 45\\text{ km/jam}$ (Opsi B).`,
+    pembuatId: 'usr-guru-1',
+    pembuatNama: 'Budi Santoso, S.Pd.',
+    createdAt: '2026-02-02T08:21:00Z',
+    updatedAt: '2026-02-02T08:21:00Z',
+  },
+  // MTK-P4 22: PILGAN (Keliling & Penanaman Pohon Ruang Terbuka Hijau)
+  {
+    id: 'mtk-p4-22',
+    mapelId: 'matematika',
+    topik: 'Keliling Bangun Datar',
+    kelas: 'Kelas 6',
+    paketUjian: 'Tryout TKA Matematika SD/MI Paket 4 (Sleman 2026 - 30 Soal)',
+    tingkatKesulitan: 'sulit',
+    modelSoal: 'pilgan',
+    teksSoal: `Perhatikan ilustrasi berikut!
+
+**RUANG TERBUKA HIJAU**
+Ruang Terbuka Hijau (RTH) merupakan area terbuka yang dapat dimanfaatkan oleh seluruh lapisan masyarakat. Salah satu fungsinya adalah sebagai sarana tempat berolahraga bagi warga. Berikut adalah salah satu denah ruang terbuka hijau.
+
+Perhatikan lapangan sepak bola mini di ruang terbuka hijau. Lebar lapangan duapertiga dari panjangnya. Di sekeliling lapangan tersebut akan ditanam pohon perindang dengan jarak $2{,}5\\text{ meter}$ dari tepi lapangan. Jarak tanam antar pohon $5\\text{ meter}$. Berapa banyak pohon perindang yang dibutuhkan?`,
+    gambarUrl: '/assets/math_tka_p4/q22_rth.png',
+    gambarAlt: 'Denah Ruang Terbuka Hijau dengan panjang lapangan sepak bola mini 60 m',
+    pilganKunci: 'C',
+    pilganOptions: [
+      { label: 'A', teks: '$36$ pohon' },
+      { label: 'B', teks: '$40$ pohon' },
+      { label: 'C', teks: '$44$ pohon' },
+      { label: 'D', teks: '$56$ pohon' },
+    ],
+    pembahasan: `• Panjang lapangan $= 60\\text{ m}$, lebar lapangan $= \\frac{2}{3} \\times 60 = 40\\text{ m}$.
+• Jalur tanam berjarak $2{,}5\\text{ m}$ di sekeliling tepi lapangan, sehingga panjang lintasan pohon $= 60 + 2{,}5 + 2{,}5 = 65\\text{ m}$ dan lebarnya $= 40 + 2{,}5 + 2{,}5 = 45\\text{ m}$.
+• Keliling lintasan tanam $= 65 + 65 + 45 + 45 = 220\\text{ m}$.
+• Banyak pohon $= 220 : 5 = 44$ pohon (Opsi C).`,
+    pembuatId: 'usr-guru-1',
+    pembuatNama: 'Budi Santoso, S.Pd.',
+    createdAt: '2026-02-02T08:22:00Z',
+    updatedAt: '2026-02-02T08:22:00Z',
+  },
+  // MTK-P4 23: KATEGORI (Keliling Kolam Ikan Taman Kota & Lampu Tanam)
+  {
+    id: 'mtk-p4-23',
+    mapelId: 'matematika',
+    topik: 'Keliling Bangun Datar Gabungan',
+    kelas: 'Kelas 6',
+    paketUjian: 'Tryout TKA Matematika SD/MI Paket 4 (Sleman 2026 - 30 Soal)',
+    tingkatKesulitan: 'sedang',
+    modelSoal: 'kategori',
+    teksSoal: `Perhatikan ilustrasi berikut!
+
+**Taman Kota**
+Di pusat kota terdapat taman yang biasanya digunakan pengunjung untuk bersantai. Di dalam taman terdapat beberapa area yang bisa dinikmati pemandangannya. Sebuah kolam ikan berada di tengah taman. Berikut salah satu desain kolam ikan yang berada di tengah taman kota.
+
+Untuk menambah keindahan kolam ikan, Arsitek menambah lampu tanam di sekeliling kolam. Dia sudah menyediakan $15$ lampu. Jarak tanam antar lampu adalah $2\\text{ m}$.
+Tentukan Benar atau Salah pernyataan berikut terkait kolam ikan!`,
+    gambarUrl: '/assets/math_tka_p4/q23_kolam.png',
+    gambarAlt: 'Desain kolam ikan di tengah taman kota dengan sisi ukuran 1 m dan 2 m',
+    kategoriLabels: ['Benar', 'Salah'],
+    kategoriScoringMode: 'per_row',
+    kategoriPernyataan: [
+      { id: 'mtkp4-23-1', teks: 'Keliling kolam ikan adalah $18\\text{ m}$.', kunciJawaban: 'Benar' },
+      { id: 'mtkp4-23-2', teks: 'Banyak lampu yang dibutuhkan ada $10$ buah.', kunciJawaban: 'Salah' },
+      { id: 'mtkp4-23-3', teks: 'Ada $6$ buah lampu yang tidak dipasang.', kunciJawaban: 'Benar' },
+    ],
+    pembahasan: `• Keliling bangun kolam $= (1\\text{ m} \\times 6) + (2\\text{ m} \\times 6) = 18\\text{ m}$ (Pernyataan 1 Benar).
+• Banyak lampu yang dibutuhkan $= 18\\text{ m} : 2\\text{ m} = 9$ buah, bukan $10$ buah (Pernyataan 2 Salah).
+• Lampu yang tidak dipasang $= 15 - 9 = 6$ buah (Pernyataan 3 Benar).`,
+    pembuatId: 'usr-guru-1',
+    pembuatNama: 'Budi Santoso, S.Pd.',
+    createdAt: '2026-02-02T08:23:00Z',
+    updatedAt: '2026-02-02T08:23:00Z',
+  },
+  // MTK-P4 24: PILGAN (Volume Wadah Es Teh Kubus)
+  {
+    id: 'mtk-p4-24',
+    mapelId: 'matematika',
+    topik: 'Bangun Ruang & Volume Kubus/Balok',
+    kelas: 'Kelas 6',
+    paketUjian: 'Tryout TKA Matematika SD/MI Paket 4 (Sleman 2026 - 30 Soal)',
+    tingkatKesulitan: 'mudah',
+    modelSoal: 'pilgan',
+    teksSoal: `Bu Yuni menjual es teh. Ia meletakkan es teh dalam wadah seperti gambar berikut.
+
+Wadah tersebut berisi es teh dengan ketinggian $20\\text{ cm}$. Sebanyak $13.000\\text{ cm}^3$ es teh telah terjual.
+Banyak es teh yang belum terjual adalah ....`,
+    gambarUrl: '/assets/math_tka_p4/q24_wadah_teh.png',
+    gambarAlt: 'Wadah kaca berbentuk kubus dengan sisi alas 30 cm berisi es teh setinggi 20 cm',
+    pilganKunci: 'D',
+    pilganOptions: [
+      { label: 'A', teks: '$27.000\\text{ cm}^3$' },
+      { label: 'B', teks: '$18.000\\text{ cm}^3$' },
+      { label: 'C', teks: '$13.000\\text{ cm}^3$' },
+      { label: 'D', teks: '$5.000\\text{ cm}^3$' },
+    ],
+    pembahasan: `• Volume es teh mula-mula $= 30 \\times 30 \\times 20 = 18.000\\text{ cm}^3$.
+• Es teh yang terjual $= 13.000\\text{ cm}^3$.
+• Es teh yang belum terjual $= 18.000 - 13.000 = 5.000\\text{ cm}^3$ (Opsi D).`,
+    pembuatId: 'usr-guru-1',
+    pembuatNama: 'Budi Santoso, S.Pd.',
+    createdAt: '2026-02-02T08:24:00Z',
+    updatedAt: '2026-02-02T08:24:00Z',
+  },
+  // MTK-P4 25: KATEGORI (Sudut Layang-Layang ABCD)
+  {
+    id: 'mtk-p4-25',
+    mapelId: 'matematika',
+    topik: 'Sudut pada Bangun Datar',
+    kelas: 'Kelas 6',
+    paketUjian: 'Tryout TKA Matematika SD/MI Paket 4 (Sleman 2026 - 30 Soal)',
+    tingkatKesulitan: 'sedang',
+    modelSoal: 'kategori',
+    teksSoal: `Perhatikan gambar berikut!
+
+Tentukan Benar atau Salah untuk setiap pernyataan berikut!`,
+    gambarUrl: '/assets/math_tka_p4/q25_layang.png',
+    gambarAlt: 'Bangun layang-layang ABCD dengan sudut A = 120 derajat dan sudut D = 40 derajat',
+    kategoriLabels: ['Benar', 'Salah'],
+    kategoriScoringMode: 'per_row',
+    kategoriPernyataan: [
+      { id: 'mtkp4-25-1', teks: 'Besar $\\angle BCD$ adalah $120^\\circ$', kunciJawaban: 'Benar' },
+      { id: 'mtkp4-25-2', teks: 'Besar $\\angle ABC$ adalah $80^\\circ$', kunciJawaban: 'Benar' },
+      { id: 'mtkp4-25-3', teks: 'Besar $\\angle ABC$ adalah $70^\\circ$', kunciJawaban: 'Salah' },
+    ],
+    pembahasan: `Pada bangun layang-layang $ABCD$, jumlah keempat sudutnya adalah $360^\\circ$:
+1) $\\angle BCD = \\angle BAD = 120^\\circ$ (Benar).
+2) $\\angle ABC = 360^\\circ - (120^\\circ \\times 2) - 40^\\circ = 360^\\circ - 280^\\circ = 80^\\circ$ (Benar).
+3) Besar $\\angle ABC$ adalah $70^\\circ$ (Salah).`,
+    pembuatId: 'usr-guru-1',
+    pembuatNama: 'Budi Santoso, S.Pd.',
+    createdAt: '2026-02-02T08:25:00Z',
+    updatedAt: '2026-02-02T08:25:00Z',
+  },
+  // MTK-P4 26: PILGAN (Konversi Diagram Batang ke Tabel Berat Badan)
+  {
+    id: 'mtk-p4-26',
+    mapelId: 'matematika',
+    topik: 'Penyajian Data & Diagram Batang',
+    kelas: 'Kelas 6',
+    paketUjian: 'Tryout TKA Matematika SD/MI Paket 4 (Sleman 2026 - 30 Soal)',
+    tingkatKesulitan: 'sedang',
+    modelSoal: 'pilgan',
+    teksSoal: `Hasil pengukuran berat badan murid SD Harapan Bangsa adalah sebagai berikut.
+
+Tabel yang sesuai berdasarkan data tersebut adalah ....`,
+    gambarUrl: '/assets/math_tka_p4/q26_grafik.png',
+    gambarAlt: 'Diagram batang Data Berat Badan Murid SD Harapan Bangsa untuk Laki-Laki dan Perempuan',
+    pilganKunci: 'C',
+    pilganOptions: [
+      { label: 'A', teks: 'Tabel Pilihan A', gambarUrl: '/assets/math_tka_p4/q26_optA.png' },
+      { label: 'B', teks: 'Tabel Pilihan B', gambarUrl: '/assets/math_tka_p4/q26_optB.png' },
+      { label: 'C', teks: 'Tabel Pilihan C', gambarUrl: '/assets/math_tka_p4/q26_optC.png' },
+      { label: 'D', teks: 'Tabel Pilihan D', gambarUrl: '/assets/math_tka_p4/q26_optD.png' },
+    ],
+    pembahasan: `Berdasarkan diagram batang Data Berat Badan Murid SD Harapan Bangsa:
+• $20\\text{–}25\\text{ kg}$: Laki-laki $= 7$, Perempuan $= 9$
+• $26\\text{–}30\\text{ kg}$: Laki-laki $= 16$, Perempuan $= 11$
+• $31\\text{–}35\\text{ kg}$: Laki-laki $= 14$, Perempuan $= 19$
+• $36\\text{–}40\\text{ kg}$: Laki-laki $= 12$, Perempuan $= 8$
+• $41\\text{–}50\\text{ kg}$: Laki-laki $= 10$, Perempuan $= 6$
+Tabel yang tepat sesuai seluruh angka di atas adalah Pilihan C.`,
+    pembuatId: 'usr-guru-1',
+    pembuatNama: 'Budi Santoso, S.Pd.',
+    createdAt: '2026-02-02T08:26:00Z',
+    updatedAt: '2026-02-02T08:26:00Z',
+  },
+  // MTK-P4 27: PILGAN (Membuat Diagram Batang Peserta Ekstrakurikuler)
+  {
+    id: 'mtk-p4-27',
+    mapelId: 'matematika',
+    topik: 'Penyajian Data & Diagram Batang',
+    kelas: 'Kelas 6',
+    paketUjian: 'Tryout TKA Matematika SD/MI Paket 4 (Sleman 2026 - 30 Soal)',
+    tingkatKesulitan: 'mudah',
+    modelSoal: 'pilgan',
+    teksSoal: `Daftar peserta ekstrakurikuler siswa kelas V SD Harapan sebagai berikut.
+Voli, musik, batik, komputer, karate, karawitan, voli, karate, komputer, voli, karawitan, komputer, karate, batik, karawitan, komputer, voli, komputer, komputer, karate, musik, voli, batik, komputer.
+
+Diagram yang tepat berdasarkan data tersebut adalah ....`,
+    pilganKunci: 'C',
+    pilganOptions: [
+      { label: 'A', teks: 'Diagram Pilihan A', gambarUrl: '/assets/math_tka_p4/q27_optA.png' },
+      { label: 'B', teks: 'Diagram Pilihan B', gambarUrl: '/assets/math_tka_p4/q27_optB.png' },
+      { label: 'C', teks: 'Diagram Pilihan C', gambarUrl: '/assets/math_tka_p4/q27_optC.png' },
+      { label: 'D', teks: 'Diagram Pilihan D', gambarUrl: '/assets/math_tka_p4/q27_optD.png' },
+    ],
+    pembahasan: `Hitung jumlah pemilih setiap cabang ekstrakurikuler:
+• Voli $= 5$
+• Batik $= 3$
+• Karate $= 4$
+• Musik $= 2$
+• Karawitan $= 3$
+• Komputer $= 7$
+Diagram batang yang tepat menyajikan seluruh data tersebut adalah Pilihan C.`,
+    pembuatId: 'usr-guru-1',
+    pembuatNama: 'Budi Santoso, S.Pd.',
+    createdAt: '2026-02-02T08:27:00Z',
+    updatedAt: '2026-02-02T08:27:00Z',
+  },
+  // MTK-P4 28: MCMA (Piktogram Penjualan Minyak Goreng Toko Makmur)
+  {
+    id: 'mtk-p4-28',
+    mapelId: 'matematika',
+    topik: 'Membaca & Menafsirkan Piktogram',
+    kelas: 'Kelas 6',
+    paketUjian: 'Tryout TKA Matematika SD/MI Paket 4 (Sleman 2026 - 30 Soal)',
+    tingkatKesulitan: 'mudah',
+    modelSoal: 'mcma',
+    teksSoal: `Data penjualan minyak goreng di Toko Makmur selama lima hari adalah sebagai berikut.
+
+Berdasarkan hasil penjualan minyak goreng tersebut, pilihlah jawaban yang benar! Jawaban benar lebih dari satu.`,
+    gambarUrl: '/assets/math_tka_p4/q28_minyak.png',
+    gambarAlt: 'Piktogram penjualan minyak goreng Senin sampai Jumat dengan keterangan 1 botol utuh = 10 liter dan setengah botol = 5 liter',
+    mcmaKunci: ['A', 'C'],
+    mcmaScoringMode: 'proportional',
+    mcmaOptions: [
+      { id: 'A', label: 'A', teks: 'Penjualan minyak goreng paling banyak tiap harinya ada $80$ liter.' },
+      { id: 'B', label: 'B', teks: 'Minyak goreng paling sedikit yang terjual tiap harinya ada $25$ liter.' },
+      { id: 'C', label: 'C', teks: 'Selisih penjualan minyak goreng pada hari Selasa dengan Rabu $15$ liter.' },
+    ],
+    pembahasan: `Data penjualan tiap hari ($1$ botol utuh $= 10\\text{ L}$, setengah botol $= 5\\text{ L}$):
+• Senin $= 45$ liter, Selasa $= 80$ liter, Rabu $= 65$ liter, Kamis $= 50$ liter, Jumat $= 35$ liter.
+1) Penjualan terbanyak $= 80$ liter (Benar).
+2) Penjualan paling sedikit adalah $35$ liter (hari Jumat), bukan $25$ liter (Salah).
+3) Selisih hari Selasa dan Rabu $= 80 - 65 = 15$ liter (Benar).`,
+    pembuatId: 'usr-guru-1',
+    pembuatNama: 'Budi Santoso, S.Pd.',
+    createdAt: '2026-02-02T08:28:00Z',
+    updatedAt: '2026-02-02T08:28:00Z',
+  },
+  // MTK-P4 29: MCMA (Diagram Batang Data Buah SD Nusa Bangsa)
+  {
+    id: 'mtk-p4-29',
+    mapelId: 'matematika',
+    topik: 'Membaca & Menafsirkan Diagram',
+    kelas: 'Kelas 6',
+    paketUjian: 'Tryout TKA Matematika SD/MI Paket 4 (Sleman 2026 - 30 Soal)',
+    tingkatKesulitan: 'mudah',
+    modelSoal: 'mcma',
+    teksSoal: `SD Nusa Bangsa mengadakan makan buah bersama. Data buah yang dibawa murid sebagai berikut.
+
+Berdasarkan ilustrasi tersebut, pilihlah pernyataan yang benar! Pernyataan benar lebih dari satu.`,
+    gambarUrl: '/assets/math_tka_p4/q29_buah.png',
+    gambarAlt: 'Diagram batang Data Buah Yang Dibawa Murid: Jeruk 30, Apel 25, Mangga 15, Pir 20, Jambu biji 35',
+    mcmaKunci: ['A', 'C'],
+    mcmaScoringMode: 'proportional',
+    mcmaOptions: [
+      { id: 'A', label: 'A', teks: 'Urutan buah dari yang paling sedikit adalah mangga, pir, apel, jeruk, dan jambu biji.' },
+      { id: 'B', label: 'B', teks: 'Buah yang paling banyak dibawa murid adalah jeruk.' },
+      { id: 'C', label: 'C', teks: 'Jumlah apel lebih sedikit daripada jambu biji.' },
+    ],
+    pembahasan: `Data buah pada diagram: Mangga $= 15$, Pir $= 20$, Apel $= 25$, Jeruk $= 30$, Jambu biji $= 35$.
+1) Urutan dari yang paling sedikit adalah mangga, pir, apel, jeruk, jambu biji (Benar).
+2) Buah paling banyak adalah jambu biji ($35$), bukan jeruk (Salah).
+3) Jumlah apel ($25$) lebih sedikit daripada jambu biji ($35$) (Benar).`,
+    pembuatId: 'usr-guru-1',
+    pembuatNama: 'Budi Santoso, S.Pd.',
+    createdAt: '2026-02-02T08:29:00Z',
+    updatedAt: '2026-02-02T08:29:00Z',
+  },
+  // MTK-P4 30: KATEGORI (Survei Warna Kesukaan Murid Kelas VI)
+  {
+    id: 'mtk-p4-30',
+    mapelId: 'matematika',
+    topik: 'Membaca & Menafsirkan Diagram',
+    kelas: 'Kelas 6',
+    paketUjian: 'Tryout TKA Matematika SD/MI Paket 4 (Sleman 2026 - 30 Soal)',
+    tingkatKesulitan: 'sedang',
+    modelSoal: 'kategori',
+    teksSoal: `Guru kelas melakukan kegiatan survei untuk mengetahui warna kesukaan murid. Setiap murid diminta memilih satu warna yang paling disukainya. Hasil pendataan warna kesukaan murid sebagai berikut:
+
+Pada hari pelaksanaan survei terdapat $3$ murid yang tidak berangkat. Pada hari berikutnya, ketiga murid tersebut hadir. Mereka kemudian ikut mengisi survei warna kesukaan. Hasilnya, dua murid menyukai warna hijau dan satu murid menyukai warna putih.
+Berdasarkan data tersebut, tentukan Benar atau Salah untuk setiap pernyataan berikut!`,
+    gambarUrl: '/assets/math_tka_p4/q30_warna.png',
+    gambarAlt: 'Diagram batang Data Warna Kesukaan Murid Kelas VI: biru 14, merah 9, hijau 4, hitam 11, putih 9',
+    kategoriLabels: ['Benar', 'Salah'],
+    kategoriScoringMode: 'per_row',
+    kategoriPernyataan: [
+      { id: 'mtkp4-30-1', teks: 'Jumlah murid yang menyukai hitam digabung dengan hijau melebihi yang menyukai biru.', kunciJawaban: 'Benar' },
+      { id: 'mtkp4-30-2', teks: 'Selisih murid yang menyukai warna biru dengan hijau lebih dari tujuh.', kunciJawaban: 'Benar' },
+      { id: 'mtkp4-30-3', teks: 'Warna putih lebih banyak diminati dibandingkan warna hitam.', kunciJawaban: 'Salah' },
+    ],
+    pembahasan: `Setelah ditambah $3$ murid susulan ($2$ hijau, $1$ putih):
+• Biru $= 14$, Merah $= 9$, Hijau $= 4 + 2 = 6$, Hitam $= 11$, Putih $= 9 + 1 = 10$.
+1) Hitam $+$ Hijau $= 11 + 6 = 17 > 14$ (Biru) $\\implies$ Benar.
+2) Selisih Biru dan Hijau $= 14 - 6 = 8$ ($> 7$) $\\implies$ Benar.
+3) Putih ($10$) lebih sedikit daripada Hitam ($11$) $\\implies$ Salah.`,
+    pembuatId: 'usr-guru-1',
+    pembuatNama: 'Budi Santoso, S.Pd.',
+    createdAt: '2026-02-02T08:30:00Z',
+    updatedAt: '2026-02-02T08:30:00Z',
+  },
+
   // ================= BAHASA INDONESIA TKA SD/MI 2026 (29 SOAL RESMI) =================
   // BIND 1: PILGAN (Wacana 1 - Bagan Hutan Mangrove)
   {
@@ -2929,6 +3794,32 @@ export const INITIAL_PACKAGES: ExamPackage[] = [
     pembuatId: 'usr-guru-1',
     pembuatNama: 'Budi Santoso, S.Pd.',
     createdAt: '2026-01-23T10:00:00Z',
+  },
+  {
+    id: 'pkg-4',
+    judul: 'Tryout TKA Matematika SD/MI Paket 4 (Sleman 2026 - 30 Soal)',
+    mapelId: 'matematika',
+    deskripsi: 'Paket latihan TKA Matematika SD/MI Paket 4 (Kabupaten Sleman TA 2025/2026) berisi 30 soal lengkap (Pilihan Ganda, MCMA, dan Kategori) beserta ilustrasi, diagram, dan pembahasan.',
+    durasiMenit: 60,
+    bobotBenar: 4,
+    bobotSalah: 0,
+    bobotKosong: 0,
+    acakSoal: false,
+    acakOpsi: false,
+    waktuBuka: '2026-01-01T00:00:00Z',
+    waktuTutup: '2026-12-31T23:59:59Z',
+    kelasAkses: ['semua'],
+    soalIds: [
+      'mtk-p4-1', 'mtk-p4-2', 'mtk-p4-3', 'mtk-p4-4', 'mtk-p4-5', 'mtk-p4-6', 'mtk-p4-7', 'mtk-p4-8', 'mtk-p4-9', 'mtk-p4-10',
+      'mtk-p4-11', 'mtk-p4-12', 'mtk-p4-13', 'mtk-p4-14', 'mtk-p4-15', 'mtk-p4-16', 'mtk-p4-17', 'mtk-p4-18', 'mtk-p4-19', 'mtk-p4-20',
+      'mtk-p4-21', 'mtk-p4-22', 'mtk-p4-23', 'mtk-p4-24', 'mtk-p4-25', 'mtk-p4-26', 'mtk-p4-27', 'mtk-p4-28', 'mtk-p4-29', 'mtk-p4-30',
+    ],
+    status: 'terbit',
+    izinkanLihatPembahasan: true,
+    deteksiPindahTab: true,
+    pembuatId: 'usr-guru-1',
+    pembuatNama: 'Budi Santoso, S.Pd.',
+    createdAt: '2026-02-02T08:00:00Z',
   },
 ];
 

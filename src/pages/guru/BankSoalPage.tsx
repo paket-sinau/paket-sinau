@@ -663,8 +663,16 @@ export const BankSoalPage: React.FC = () => {
                       }`}
                     >
                       <span className="font-bold">{opt.label}.</span>
-                      <div className="flex-1">
+                      <div className="flex-1 space-y-1.5">
                         <MathRenderer content={opt.teks} inline />
+                        {opt.gambarUrl && (
+                          <img
+                            src={opt.gambarUrl}
+                            alt={`Gambar Opsi ${opt.label}`}
+                            referrerPolicy="no-referrer"
+                            className="max-h-36 w-auto object-contain rounded border border-slate-200 bg-white p-1"
+                          />
+                        )}
                       </div>
                       {isKey && (
                         <span className="text-[10px] font-bold text-emerald-700 dark:text-emerald-300 bg-emerald-100 dark:bg-emerald-900/50 px-1.5 py-0.5 rounded">

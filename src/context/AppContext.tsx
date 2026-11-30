@@ -155,7 +155,7 @@ interface AppContextType {
 const AppContext = createContext<AppContextType | undefined>(undefined);
 
 const STORAGE_KEY_PREFIX = 'paketsinau_cbt_sd_v2_';
-const SEED_VERSION = 'tka_ipas_sd_2026_v1';
+const SEED_VERSION = 'tka_matematika_p4_2026_v1';
 const FALLBACK_ADMINS: User[] = INITIAL_USERS.filter((u) => u.role === 'admin');
 
 function migrateSeedDataIfNeeded() {
@@ -170,12 +170,13 @@ function migrateSeedDataIfNeeded() {
       const nonSeedSubjects = savedQuestions
         .filter((q) => !q.id.startsWith('mtk-') && !q.id.startsWith('bind-') && !q.id.startsWith('ipa-'))
         .map(sanitizeQuestionPilgan);
-      const newMtk = INITIAL_QUESTIONS.filter((q) => q.id.startsWith('mtk-'));
+      const newMtk = INITIAL_QUESTIONS.filter((q) => q.id.startsWith('mtk-') && !q.id.startsWith('mtk-p4-'));
+      const newMtkP4 = INITIAL_QUESTIONS.filter((q) => q.id.startsWith('mtk-p4-'));
       const newBind = INITIAL_QUESTIONS.filter((q) => q.id.startsWith('bind-'));
       const newIpa = INITIAL_QUESTIONS.filter((q) => q.id.startsWith('ipa-'));
       localStorage.setItem(
         `${STORAGE_KEY_PREFIX}questions`,
-        JSON.stringify([...newMtk, ...newBind, ...newIpa, ...nonSeedSubjects])
+        JSON.stringify([...newMtk, ...newMtkP4, ...newBind, ...newIpa, ...nonSeedSubjects])
       );
     }
 
@@ -198,6 +199,7 @@ function migrateSeedDataIfNeeded() {
       const defaultPkg1 = INITIAL_PACKAGES.find((p) => p.id === 'pkg-1');
       const defaultPkg2 = INITIAL_PACKAGES.find((p) => p.id === 'pkg-2');
       const defaultPkg3 = INITIAL_PACKAGES.find((p) => p.id === 'pkg-3');
+      const defaultPkg4 = INITIAL_PACKAGES.find((p) => p.id === 'pkg-4');
       let nextPackages = savedPackages;
       if (defaultPkg1) {
         nextPackages = nextPackages.some((p) => p.id === 'pkg-1')
@@ -213,6 +215,11 @@ function migrateSeedDataIfNeeded() {
         nextPackages = nextPackages.some((p) => p.id === 'pkg-3')
           ? nextPackages.map((p) => (p.id === 'pkg-3' ? defaultPkg3 : p))
           : [...nextPackages, defaultPkg3];
+      }
+      if (defaultPkg4) {
+        nextPackages = nextPackages.some((p) => p.id === 'pkg-4')
+          ? nextPackages.map((p) => (p.id === 'pkg-4' ? defaultPkg4 : p))
+          : [...nextPackages, defaultPkg4];
       }
       localStorage.setItem(`${STORAGE_KEY_PREFIX}packages`, JSON.stringify(nextPackages));
     }

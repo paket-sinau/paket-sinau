@@ -9,86 +9,92 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { INITIAL_PACKAGES, INITIAL_QUESTIONS, INITIAL_SESSIONS } from '../data/seedData';
 import { evaluateExamSession } from './examScoring';
+import { mapQuestionToSheetSoal, mapSheetSoalToQuestion } from './sheetsSync';
 import { StudentAnswerItem } from '../types';
 
-test('TKA Matematika SD 2026 seed integrity: 30 questions with valid keys and existing images', () => {
-  const mtkQuestions = INITIAL_QUESTIONS.filter((q) => q.mapelId === 'matematika');
-  assert.equal(mtkQuestions.length, 30, 'Harus ada tepat 30 soal Matematika TKA SD 2026');
+test('TKA Matematika SD 2026 seed integrity: 30 paket 1 + 30 paket 4 questions with valid keys and existing images', () => {
+  const mtkP1Questions = INITIAL_QUESTIONS.filter(
+    (q) => q.mapelId === 'matematika' && !q.id.startsWith('mtk-p4-')
+  );
+  assert.equal(mtkP1Questions.length, 30, 'Harus ada tepat 30 soal Matematika Paket 1');
 
-  const ids = mtkQuestions.map((q) => q.id);
+  const idsP1 = mtkP1Questions.map((q) => q.id);
   for (let i = 1; i <= 30; i++) {
-    assert.ok(ids.includes(`mtk-${i}`), `Soal mtk-${i} harus tersedia`);
+    assert.ok(idsP1.includes(`mtk-${i}`), `Soal mtk-${i} harus tersedia`);
   }
 
-  const assetRefs: string[] = [];
+  const mtkP4Questions = INITIAL_QUESTIONS.filter(
+    (q) => q.mapelId === 'matematika' && q.id.startsWith('mtk-p4-')
+  );
+  assert.equal(mtkP4Questions.length, 30, 'Harus ada tepat 30 soal Matematika Paket 4 (Sleman 2026)');
 
-  for (const q of mtkQuestions) {
-    assert.ok(q.teksSoal.trim().length > 0, `${q.id} teksSoal tidak boleh kosong`);
-    assert.ok(q.pembahasan.trim().length > 0, `${q.id} pembahasan tidak boleh kosong`);
-    if (q.gambarUrl) assetRefs.push(q.gambarUrl);
+  const idsP4 = mtkP4Questions.map((q) => q.id);
+  for (let i = 1; i <= 30; i++) {
+    assert.ok(idsP4.includes(`mtk-p4-${i}`), `Soal mtk-p4-${i} harus tersedia`);
+  }
 
-    if (q.modelSoal === 'pilgan') {
-      assert.ok(q.pilganOptions && q.pilganOptions.length === 4, `${q.id} harus punya tepat 4 opsi pilgan (A-D)`);
-      assert.deepEqual(
-        q.pilganOptions.map((o) => o.label),
-        ['A', 'B', 'C', 'D'],
-        `${q.id} harus berlabel A, B, C, D`
-      );
-      assert.ok(
-        q.pilganOptions.some((o) => o.label === q.pilganKunci),
-        `${q.id} pilganKunci ${q.pilganKunci} harus ada di pilganOptions`
-      );
-      q.pilganOptions.forEach((o) => {
-        if (o.gambarUrl) assetRefs.push(o.gambarUrl);
-      });
-    } else if (q.modelSoal === 'mcma') {
-      assert.ok(q.mcmaOptions && q.mcmaOptions.length >= 3, `${q.id} harus punya opsi mcma`);
-      assert.ok(q.mcmaKunci && q.mcmaKunci.length >= 1, `${q.id} harus punya kunci mcma`);
-      q.mcmaKunci.forEach((k) => {
-        assert.ok(
-          q.mcmaOptions!.some((o) => o.label === k),
-          `${q.id} kunci MCMA ${k} harus ada di mcmaOptions`
+  const validateQuestionSet = (qs: typeof mtkP1Questions, prefix: string, minImages: number) => {
+    const assetRefs: string[] = [];
+    for (const q of qs) {
+      assert.ok(q.teksSoal.trim().length > 0, `${q.id} teksSoal tidak boleh kosong`);
+      assert.ok(q.pembahasan.trim().length > 0, `${q.id} pembahasan tidak boleh kosong`);
+      if (q.gambarUrl) assetRefs.push(q.gambarUrl);
+
+      if (q.modelSoal === 'pilgan') {
+        assert.ok(q.pilganOptions && q.pilganOptions.length === 4, `${q.id} harus punya tepat 4 opsi pilgan (A-D)`);
+        assert.deepEqual(
+          q.pilganOptions.map((o) => o.label),
+          ['A', 'B', 'C', 'D'],
+          `${q.id} harus berlabel A, B, C, D`
         );
-      });
-      q.mcmaOptions.forEach((o) => {
-        if (o.gambarUrl) assetRefs.push(o.gambarUrl);
-      });
-    } else if (q.modelSoal === 'kategori') {
-      assert.ok(q.kategoriLabels && q.kategoriLabels.length === 2, `${q.id} harus punya 2 label kategori`);
-      assert.ok(q.kategoriPernyataan && q.kategoriPernyataan.length >= 3, `${q.id} harus punya min 3 pernyataan`);
-      q.kategoriPernyataan.forEach((stmt) => {
         assert.ok(
-          q.kategoriLabels!.includes(stmt.kunciJawaban),
-          `${q.id} pernyataan ${stmt.id} kunciJawaban harus cocok kategoriLabels`
+          q.pilganOptions.some((o) => o.label === q.pilganKunci),
+          `${q.id} pilganKunci ${q.pilganKunci} harus ada di pilganOptions`
         );
-        if (stmt.gambarUrl) assetRefs.push(stmt.gambarUrl);
-      });
+        q.pilganOptions.forEach((o) => {
+          if (o.gambarUrl) assetRefs.push(o.gambarUrl);
+        });
+      } else if (q.modelSoal === 'mcma') {
+        assert.ok(q.mcmaOptions && q.mcmaOptions.length >= 3, `${q.id} harus punya opsi mcma`);
+        assert.ok(q.mcmaKunci && q.mcmaKunci.length >= 1, `${q.id} harus punya kunci mcma`);
+        q.mcmaKunci.forEach((k) => {
+          assert.ok(
+            q.mcmaOptions!.some((o) => o.label === k),
+            `${q.id} kunci MCMA ${k} harus ada di mcmaOptions`
+          );
+        });
+        q.mcmaOptions.forEach((o) => {
+          if (o.gambarUrl) assetRefs.push(o.gambarUrl);
+        });
+      } else if (q.modelSoal === 'kategori') {
+        assert.ok(q.kategoriLabels && q.kategoriLabels.length === 2, `${q.id} harus punya 2 label kategori`);
+        assert.ok(q.kategoriPernyataan && q.kategoriPernyataan.length >= 3, `${q.id} harus punya min 3 pernyataan`);
+        q.kategoriPernyataan.forEach((stmt) => {
+          assert.ok(
+            q.kategoriLabels!.includes(stmt.kunciJawaban),
+            `${q.id} pernyataan ${stmt.id} kunciJawaban harus cocok kategoriLabels`
+          );
+          if (stmt.gambarUrl) assetRefs.push(stmt.gambarUrl);
+        });
+      }
     }
-  }
 
-  // Ensure every referenced /assets/math_tka/*.png file exists on disk and is non-empty
-  const uniqueAssets = Array.from(new Set(assetRefs));
-  assert.ok(uniqueAssets.length >= 30, 'Harus mereferensikan minimal 30 gambar TKA Matematika');
-  for (const relUrl of uniqueAssets) {
-    assert.ok(relUrl.startsWith('/assets/math_tka/'), `Asset path tidak valid: ${relUrl}`);
-    const fullPath = path.resolve(process.cwd(), 'public', relUrl.slice(1));
-    assert.ok(fs.existsSync(fullPath), `File gambar hilang: ${fullPath}`);
-    const stat = fs.statSync(fullPath);
-    assert.ok(stat.size > 500, `File gambar terlalu kecil / rusak: ${fullPath}`);
-  }
+    const uniqueAssets = Array.from(new Set(assetRefs));
+    assert.ok(uniqueAssets.length >= minImages, `Harus mereferensikan minimal ${minImages} gambar untuk ${prefix}`);
+    for (const relUrl of uniqueAssets) {
+      assert.ok(relUrl.startsWith(prefix), `Asset path tidak valid: ${relUrl}`);
+      const fullPath = path.resolve(process.cwd(), 'public', relUrl.slice(1));
+      assert.ok(fs.existsSync(fullPath), `File gambar hilang: ${fullPath}`);
+      const stat = fs.statSync(fullPath);
+      assert.ok(stat.size > 500, `File gambar terlalu kecil / rusak: ${fullPath}`);
+    }
+  };
+
+  validateQuestionSet(mtkP1Questions, '/assets/math_tka/', 30);
+  validateQuestionSet(mtkP4Questions, '/assets/math_tka_p4/', 27);
 });
 
-test('pkg-1 contains all 30 TKA Matematika questions and achieves 100% with keys', () => {
-  const pkg1 = INITIAL_PACKAGES.find((p) => p.id === 'pkg-1');
-  assert.ok(pkg1, 'pkg-1 harus ada');
-  assert.equal(pkg1.soalIds.length, 30);
-
-  const mtkMap = new Map(
-    INITIAL_QUESTIONS.filter((q) => q.mapelId === 'matematika').map((q) => [q.id, q])
-  );
-  const pkgQuestions = pkg1.soalIds.map((id) => mtkMap.get(id)!);
-  assert.ok(pkgQuestions.every(Boolean));
-
+function buildPerfectAnswers(pkgQuestions: typeof INITIAL_QUESTIONS): Record<string, StudentAnswerItem> {
   const perfectAnswers: Record<string, StudentAnswerItem> = {};
   for (const q of pkgQuestions) {
     if (q.modelSoal === 'pilgan') {
@@ -118,12 +124,61 @@ test('pkg-1 contains all 30 TKA Matematika questions and achieves 100% with keys
       };
     }
   }
+  return perfectAnswers;
+}
 
-  const summary = evaluateExamSession(pkgQuestions, perfectAnswers, pkg1);
+test('pkg-1 contains all 30 TKA Matematika questions and achieves 100% with keys', () => {
+  const pkg1 = INITIAL_PACKAGES.find((p) => p.id === 'pkg-1');
+  assert.ok(pkg1, 'pkg-1 harus ada');
+  assert.equal(pkg1.soalIds.length, 30);
+
+  const mtkMap = new Map(
+    INITIAL_QUESTIONS.filter((q) => q.mapelId === 'matematika').map((q) => [q.id, q])
+  );
+  const pkgQuestions = pkg1.soalIds.map((id) => mtkMap.get(id)!);
+  assert.ok(pkgQuestions.every(Boolean));
+
+  const summary = evaluateExamSession(pkgQuestions, buildPerfectAnswers(pkgQuestions), pkg1);
   assert.equal(summary.jumlahBenar, 30);
   assert.equal(summary.jumlahSalah, 0);
   assert.equal(summary.jumlahKosong, 0);
   assert.equal(summary.persentaseNilai, 100);
+});
+
+test('pkg-4 contains all 30 Matematika Paket 4 questions, achieves 100%, and round-trips through sheetsSync', () => {
+  const pkg4 = INITIAL_PACKAGES.find((p) => p.id === 'pkg-4');
+  assert.ok(pkg4, 'pkg-4 harus ada');
+  assert.equal(pkg4.mapelId, 'matematika');
+  assert.equal(pkg4.status, 'terbit');
+  assert.equal(pkg4.soalIds.length, 30);
+
+  const mtkMap = new Map(
+    INITIAL_QUESTIONS.filter((q) => q.id.startsWith('mtk-p4-')).map((q) => [q.id, q])
+  );
+  const pkgQuestions = pkg4.soalIds.map((id) => mtkMap.get(id)!);
+  assert.ok(pkgQuestions.every(Boolean));
+
+  const summary = evaluateExamSession(pkgQuestions, buildPerfectAnswers(pkgQuestions), pkg4);
+  assert.equal(summary.jumlahBenar, 30);
+  assert.equal(summary.jumlahSalah, 0);
+  assert.equal(summary.jumlahKosong, 0);
+  assert.equal(summary.persentaseNilai, 100);
+
+  // Verify Google Sheets round-trip preserves option images (Q12 MCMA, Q26 & Q27 Pilgan) and main gambarUrl
+  for (const q of pkgQuestions) {
+    const sheetRow = mapQuestionToSheetSoal(q, INITIAL_PACKAGES, []);
+    const restored = mapSheetSoalToQuestion(sheetRow as unknown as Record<string, unknown>, 0);
+    assert.ok(restored, `Gagal round-trip ${q.id}`);
+    assert.equal(restored.question.gambarUrl, q.gambarUrl, `${q.id} gambarUrl harus utuh`);
+    if (q.id === 'mtk-p4-12') {
+      assert.equal(restored.question.mcmaOptions?.[0]?.gambarUrl, '/assets/math_tka_p4/q12_optA.png');
+      assert.equal(restored.question.mcmaOptions?.[1]?.gambarUrl, '/assets/math_tka_p4/q12_optB.png');
+      assert.equal(restored.question.mcmaOptions?.[2]?.gambarUrl, '/assets/math_tka_p4/q12_optC.png');
+    }
+    if (q.id === 'mtk-p4-26' || q.id === 'mtk-p4-27') {
+      assert.ok(restored.question.pilganOptions?.every((o) => Boolean(o.gambarUrl)), `${q.id} opsi gambar harus utuh`);
+    }
+  }
 });
 
 test('ses-raditya-mtk-2 sample answers match new mtk-1..mtk-10 models', () => {
@@ -153,4 +208,5 @@ test('Seluruh soal pilgan SD di seedData (MTK, BIND, IPA) tepat memiliki 4 opsi 
     );
   }
 });
+
 

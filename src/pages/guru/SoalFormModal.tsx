@@ -1221,12 +1221,22 @@ export const SoalFormModal: React.FC<SoalFormModalProps> = ({
                   mcmaOptions.map((opt) => (
                     <div
                       key={opt.label}
-                      className="flex items-center gap-3 p-3 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-xs"
+                      className="flex items-start gap-3 p-3 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-xs"
                     >
-                      <div className="h-5 w-5 rounded border border-slate-300" />
-                      <div className="flex-1">
-                        <span className="font-bold mr-1">{opt.label}.</span>
-                        <MathRenderer content={opt.teks || `(Pilihan ${opt.label})`} inline />
+                      <div className="h-5 w-5 shrink-0 rounded border border-slate-300 mt-0.5" />
+                      <div className="flex-1 space-y-1.5">
+                        <div>
+                          <span className="font-bold mr-1">{opt.label}.</span>
+                          <MathRenderer content={opt.teks || `(Pilihan ${opt.label})`} inline />
+                        </div>
+                        {opt.gambarUrl && (
+                          <img
+                            src={opt.gambarUrl}
+                            alt={`Gambar Opsi ${opt.label}`}
+                            referrerPolicy="no-referrer"
+                            className="max-h-36 w-auto object-contain rounded-lg border border-slate-200 dark:border-slate-700 bg-white p-1"
+                          />
+                        )}
                       </div>
                     </div>
                   ))}
